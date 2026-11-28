@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:58:14.551Z",
+  "generatedAt": "2026-11-28T16:42:40.987Z",
   "items": [
     {
       "id": "2026-11-28-jueves-26-de-noviembre-19-30-horas-la-venganza-de-las-cantoras",
@@ -15,6 +15,43 @@
         "kind": "program",
         "text": "29 de noviembre",
         "start": "2026-11-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-11-27-fondos-de-medios-fortalecen-la-comunicacion-local-en-el-maule",
+      "title": "Fondos de Medios fortalecen la comunicación local en el Maule",
+      "summary": "Estos recursos permiten fortalecer a radios, diarios, canales de televisión y plataformas digitales, además de promover la identidad regional y ampliar el acceso a información. The post Fondos de Medios fortalecen la comunicación local en el Maule appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/11/27/fondos-de-medios-fortalecen-la-comunicacion-local-en-el-maule/",
+      "author": "Diario El Centro Prensa",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-11-27T23:17:52.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-11-27-ministro-de-las-culturas-abrio-el-primer-congreso-nacional-somos-cultura-en-la-u",
+      "title": "Ministro de las Culturas abrió el primer Congreso Nacional «Somos Cultura» en la Universidad Adolfo Ibañez",
+      "summary": "Paneles, estudios y mecanismos de apoyo técnico permitieron conocer diversas formas de colaboración para fortalecer el sector cultural desde los municipios.",
+      "link": "https://www.cultura.gob.cl/actualidad/ministro-de-las-culturas-abrio-el-primer-congreso-nacional-somos-cultura-en-la-universidad-adolfo-ibanez/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-11-27T19:46:49.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-11-27-obra-de-circo-contemporaneo-k-os-ex-poner-el-cuerpo-tendra-su-estreno-en-carpa-t",
+      "title": "Obra de circo contemporáneo K_OS – (ex)poner el cuerpo tendrá su estreno en Carpa Teatro Trashumantes",
+      "summary": "La compañía presenta su segunda obra el 4, 5 y 6 de diciembre, a las 20:00 hrs, en Carpa Teatro Trashumantes. Cinco actantes llevan a escena una investigación sobre el cuerpo y la mirada que comenzó en 2024 con el apoyo de Iberescena",
+      "link": "https://www.cultura.gob.cl/agendacultural/obra-de-circo-contemporaneo-k_os-exponer-el-cuerpo-tendra-su-estreno-en-carpa-teatro-trashumantes/",
+      "author": "araucania",
+      "category": "TEATRO",
+      "source": "seremi-culturas",
+      "date": "2026-11-27T19:08:11.000Z",
+      "image": "",
+      "event": {
+        "text": "6 de diciembre",
+        "start": "2026-12-06T12:00:00.000Z"
       }
     },
     {
@@ -15314,12 +15351,12 @@
     "POESIA": 113,
     "LITERATURA": 55,
     "MUSICA": 231,
-    "TEATRO": 104,
+    "TEATRO": 105,
     "ARTES_VISUALES": 100,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 429,
+    "PATRIMONIO": 430,
     "FOTOGRAFIA": 27,
-    "CINE_MEDIOS": 101,
+    "CINE_MEDIOS": 102,
     "TERRITORIO": 93
   },
   "feedStats": {
@@ -15327,9 +15364,9 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
-      "seremi-culturas": 224,
+      "diario-el-centro": 139,
+      "seremi-culturas": 226,
       "elmauleinforma": 149,
-      "diario-el-centro": 138,
       "diariotalca": 81,
       "rincon-literario": 48,
       "soymaule-agenda": 8,
