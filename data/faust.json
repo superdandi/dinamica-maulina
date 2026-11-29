@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-29T06:25:14.183Z",
+  "generatedAt": "2026-11-29T16:49:32.099Z",
   "items": [
+    {
+      "id": "2026-11-28-seremi-de-salud-maule-lanza-recetario-saludable-en-san-clemente",
+      "title": "Seremi de Salud Maule lanza recetario saludable en San Clemente",
+      "summary": "Con el propósito de fomentar hábitos alimentarios nutritivos y rescatar las tradiciones culinarias locales, la Seremi de Salud Maule acompañó el lanzamiento de la edición 2026 del Recetario Saludable de San Clemente, actividad realizada en la Casa Saludable de la comuna con la participación de vecin",
+      "link": "https://elmauleinforma.cl/seremi-de-salud-maule-lanza-recetario-saludable-en-san-clemente/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-11-28T21:40:05.000Z",
+      "image": ""
+    },
     {
       "id": "2026-11-28-el-maule-se-vive-y-se-disfruta-entre-vinedos-gobernador-y-jueces-internacionales",
       "title": "¡El Maule se vive y se disfruta entre viñedos! Gobernador y jueces internacionales descubren los encantos de Viña La Campiña",
@@ -15402,7 +15413,7 @@
     "TEATRO": 105,
     "ARTES_VISUALES": 101,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 433,
+    "PATRIMONIO": 434,
     "FOTOGRAFIA": 27,
     "CINE_MEDIOS": 102,
     "TERRITORIO": 93
@@ -15411,7 +15422,7 @@
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "elmauleinforma": 150,
+      "elmauleinforma": 151,
       "diario-el-centro": 140,
       "ext-utalca-programa": 1,
       "diariotalca": 83,
