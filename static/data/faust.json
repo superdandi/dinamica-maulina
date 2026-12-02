@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:03:07.903Z",
+  "generatedAt": "2026-12-02T13:41:03.298Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -224,6 +224,39 @@
         "text": "2, 9 de diciembre",
         "start": "2026-12-02T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-01-con-cordero-al-palo-se-lanzo-tradicional-fiesta-de-los-coipos",
+      "title": "Con cordero al palo se lanzó tradicional Fiesta de Los Coipos",
+      "summary": "La gastronomía campesina, las tradiciones y los sabores que caracterizan al mundo rural maulino serán protagonistas este fin de semana en la Fiesta del Cordero de Los Coipos, que tuvo su lanzamiento en dependencias del Gobierno Regional del Maule. La invitación es a disfrutar de esta tradicional cel",
+      "link": "https://elmauleinforma.cl/con-cordero-al-palo-se-lanzo-tradicional-fiesta-de-los-coipos/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-01T21:00:20.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-01-ministro-undurraga-encabeza-ceremonia-de-entrega-del-premio-iberoamericano-de-po",
+      "title": "Ministro Undurraga encabeza ceremonia de entrega del Premio Iberoamericano de Poesía Pablo Neruda 2026 a Circe Maia",
+      "summary": "La distinción reconoce a autores de destacada trayectoria, cuya obra represente un aporte notable al diálogo cultural y artístico de Iberoamérica. El premio fue creado en 2004 junto a la Fundación Pablo Neruda, como homenaje al centenario del poeta.",
+      "link": "https://www.cultura.gob.cl/actualidad/ministro-undurraga-encabeza-ceremonia-de-entrega-del-premio-iberoamericano-de-poesia-pablo-neruda-2026-a-circe-maia/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-01T18:41:02.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-01-michael-caine-muere-a-los-93-anos-tras-siete-decadas-de-carrera",
+      "title": "Michael Caine muere a los 93 años tras siete décadas de carrera",
+      "summary": "Recordado por interpretar a Alfred en la trilogía de Batman, el actor británico deja un legado de más de seis décadas y dos premios Oscar en la industria cinematográfica. The post Michael Caine muere a los 93 años tras siete décadas de carrera appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/01/michael-caine-muere-a-los-93-anos-tras-siete-decadas-de-carrera/",
+      "author": "Patricio Mora",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-01T17:40:50.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-01-exposicion-itinerante-mav-en-la-region-bitacora-visual-de-dichos-y-refranes-popu",
@@ -1558,7 +1591,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-01T12:00:00.000Z"
+        "start": "2026-12-08T12:00:00.000Z"
       }
     },
     {
@@ -3402,7 +3435,7 @@
       "image": "",
       "event": {
         "text": "1 de noviembre",
-        "start": "2026-11-01T12:00:00.000Z"
+        "start": "2027-11-01T12:00:00.000Z"
       }
     },
     {
@@ -3835,7 +3868,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-01T12:00:00.000Z"
+        "start": "2026-12-08T12:00:00.000Z"
       }
     },
     {
@@ -7103,7 +7136,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-01T12:00:00.000Z"
+        "start": "2026-12-08T12:00:00.000Z"
       }
     },
     {
@@ -15803,9 +15836,9 @@
     "TEATRO": 109,
     "ARTES_VISUALES": 105,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 447,
+    "PATRIMONIO": 449,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 103,
+    "CINE_MEDIOS": 104,
     "TERRITORIO": 93
   },
   "feedStats": {
@@ -15813,9 +15846,9 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 15,
-      "elmauleinforma": 158,
-      "seremi-culturas": 228,
-      "diario-el-centro": 142,
+      "elmauleinforma": 159,
+      "seremi-culturas": 229,
+      "diario-el-centro": 143,
       "diariotalca": 86,
       "rincon-literario": 48,
       "soymaule-agenda": 8,
