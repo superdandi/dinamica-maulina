@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:57:00.643Z",
+  "generatedAt": "2026-12-04T13:14:00.354Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -98,6 +98,22 @@
       }
     },
     {
+      "id": "2026-12-09-16-ciclo-de-cine-inmunda-navidad-iii-el-regreso-de-kevin",
+      "title": "- 16 Ciclo de cine: “Inmunda navidad III: el regreso de Kevin”",
+      "summary": "",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2026-12-09T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "9 de diciembre",
+        "start": "2026-12-09T12:00:00.000Z"
+      }
+    },
+    {
       "id": "2026-12-09-la-charla-esta-centrada-en-la-vision-del-pueblo-mapuche-sobre-el-universo",
       "title": "La charla está centrada en la visión del pueblo mapuche sobre el universo,",
       "summary": "constelaciones, estaciones, principales astros y la relación entre el ser · humano y el Universo que le rodea. La imparte el profesor Cortés con · intervenciones musicales de Máximo González. · Talca y · Curicó",
@@ -160,6 +176,87 @@
         "text": "4 de diciembre (Viernes) · 19:00",
         "start": "2026-12-04T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-04-maule-impulsa-la-conservacion-del-queule-y-el-ruil-con-participacion-ciudadana",
+      "title": "Maule impulsa la conservación del queule y el ruil con participación ciudadana",
+      "summary": "Con actividades educativas en Chanco y Pelluhue, estudiantes, adultos mayores y vecinos conocieron las amenazas que enfrentan estas especies endémicas y cómo contribuir a su protección. The post Maule impulsa la conservación del queule y el ruil con participación ciudadana appeared first on Diario E",
+      "link": "https://www.diarioelcentro.cl/2026/12/03/maule-impulsa-la-conservacion-del-queule-y-el-ruil-con-participacion-ciudadana/",
+      "author": "Patricio Mora",
+      "category": "TERRITORIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-04T00:10:32.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-03-talca-y-curico-se-preparan-para-culminar-el-mes-de-maria-con-tradicionales-proce",
+      "title": "Talca y Curicó se preparan para culminar el Mes de María con tradicionales procesiones: revisa fecha y horario",
+      "summary": "Con peregrinaciones, rosarios y misas, ambas ciudades despedirán noviembre con actividades religiosas que convocarán a sus comunidades en torno a la Virgen María. The post Talca y Curicó se preparan para culminar el Mes de María con tradicionales procesiones: revisa fecha y horario appeared first on",
+      "link": "https://www.diarioelcentro.cl/2026/12/03/talca-y-curico-se-preparan-para-culminar-el-mes-de-maria-con-tradicionales-procesiones-revisa-fecha-y-horario/",
+      "author": "Patricio Mora",
+      "category": "PATRIMONIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-03T22:58:01.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-03-visitas-del-viejito-pascuero-cine-bajo-las-estrellas-y-conciertos-vuelve-la-vill",
+      "title": "Visitas del Viejito Pascuero, cine bajo las estrellas y conciertos: vuelve la Villa Navideña PFalimentos a Talca",
+      "summary": "Talca ya tiene dónde vivir la Navidad. Desde este viernes 4 de diciembre y hasta el 6 de enero, a partir de las 18:00 horas, el Complejo Deportivo Jaime Fernández García, en Avenida Sandoval con 22 Oriente, recibe una nueva edición de la tradicional Villa Navideña PFalimentos, un espacio abierto a t",
+      "link": "https://elmauleinforma.cl/visitas-del-viejito-pascuero-cine-bajo-las-estrellas-y-conciertos-vuelve-la-villa-navidena-pfalimentos-a-talca/",
+      "author": "Redacción El Maule Informa",
+      "category": "MUSICA",
+      "source": "elmauleinforma",
+      "date": "2026-12-03T21:00:52.000Z",
+      "image": "",
+      "event": {
+        "text": "4 de diciembre",
+        "start": "2026-12-04T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-03-certifican-a-75-participantes-en-cursos-de-mapuzungun-impulsados-en-seis-territo",
+      "title": "Certifican a 75 participantes en cursos de mapuzungun impulsados en seis territorios de Temuco",
+      "summary": "La iniciativa, desarrollada a través del Programa de Revitalización Cultural Indígena y Afrodescendiente, permitió fortalecer el aprendizaje y uso de la lengua mapuche en comunidades de Temuco y sus alrededores.",
+      "link": "https://www.cultura.gob.cl/actualidad/certifican-a-75-participantes-en-cursos-de-mapuzungun-impulsados-en-seis-territorios-de-temuco/",
+      "author": "araucania",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-03T20:53:40.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-03-desde-escolares-hasta-adultos-mayores-el-maule-se-une-por-la-conservacion-de-su-",
+      "title": "Desde escolares hasta adultos mayores: el Maule se une por la conservación de su biodiversidad",
+      "summary": "La primera actividad se ejecutó en la Reserva Nacional Federico Albert, y en la instancia participaron estudiantes del Colegio San Ambrosio, Liceo Federico Albert, Universidad Católica del Maule, el Centro Diurno Itinerante del Adulto Mayor de Chanco y vecinos de la localidad, junto al alcalde de Ch",
+      "link": "https://elmauleinforma.cl/desde-escolares-hasta-adultos-mayores-el-maule-se-une-por-la-conservacion-de-su-biodiversidad/",
+      "author": "Redacción El Maule Informa",
+      "category": "TERRITORIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-03T20:00:52.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-03-municipios-del-biobio-se-reunen-para-fortalecer-la-gestion-cultural",
+      "title": "Municipios del Biobío se reúnen para fortalecer la gestión cultural",
+      "summary": "Encargadas y encargados de cultura de las 33 comunas de la región participaron en un encuentro organizado por el Departamento de Ciudadanía Cultural de la Seremi de las Culturas del Biobío, que permitió revisar el trabajo realizado durante 2026, compartir experiencias y abordar los desafíos de la ge",
+      "link": "https://www.cultura.gob.cl/red-cultura/municipios-del-biobio-se-reunen-para-fortalecer-la-gestion-cultural/",
+      "author": "biobio",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-03T18:19:15.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-03-mas-de-70-participantes-de-chile-argentina-y-ecuador-llegan-al-ii-encuentro-lati",
+      "title": "Más de 70 participantes de Chile, Argentina y Ecuador llegan al II Encuentro Latinoamericano de Ceramistas Cantera Nómade",
+      "summary": "La invitación es abierta a todo público, incluyendo niñas y niños, para compartir saberes, experimentar con la arcilla y reconocer el patrimonio cerámico del Biobío junto a exponentes de localidades como Quinchamalí, Nacimiento y Quebrada de Las Ulloas. Cantera Nómade es un encuentro itinerante fina",
+      "link": "https://www.cultura.gob.cl/agendacultural/mas-de-70-participantes-de-chile-argentina-y-ecuador-llegan-al-ii-encuentro-latinoamericano-de-ceramistas-cantera-nomade/",
+      "author": "biobio",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-03T15:28:02.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-03-inauguracion-exposicion-territorio-y-afectos-de-paulo-zapata",
@@ -287,38 +384,6 @@
       "event": {
         "text": "28 de noviembre",
         "start": "2026-11-28T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-02-presentacion-de-libro-donde-habitan-las-abejas-de-pilar-gonzalez-langlois",
-      "title": "Presentación de libro: “Donde habitan las abejas” de Pilar González Langlois",
-      "summary": "de Pilar González Langlois · Miércoles Presentan: Jaime Huenún y Rodolfo de los Reyes. · La gestora cultural, periodista y poeta Pilar González Langlois presenta su · última publicación, en la cual, según palabras de Rodolfo de los Reyes, · persiste una corriente literaria que hace de la palabra un ",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "PATRIMONIO",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-02T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "2 de diciembre · 19:00",
-        "start": "2026-12-02T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-02-16-ciclo-de-cine-inmunda-navidad-iii-el-regreso-de-kevin",
-      "title": "- 16 Ciclo de cine: “Inmunda navidad III: el regreso de Kevin”",
-      "summary": "",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "PATRIMONIO",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-02T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "2, 9 de diciembre",
-        "start": "2026-12-02T12:00:00.000Z"
       }
     },
     {
@@ -1793,7 +1858,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-03T12:00:00.000Z"
+        "start": "2026-12-10T12:00:00.000Z"
       }
     },
     {
@@ -2887,7 +2952,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-03T12:00:00.000Z"
+        "start": "2026-12-10T12:00:00.000Z"
       }
     },
     {
@@ -5226,7 +5291,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-03T12:00:00.000Z"
+        "start": "2026-12-10T12:00:00.000Z"
       }
     },
     {
@@ -7127,7 +7192,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-03T12:00:00.000Z"
+        "start": "2026-12-10T12:00:00.000Z"
       }
     },
     {
@@ -15912,23 +15977,23 @@
   "counts": {
     "POESIA": 113,
     "LITERATURA": 57,
-    "MUSICA": 236,
+    "MUSICA": 237,
     "TEATRO": 109,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 455,
+    "PATRIMONIO": 458,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 104,
-    "TERRITORIO": 93
+    "TERRITORIO": 95
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "ext-utalca-programa": 14,
-      "diario-el-centro": 144,
-      "seremi-culturas": 236,
-      "elmauleinforma": 159,
+      "ext-utalca-programa": 13,
+      "diario-el-centro": 146,
+      "elmauleinforma": 161,
+      "seremi-culturas": 239,
       "diariotalca": 86,
       "rincon-literario": 48,
       "soymaule-agenda": 8,
