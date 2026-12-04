@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:14:00.354Z",
+  "generatedAt": "2026-12-04T23:03:07.069Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -176,6 +176,28 @@
         "text": "4 de diciembre (Viernes) · 19:00",
         "start": "2026-12-04T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-04-parque-de-las-esculturas-de-la-universidad-de-talca-suma-musica-a-su-patrimonio",
+      "title": "Parque de las Esculturas de la Universidad de Talca suma música a su patrimonio",
+      "summary": "¿Qué ocurrió? Un innovador concierto se realizó en el Parque de las Esculturas de la Universidad de Talca donde se presentaron tres creaciones sonoras inspiradas en las esculturas “Trueno” de Sergio Castillo, “Todos los días” de Osvaldo Peña y “El beso” de Mario Irrárazabal. ¿Cómo se organizó? Se tr",
+      "link": "https://diariotalca.cl/parque-de-las-esculturas-de-la-universidad-de-talca-suma-musica-a-su-patrimonio/",
+      "author": "Hernán Espinoza",
+      "category": "MUSICA",
+      "source": "diariotalca",
+      "date": "2026-12-04T09:00:57.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-04-vinatero-de-molina-obtiene-el-trofeo-al-mejor-vino-ancestral-campesino-en-catad-",
+      "title": "Viñatero de Molina obtiene el trofeo al Mejor Vino Ancestral Campesino en Catad’Or 2026",
+      "summary": "Con un Cabernet Sauvignon Reserva 2022, Hernán Moraga obtuvo el Gran Oro y el reconocimiento máximo entre los vinos campesinos apoyados por INDAP. The post Viñatero de Molina obtiene el trofeo al Mejor Vino Ancestral Campesino en Catad’Or 2026 appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/03/vinatero-de-molina-obtiene-el-trofeo-al-mejor-vino-ancestral-campesino-en-catador-2026/",
+      "author": "Patricio Mora",
+      "category": "TERRITORIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-04T02:15:21.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-04-maule-impulsa-la-conservacion-del-queule-y-el-ruil-con-participacion-ciudadana",
@@ -15977,24 +15999,24 @@
   "counts": {
     "POESIA": 113,
     "LITERATURA": 57,
-    "MUSICA": 237,
+    "MUSICA": 238,
     "TEATRO": 109,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
     "PATRIMONIO": 458,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 104,
-    "TERRITORIO": 95
+    "TERRITORIO": 96
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 13,
-      "diario-el-centro": 146,
+      "diariotalca": 87,
+      "diario-el-centro": 147,
       "elmauleinforma": 161,
       "seremi-culturas": 239,
-      "diariotalca": 86,
       "rincon-literario": 48,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
