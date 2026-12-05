@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:03:07.069Z",
+  "generatedAt": "2026-12-05T06:47:38.539Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -146,6 +146,65 @@
       }
     },
     {
+      "id": "2026-12-04-ministerio-de-las-culturas-realizo-plenario-ciudadano-2026-un-encuentro-para-com",
+      "title": "Ministerio de las Culturas realizó Plenario Ciudadano 2026: un encuentro para compartir miradas",
+      "summary": "El Centro Cultural CEINA fue escenario de una jornada que reunió a representantes del mundo cultural, instituciones públicas y organizaciones vinculadas al libro y la lectura. El encuentro permitió compartir experiencias, reflexionar sobre los desafíos de la inteligencia artificial y conversar sobre",
+      "link": "https://www.cultura.gob.cl/actualidad/ministerio-de-las-culturas-realizo-plenario-ciudadano-2026-un-encuentro-para-compartir-miradas/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-04T18:09:07.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-04-notho-espacio-invita-a-recorrer-un-bosque-en-la-galeria-gabriela-mistral",
+      "title": "“NOTHO-ESPACIO” invita a recorrer un bosque en la Galería Gabriela Mistral",
+      "summary": "La exposición de la artista Tamara Müller Vega y el diseñador arquitectónico Pablo Espinoza Uyevich reúne ramas de árboles nativos, estructuras industriales y agua en circulación para explorar las conexiones entre la ciudad y el bosque. Abierta al público desde el viernes 11 de diciembre, con entrad",
+      "link": "https://www.cultura.gob.cl/agendacultural/notho-espacio-invita-a-recorrer-un-bosque-en-la-galeria-gabriela-mistral/",
+      "author": "alecaros",
+      "category": "ARTES_VISUALES",
+      "source": "seremi-culturas",
+      "date": "2026-12-04T15:45:33.000Z",
+      "image": "",
+      "event": {
+        "text": "11 de diciembre",
+        "start": "2026-12-11T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-04-declaracion-publica",
+      "title": "Declaración pública",
+      "summary": "Ante la noticia falsa difundida ayer por redes sociales, donde se afirma que el Gobierno y el Ministerio de las Culturas, las Artes y el Patrimonio se niega a pagar la pensión heredada a la viuda de Patricio Guzman, Premio Nacional de Artes de la Representación y Audiovisuales 2023, la institución d",
+      "link": "https://www.cultura.gob.cl/actualidad/declaracion-publica-5/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-04T15:24:57.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-04-pilar-delgado-y-javier-contreras-reciben-los-premios-regionales-de-la-musica-202",
+      "title": "Pilar Delgado y Javier Contreras reciben los Premios Regionales de la Música 2026",
+      "summary": "En una emotiva ceremonia realizada en la Universidad de Magallanes, la Seremi de las Culturas, las Artes y el Patrimonio distinguió a la pianista en la categoría Proyección y al guitarrista y compositor en Trayectoria, inaugurando este reconocimiento en la región.",
+      "link": "https://www.cultura.gob.cl/actualidad/pilar-delgado-y-javier-contreras-reciben-los-premios-regionales-de-la-musica-2026/",
+      "author": "magallanes",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-04T14:46:48.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-04-detienen-a-dos-turistas-franceses-por-fumar-en-parque-nacional-torres-del-paine",
+      "title": "Detienen a dos turistas franceses por fumar en Parque Nacional Torres del Paine",
+      "summary": "Un registro audiovisual del incidente se viralizó en redes sociales y generó reacciones. La conducta representa un riesgo para la flora, fauna y visitantes del área protegida. The post Detienen a dos turistas franceses por fumar en Parque Nacional Torres del Paine appeared first on Diario El Centro ",
+      "link": "https://www.diarioelcentro.cl/2026/12/04/detienen-a-dos-turistas-franceses-por-fumar-en-parque-nacional-torres-del-paine/",
+      "author": "Patricio Mora",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-04T12:58:02.000Z",
+      "image": ""
+    },
+    {
       "id": "2026-12-04-obra-teatral-cuestion-de-ubicacion-del-taller-de-teatro-dirigido-por-yasmin-ludu",
       "title": "Obra teatral: “Cuestión de Ubicación” del taller de teatro dirigido por Yasmín Ludueñas",
       "summary": "del taller de teatro dirigido por Yasmín Ludueñas · \"Cuestión de ubicación\", escrita en 1980 por Juan Radrigán, retrata la historia · de una familia chilena que, en su aspiración por formar parte del nuevo mundo · de la oportunidad y el consumo, se ve sumergida en la relación contradictoria · entre ",
@@ -279,38 +338,6 @@
       "source": "seremi-culturas",
       "date": "2026-12-03T15:28:02.000Z",
       "image": ""
-    },
-    {
-      "id": "2026-12-03-inauguracion-exposicion-territorio-y-afectos-de-paulo-zapata",
-      "title": "Inauguración exposición: \"“Territorio y afectos” de Paulo Zapata",
-      "summary": "de Paulo Zapata · El territorio no se mide en kilómetros; se mide en los pies que caminan el · asfalto, en las manos que trabajan la tierra y en los rostros que resisten el paso · del tiempo, porque un lugar es ﬁnalmente la suma de los afectos que lo · habitan. Estas fotografías capturan el pulso ho",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "FOTOGRAFIA",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-03T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "3 de diciembre (Jueves) · 12:00",
-        "start": "2026-12-03T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-03-presentacion-del-libro-omar-gatica-rivera-impronta-vital-en-la-geografia-visual",
-      "title": "Presentación del libro: “Omar Gatica Rivera. Impronta vital en la geografía visual”",
-      "summary": "Impronta vital en la geografía visual” · Durante casi cinco décadas, el pintor chileno Omar Gatica dedicó su vida a la · creación, a la docencia y a la reﬂexión artística. Llegó a ser reconocido como · uno de los referentes dentro del neoexpresionismo chileno de los años ‘80 y su · producción se car",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "ARTES_VISUALES",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-03T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "3 de diciembre (Jueves) · 12:30",
-        "start": "2026-12-03T12:00:00.000Z"
-      }
     },
     {
       "id": "2026-12-02-beca-de-rotary-club-talca-abre-oportunidades-de-intercambio-escolar-a-estudiante",
@@ -867,7 +894,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -1400,7 +1427,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -2113,7 +2140,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -2704,7 +2731,7 @@
       "image": "",
       "event": {
         "text": "viernes 13",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -3392,7 +3419,7 @@
       "image": "",
       "event": {
         "text": "4 de noviembre",
-        "start": "2026-11-04T12:00:00.000Z"
+        "start": "2027-11-04T12:00:00.000Z"
       }
     },
     {
@@ -4209,7 +4236,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -4235,7 +4262,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -4954,7 +4981,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-04T12:00:00.000Z"
+        "start": "2026-12-11T12:00:00.000Z"
       }
     },
     {
@@ -16003,20 +16030,20 @@
     "TEATRO": 109,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 458,
-    "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 104,
+    "PATRIMONIO": 461,
+    "FOTOGRAFIA": 27,
+    "CINE_MEDIOS": 105,
     "TERRITORIO": 96
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "ext-utalca-programa": 13,
+      "ext-utalca-programa": 11,
+      "seremi-culturas": 243,
+      "diario-el-centro": 148,
       "diariotalca": 87,
-      "diario-el-centro": 147,
       "elmauleinforma": 161,
-      "seremi-culturas": 239,
       "rincon-literario": 48,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
