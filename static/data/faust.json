@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:04:38.505Z",
+  "generatedAt": "2026-12-07T21:32:49.944Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -144,6 +144,54 @@
         "text": "9 de diciembre (Miércoles) · 12:00",
         "start": "2026-12-09T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-07-conaf-declaro-contenido-el-incendio-forestal-mas-destructivo-de-la-actual-tempor",
+      "title": "CONAF declaró contenido el incendio forestal más destructivo de la actual temporada 2026-2027",
+      "summary": "¿Qué ocurrió? Resultados positivos logró CONAF Maule en el combate al incendio forestal denominado como Los Litres y que afectó 50 hectáreas de bosques y plantaciones en Pencahue. La emergencia se originó en la tarde del sábado 5 de diciembre en el sector rural de Botalcura, aparentemente, debido a ",
+      "link": "https://diariotalca.cl/conaf-declaro-contenido-el-incendio-forestal-mas-destructivo-de-la-actual-temporada-2026-2027/",
+      "author": "Hernán Espinoza",
+      "category": "TERRITORIO",
+      "source": "diariotalca",
+      "date": "2026-12-07T09:05:56.000Z",
+      "image": "",
+      "event": {
+        "text": "5 de diciembre",
+        "start": "2026-12-05T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-07-ciudad-musical-2026-llevara-la-musica-de-el-cascanueces-a-nueve-espacios-de-talc",
+      "title": "Ciudad Musical 2026 llevará la música de «El cascanueces» a nueve espacios de Talca",
+      "summary": "¿De qué se trata? Llevar la música a los lugares donde transcurre la vida cotidiana es el propósito de una nueva edición de Ciudad Musical, iniciativa de extensión del Teatro Regional del Maule (TRM), cuyo ciclo este año presentará una selección de El cascanueces, de Piotr Ilich Chaikovski, en disti",
+      "link": "https://diariotalca.cl/ciudad-musical-2026-llevara-la-musica-de-el-cascanueces-a-nueve-espacios-de-talca/",
+      "author": "Hernán Espinoza",
+      "category": "MUSICA",
+      "source": "diariotalca",
+      "date": "2026-12-07T09:00:28.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-07-ministerio-de-agricultura-implementa-nuevo-seguro-gratuito-contra-ataques-de-ani",
+      "title": "Ministerio de Agricultura implementa nuevo seguro gratuito contra ataques de animales silvestres",
+      "summary": "¿De qué se trata? Con el objetivo de fortalecer la protección del sector pecuario, el Ministerio de Agricultura, a través de Agroseguros, implementó un nuevo Seguro Colectivo contra Ataque de Animales, que beneficiará a 189.585 productores en todo el país. El seguro, cuya cobertura comienza este 2 d",
+      "link": "https://diariotalca.cl/ministerio-de-agricultura-implementa-nuevo-seguro-gratuito-contra-ataques-de-animales-silvestres/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-07T09:00:16.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-06-inauguran-parque-quizapu-nueva-area-protegida-privada-resguardara-2-205-hectarea",
+      "title": "Inauguran Parque Quizapú: nueva área protegida privada resguardará 2.205 hectáreas de la cordillera del Maule",
+      "summary": "Con la inauguración del Parque Quizapú, 2.205 hectáreas de la cordillera del Maule quedan protegidas a perpetuidad. Ubicado en la comuna de San Clemente, este nuevo espacio de conservación resguarda una valiosa diversidad de ecosistemas, especies nativas y paisajes propios de la cordillera mediterrá",
+      "link": "https://elmauleinforma.cl/inauguran-parque-quizapu-nueva-area-protegida-privada-resguardara-2-205-hectareas-de-la-cordillera-del-maule/",
+      "author": "Redacción El Maule Informa",
+      "category": "TERRITORIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-06T23:00:10.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-06-mas-de-45-mil-personas-se-movilizaron-en-todo-chile-en-una-nueva-jornada-del-dia",
@@ -16175,23 +16223,23 @@
   "counts": {
     "POESIA": 113,
     "LITERATURA": 59,
-    "MUSICA": 238,
+    "MUSICA": 239,
     "TEATRO": 109,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 470,
+    "PATRIMONIO": 471,
     "FOTOGRAFIA": 27,
     "CINE_MEDIOS": 105,
-    "TERRITORIO": 98
+    "TERRITORIO": 100
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 9,
-      "elmauleinforma": 167,
+      "diariotalca": 92,
+      "elmauleinforma": 168,
       "diario-el-centro": 150,
-      "diariotalca": 89,
       "rincon-literario": 49,
       "seremi-culturas": 247,
       "soymaule-agenda": 8,
