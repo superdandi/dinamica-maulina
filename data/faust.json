@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:32:49.944Z",
+  "generatedAt": "2026-12-08T10:21:00.573Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -144,6 +144,72 @@
         "text": "9 de diciembre (Miércoles) · 12:00",
         "start": "2026-12-09T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-07-estudiantes-celebran-el-dia-del-cine-chileno-con-exhibiciones-y-conversatorios",
+      "title": "Estudiantes celebran el Día del Cine Chileno con exhibiciones y conversatorios",
+      "summary": "El Cine Arte de Viña del Mar e Insomnia Teatro Condell de Valparaíso abrieron sus puertas para recibir a jóvenes mediante espacios de apreciación y comprensión del lenguaje cinematográfico.",
+      "link": "https://www.cultura.gob.cl/actualidad/estudiantes-celebran-el-dia-del-cine-chileno-con-exhibiciones-y-conversatorios/",
+      "author": "valparaiso",
+      "category": "TEATRO",
+      "source": "seremi-culturas",
+      "date": "2026-12-07T19:54:20.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-07-mas-de-mil-ninos-ninas-y-adolescentes-participaron-en-cecrea-coyhaique-2026",
+      "title": "Más de mil niños, niñas y adolescentes participaron en Cecrea Coyhaique 2026",
+      "summary": "El programa del Ministerio de las Culturas, las Artes y el Patrimonio cerró su temporada anual de laboratorios creativos, escuchas y experiencias que integraron las artes, las ciencias, la tecnología y la sustentabilidad.",
+      "link": "https://www.cultura.gob.cl/destacado-region/mas-de-mil-ninos-ninas-y-adolescentes-participaron-en-cecrea-coyhaique-2026/",
+      "author": "aysen",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-07T18:59:40.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-07-ricardo-correa-asume-la-presidencia-de-la-mesa-de-seguridad-de-la-cchc-maule",
+      "title": "Ricardo Correa asume la presidencia de la Mesa de Seguridad de la CChC Maule",
+      "summary": "Ricardo Correa fue nombrado nuevo presidente de la Mesa de Seguridad de la Cámara Chilena de la Construcción (CChC) Maule, espacio orientado a promover una cultura preventiva y a fortalecer las buenas prácticas en materia de seguridad y salud laboral en las empresas socias del gremio. Dos décadas de",
+      "link": "https://elmauleinforma.cl/ricardo-correa-asume-la-presidencia-de-la-mesa-de-seguridad-de-la-cchc-maule/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-07T18:54:42.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-07-exitoso-cierre-tuvo-expo-mundo-rural-2026",
+      "title": "Exitoso cierre tuvo Expo Mundo Rural 2026",
+      "summary": "Tras 8 años de espera regresó una de las principales vitrinas para la agricultura familiar campesina. Se trató de Expo Mundo Rural Maule, que en su séptima versión congregó a 23 mil ochocientas personas durante los 3 días. La última fue la más visitada y tuvo su broche de oro con la presentación del",
+      "link": "https://elmauleinforma.cl/exitoso-cierre-tuvo-expo-mundo-rural-2026/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-07T17:00:58.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-07-vestigios-utalca-presenta-juego-de-realidad-aumentada-sobre-patrimonio-regional",
+      "title": "Vestigios: UTalca presenta juego de realidad aumentada sobre patrimonio regional",
+      "summary": "La iniciativa del Laboratorio MauleTec de la UTalca combina un juego de mesa y una aplicación móvil para acercar el patrimonio regional a nuevas generaciones. The post Vestigios: UTalca presenta juego de realidad aumentada sobre patrimonio regional appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/07/vestigios-utalca-presenta-juego-de-realidad-aumentada-sobre-patrimonio-regional/",
+      "author": "Patricio Mora",
+      "category": "PATRIMONIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-07T14:15:17.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-07-gestion-municipal-de-curico-rinde-balance-de-transparencia-y-proyeccion-para-el-",
+      "title": "Gestión Municipal de Curicó rinde balance de transparencia y proyección para el futuro",
+      "summary": "En una jornada marcada por la alta participación ciudadana y el compromiso con la transparencia, la Municipalidad de Curicó llevó a cabo un balance detallado de su gestión correspondiente al periodo 2025-2026, estableciendo además los pilares y proyecciones estratégicas para el año 2027. El encuentr",
+      "link": "https://elmauleinforma.cl/gestion-municipal-de-curico-rinde-balance-de-transparencia-y-proyeccion-para-el-futuro/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-07T13:00:36.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-07-conaf-declaro-contenido-el-incendio-forestal-mas-destructivo-de-la-actual-tempor",
@@ -1276,7 +1342,7 @@
       "image": "",
       "event": {
         "text": "7 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -3076,7 +3142,7 @@
       "image": "",
       "event": {
         "text": "el 7 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -3235,7 +3301,7 @@
       "image": "",
       "event": {
         "text": "7 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -3416,7 +3482,7 @@
       "image": "",
       "event": {
         "text": "este lunes",
-        "start": "2026-12-07T12:00:00.000Z"
+        "start": "2026-12-14T12:00:00.000Z"
       }
     },
     {
@@ -3930,7 +3996,7 @@
       "image": "",
       "event": {
         "text": "al 07 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -4081,7 +4147,7 @@
       "image": "",
       "event": {
         "text": "7 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -4244,7 +4310,7 @@
       "image": "",
       "event": {
         "text": "este lunes",
-        "start": "2026-12-07T12:00:00.000Z"
+        "start": "2026-12-14T12:00:00.000Z"
       }
     },
     {
@@ -4752,7 +4818,7 @@
       "image": "",
       "event": {
         "text": "7 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -5815,7 +5881,7 @@
       "image": "",
       "event": {
         "text": "7 de noviembre",
-        "start": "2026-11-07T12:00:00.000Z"
+        "start": "2027-11-07T12:00:00.000Z"
       }
     },
     {
@@ -16224,10 +16290,10 @@
     "POESIA": 113,
     "LITERATURA": 59,
     "MUSICA": 239,
-    "TEATRO": 109,
+    "TEATRO": 110,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 471,
+    "PATRIMONIO": 476,
     "FOTOGRAFIA": 27,
     "CINE_MEDIOS": 105,
     "TERRITORIO": 100
@@ -16237,11 +16303,11 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 9,
+      "seremi-culturas": 249,
+      "elmauleinforma": 171,
+      "diario-el-centro": 151,
       "diariotalca": 92,
-      "elmauleinforma": 168,
-      "diario-el-centro": 150,
       "rincon-literario": 49,
-      "seremi-culturas": 247,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
       "lacandelariacultura": 10,
