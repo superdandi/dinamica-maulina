@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:21:00.573Z",
+  "generatedAt": "2026-12-09T01:44:20.451Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -143,6 +143,47 @@
         "kind": "program",
         "text": "9 de diciembre (Miércoles) · 12:00",
         "start": "2026-12-09T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-08-todo-listo-para-la-gran-feria-de-innovacion-y-emprendimiento-del-maule-finem-202",
+      "title": "Todo listo para la gran Feria de Innovación y Emprendimiento del Maule FINEM 2026",
+      "summary": "Este miércoles 9 de diciembre, el Hotel Casino Talca será escenario de FINEM 2026, la Feria de Innovación y Emprendimiento del Maule, una iniciativa que reunirá a emprendedores, empresas, instituciones públicas, universidades y centros de investigación, en una jornada gratuita y abierta a toda la fa",
+      "link": "https://elmauleinforma.cl/todo-listo-para-la-gran-feria-de-innovacion-y-emprendimiento-del-maule-finem-2026/",
+      "author": "Redacción El Maule Informa",
+      "category": "TEATRO",
+      "source": "elmauleinforma",
+      "date": "2026-12-08T13:13:13.000Z",
+      "image": "",
+      "event": {
+        "text": "9 de diciembre",
+        "start": "2026-12-09T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-08-alerta-en-el-maule-prohiben-el-bano-en-playa-de-licanten-por-presencia-de-fragat",
+      "title": "Alerta en el Maule: prohíben el baño en playa de Licantén por presencia de fragata portuguesa",
+      "summary": "La restricción contempla un perímetro específico del balneario y estará sujeta a evaluaciones sanitarias. Autoridades llaman a evitar el contacto con esta especie, incluso si está muerta. The post Alerta en el Maule: prohíben el baño en playa de Licantén por presencia de fragata portuguesa appeared ",
+      "link": "https://www.diarioelcentro.cl/2026/12/08/alerta-en-el-maule-prohiben-el-bano-en-playa-de-licanten-por-presencia-de-fragata-portuguesa/",
+      "author": "Patricio Mora",
+      "category": "TERRITORIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-08T12:39:08.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-08-nueve-conciertos-vespertinos-contempla-la-59-temporada-de-las-semanas-musicales-",
+      "title": "Nueve conciertos vespertinos contempla la 59ª Temporada de las Semanas Musicales de Frutillar",
+      "summary": "Entre el 27 de enero y el 4 de febrero de 2027 se desarrollarán los nueve conciertos vespertinos de la 59ª Temporada de las Semanas Musicales de Frutillar. La programación reunirá a bandas, orquestas y coros provenientes de Copiapó, Valparaíso, Santiago, Concepción y la Región de Los Lagos. Las pres",
+      "link": "https://elmauleinforma.cl/nueve-conciertos-vespertinos-contempla-la-59a-temporada-de-las-semanas-musicales-de-frutillar/",
+      "author": "Redacción El Maule Informa",
+      "category": "MUSICA",
+      "source": "elmauleinforma",
+      "date": "2026-12-08T12:00:35.000Z",
+      "image": "",
+      "event": {
+        "text": "el 27 de enero",
+        "start": "2027-01-27T12:00:00.000Z"
       }
     },
     {
@@ -2048,7 +2089,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-08T12:00:00.000Z"
+        "start": "2026-12-15T12:00:00.000Z"
       }
     },
     {
@@ -2835,7 +2876,7 @@
       "image": "",
       "event": {
         "text": "8 de noviembre",
-        "start": "2026-11-08T12:00:00.000Z"
+        "start": "2027-11-08T12:00:00.000Z"
       }
     },
     {
@@ -2931,7 +2972,7 @@
       "image": "",
       "event": {
         "text": "8 de noviembre",
-        "start": "2026-11-08T12:00:00.000Z"
+        "start": "2027-11-08T12:00:00.000Z"
       }
     },
     {
@@ -3338,7 +3379,7 @@
       "image": "",
       "event": {
         "text": "8 de noviembre",
-        "start": "2026-11-08T12:00:00.000Z"
+        "start": "2027-11-08T12:00:00.000Z"
       }
     },
     {
@@ -4325,7 +4366,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-08T12:00:00.000Z"
+        "start": "2026-12-15T12:00:00.000Z"
       }
     },
     {
@@ -7593,7 +7634,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-08T12:00:00.000Z"
+        "start": "2026-12-15T12:00:00.000Z"
       }
     },
     {
@@ -16289,23 +16330,23 @@
   "counts": {
     "POESIA": 113,
     "LITERATURA": 59,
-    "MUSICA": 239,
-    "TEATRO": 110,
+    "MUSICA": 240,
+    "TEATRO": 111,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
     "PATRIMONIO": 476,
     "FOTOGRAFIA": 27,
     "CINE_MEDIOS": 105,
-    "TERRITORIO": 100
+    "TERRITORIO": 101
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 9,
+      "elmauleinforma": 173,
+      "diario-el-centro": 152,
       "seremi-culturas": 249,
-      "elmauleinforma": 171,
-      "diario-el-centro": 151,
       "diariotalca": 92,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
