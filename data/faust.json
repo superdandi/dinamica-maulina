@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:13:05.233Z",
+  "generatedAt": "2026-12-10T13:43:58.981Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -96,6 +96,110 @@
         "text": "10 de diciembre (Jueves) · 12:00",
         "start": "2026-12-10T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-10-rio-de-janeiro-florianopolis-y-buenos-aires-lideran-las-preferencias-internacion",
+      "title": "Río de Janeiro, Florianópolis y Buenos Aires lideran las preferencias internacionales de los chilenos para el verano 2027",
+      "summary": "Río de Janeiro, Florianópolis y Buenos Aires encabezan las preferencias internacionales de los pasajeros de LATAM con origen en Chile para viajar entre el 1 de enero y el 28 de febrero de 2027. Miami y Lima completan los cinco destinos más demandados, mientras que, dentro del país, destacan Antofaga",
+      "link": "https://elmauleinforma.cl/rio-de-janeiro-florianopolis-y-buenos-aires-lideran-las-preferencias-internacionales-de-los-chilenos-para-el-verano-2027/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-10T01:00:26.000Z",
+      "image": "",
+      "event": {
+        "text": "el 1 de enero",
+        "start": "2027-01-01T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-10-jorge-zabaleta-y-pancho-saavedra-lideran-como-la-dupla-de-amigos-favorita-de-los",
+      "title": "Jorge Zabaleta y Pancho Saavedra lideran como la dupla de amigos favorita de los medios según encuesta 5C",
+      "summary": "La dupla televisiva compuesta por Jorge Zabaleta y Pancho Saavedra se consolidó como la pareja de amigos favorita de los medios de comunicación en Chile, alcanzando un 21% de las preferencias. Así lo reveló la más reciente edición de la encuesta semanal 5C, estudio que además radiografió los hábitos",
+      "link": "https://elmauleinforma.cl/jorge-zabaleta-y-pancho-saavedra-lideran-como-la-dupla-de-amigos-favorita-de-los-medios-segun-encuesta-5c/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-10T00:30:45.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-10-tati-rosales-lanzo-ahora-juego-solito-un-libro-para-motivar-a-los-ninos-a-jugar-",
+      "title": "Tati Rosales lanzó “Ahora juego solito”: Un libro para motivar a los niños a jugar por sí mismos",
+      "summary": "Burbujas, resbalines, pintacaritas y un cuento leído por su propia autora. Así fue el lanzamiento de Ahora juego solito, el nuevo libro de la autora chilena Tati Rosales, que reunió el sábado 28 de noviembre a más de 160 personas, entre niños y adultos, en el Jardín Otoñal de Las Condes. El lanzamie",
+      "link": "https://elmauleinforma.cl/tati-rosales-lanzo-ahora-juego-solito-un-libro-para-motivar-a-los-ninos-a-jugar-por-si-mismos/",
+      "author": "Redacción El Maule Informa",
+      "category": "LITERATURA",
+      "source": "elmauleinforma",
+      "date": "2026-12-10T00:00:55.000Z",
+      "image": "",
+      "event": {
+        "text": "28 de noviembre",
+        "start": "2026-11-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-09-noche-de-todas-las-artes-una-invitacion-a-recorrer-la-ciudad-y-sus-espacios-cult",
+      "title": "Noche de Todas las Artes: una invitación a recorrer la ciudad y sus espacios culturales en familia",
+      "summary": "El viernes 11 de diciembre, entre las 17:00 y las 22:00 horas, la jornada gratuita reunirá música, danza y artes visuales. En Concepción, la Feria Fondart contará con 24 stands frente a la Pinacoteca de la Universidad de Concepción. Una cartografía digital permitirá ubicar más de 50 espacios cultura",
+      "link": "https://www.cultura.gob.cl/agendacultural/noche-de-todas-las-artes-una-invitacion-a-recorrer-la-ciudad-y-sus-espacios-culturales-en-familia/",
+      "author": "biobio",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-09T18:52:19.000Z",
+      "image": "",
+      "event": {
+        "text": "11 de diciembre",
+        "start": "2026-12-11T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-09-tras-recorrer-cuatro-localidades-proyecto-fondart-impronta-de-un-humedal-en-ayse",
+      "title": "Tras recorrer cuatro localidades, proyecto Fondart “Impronta de un Humedal en Aysén” inicia edición de revista comunitaria y prepara exposición en Coyhaique",
+      "summary": "La iniciativa vinculó fotografía experimental, memoria local y valoración de los humedales. El proceso culminará en mayo de 2027 con una exposición colectiva en Coyhaique.",
+      "link": "https://www.cultura.gob.cl/agendacultural/tras-recorrer-cuatro-localidades-proyecto-fondart-impronta-de-un-humedal-en-aysen-inicia-edicion-de-revista-comunitaria-y-prepara-exposicion-en-coyhaique/",
+      "author": "aysen",
+      "category": "FOTOGRAFIA",
+      "source": "seremi-culturas",
+      "date": "2026-12-09T18:42:54.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-09-masiva-convocatoria-marco-jornada-de-celebracion-de-la-cultura-afrodescendiente-",
+      "title": "Masiva convocatoria marcó jornada de celebración de la cultura afrodescendiente en Arica",
+      "summary": "Afro Arica fue organizado de manera conjunta por la Seremi de las Culturas, las Artes y el Patrimonio, la Mesa Regional Afrodescendiente de las Artes y el Patrimonio y la Municipalidad de Arica, consolidándose como un espacio de encuentro ciudadano y difusión de la cultura viva del territorio.",
+      "link": "https://www.cultura.gob.cl/actualidad/masiva-convocatoria-marco-jornada-de-celebracion-de-la-cultura-afrodescendiente-en-arica/",
+      "author": "arica",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-09T15:29:09.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-09-unidad-de-publicos-y-territorios-extiende-la-apertura-de-su-refugio-climatico-en",
+      "title": "Unidad de Públicos y Territorios extiende la apertura de su Refugio Climático en CEINA con nuevas actividades culturales gratuitas",
+      "summary": "El espacio cultural, vegetal y ciudadano estará abierto hasta el 24 de enero de 2027. Un hotel de plantas, conciertos biosonoros, bingos, talleres y encuentros son algunas de las iniciativas que los asistentes podrán disfrutar.",
+      "link": "https://www.cultura.gob.cl/agendacultural/unidad-de-publicos-y-territorios-extiende-la-apertura-de-su-refugio-climatico-en-ceina-con-nuevas-actividades-culturales-gratuitas/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-09T14:49:57.000Z",
+      "image": "",
+      "event": {
+        "text": "el 24 de enero",
+        "start": "2027-01-24T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-09-puntos-de-cultura-comunitaria-de-magallanes-dan-paso-clave-para-fortalecer-su-or",
+      "title": "Puntos de Cultura Comunitaria de Magallanes dan paso clave para fortalecer su organización",
+      "summary": "El Tercer Encuentro Participativo Regional, realizado en Punta Arenas, reunió a representantes de 10 Puntos de Cultura Comunitaria de la Región, quienes aprobaron por unanimidad la composición de la Asamblea Regional y definieron las comisiones que impulsarán la coordinación, representación y trabaj",
+      "link": "https://www.cultura.gob.cl/actualidad/puntos-de-cultura-comunitaria-de-magallanes-dan-paso-clave-para-fortalecer-su-organizacion/",
+      "author": "magallanes",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-09T12:58:48.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-09-16-ciclo-de-cine-inmunda-navidad-iii-el-regreso-de-kevin",
@@ -4059,7 +4163,7 @@
       "image": "",
       "event": {
         "text": "9 de noviembre",
-        "start": "2026-11-09T12:00:00.000Z"
+        "start": "2027-11-09T12:00:00.000Z"
       }
     },
     {
@@ -4892,7 +4996,7 @@
       "image": "",
       "event": {
         "text": "este miércoles",
-        "start": "2026-12-09T12:00:00.000Z"
+        "start": "2026-12-16T12:00:00.000Z"
       }
     },
     {
@@ -5363,7 +5467,7 @@
       "image": "",
       "event": {
         "text": "miércoles 20",
-        "start": "2026-12-09T12:00:00.000Z"
+        "start": "2026-12-16T12:00:00.000Z"
       }
     },
     {
@@ -5785,7 +5889,7 @@
       "image": "",
       "event": {
         "text": "miércoles 14",
-        "start": "2026-12-09T12:00:00.000Z"
+        "start": "2026-12-16T12:00:00.000Z"
       }
     },
     {
@@ -16392,13 +16496,13 @@
   ],
   "counts": {
     "POESIA": 113,
-    "LITERATURA": 59,
+    "LITERATURA": 60,
     "MUSICA": 240,
     "TEATRO": 111,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 477,
-    "FOTOGRAFIA": 27,
+    "PATRIMONIO": 483,
+    "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 107,
     "TERRITORIO": 103
   },
@@ -16407,10 +16511,10 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 9,
+      "elmauleinforma": 176,
+      "seremi-culturas": 254,
       "diariotalca": 95,
       "diario-el-centro": 154,
-      "elmauleinforma": 173,
-      "seremi-culturas": 249,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
