@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:43:58.981Z",
+  "generatedAt": "2026-12-11T07:58:44.381Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -82,6 +82,47 @@
       }
     },
     {
+      "id": "2026-12-10-semana-de-la-educacion-artistica-presenta-su-lema-imagina-conectarnos-e-inicia-l",
+      "title": "Semana de la Educación Artística presenta su lema “Imagina conectarnos” e inicia la celebración de sus 15 años",
+      "summary": "En un Encuentro de Instituciones Colaboradoras realizado este miércoles en Santiago, la SEA 2027 -que se realizará del 10 y al 16 de mayo- anunció su ciclo temático 2027–2028 dedicado a “Las conexiones”. Su nueva propuesta invita a comunidades educativas, culturales y territoriales a imaginar otras ",
+      "link": "https://www.cultura.gob.cl/actualidad/semana-de-la-educacion-artistica-presenta-su-lema-imagina-conectarnos-e-inicia-la-celebracion-de-sus-15-anos/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-10T18:08:15.000Z",
+      "image": "",
+      "event": {
+        "text": "al 16 de mayo",
+        "start": "2027-05-16T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-10-rockodromo-2026-tendra-streaming-en-vivo-y-confirma-puntos-de-acceso-al-terminal",
+      "title": "Rockódromo 2026 tendrá streaming en vivo y confirma puntos de acceso al Terminal de Pasajeros de Valparaíso",
+      "summary": "La edición número 22 del festival organizado por el Ministerio de las Culturas, las Artes y el Patrimonio comienza este viernes en el Teatro Mauri, para luego dar paso a las dos jornadas de conciertos masivos al aire libre (12 y 13 de diciembre). Entrada liberada (previa descarga de tickets).",
+      "link": "https://www.cultura.gob.cl/agendacultural/rockodromo-2026-tendra-streaming-en-vivo-y-confirma-puntos-de-acceso-al-terminal-de-pasajeros-de-valparaiso/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-10T15:55:18.000Z",
+      "image": "",
+      "event": {
+        "text": "13 de diciembre",
+        "start": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-10-valparaiso-albergo-el-primer-congreso-regional-de-puntos-de-cultura-comunitaria",
+      "title": "Valparaíso albergó el Primer Congreso Regional de Puntos de Cultura Comunitaria",
+      "summary": "Durante dos jornadas se llevaron a cabo conversatorios, presentaciones sobre experiencias de organizaciones, ferias y stands de cultura comunitaria, además de diversas muestras artísticas. Actualmente, la Región de Valparaíso cuenta con 89 organizaciones culturales de base comunitaria que trabajan j",
+      "link": "https://www.cultura.gob.cl/actualidad/valparaiso-albergo-el-primer-congreso-regional-de-puntos-de-cultura-comunitaria/",
+      "author": "valparaiso",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-10T12:39:42.000Z",
+      "image": ""
+    },
+    {
       "id": "2026-12-10-presentacion-del-libro-totila-albert-escultor-poeta-musico",
       "title": "Presentación del libro: “Tótila Albert: Escultor Poeta - Músico”",
       "summary": "Poeta - Músico” · Tótila Albert fue un creador chileno multifacético (escultor, poeta y músico) de · raíz alemana, cuya obra, aún poco explorada, articuló las tradiciones del siglo · XIX con las vanguardias de inicios del siglo XX. Este libro analiza su biografía y · propuesta estética desde una mir",
@@ -95,6 +136,21 @@
         "kind": "program",
         "text": "10 de diciembre (Jueves) · 12:00",
         "start": "2026-12-10T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-10-aseguran-que-el-manejo-agricola-es-clave-para-frenar-la-degradacion-de-los-suelo",
+      "title": "Aseguran que el manejo agrícola es clave para frenar la degradación de los suelos del Maule",
+      "summary": "¿Qué ocurrió? En el marco del Día Mundial del Suelo, celebrado recientemente el 5 de diciembre, la Escuela de Ingeniería en Recursos Naturales (IRN) de la UCM llama a poner el suelo en el centro de la discusión sobre agricultura y cambio climático en la región. A continuación, una opinión del direct",
+      "link": "https://diariotalca.cl/aseguran-que-el-manejo-agricola-es-clave-para-frenar-la-degradacion-de-los-suelos-del-maule/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-10T09:00:29.000Z",
+      "image": "",
+      "event": {
+        "text": "el 5 de diciembre",
+        "start": "2026-12-05T12:00:00.000Z"
       }
     },
     {
@@ -200,54 +256,6 @@
       "source": "seremi-culturas",
       "date": "2026-12-09T12:58:48.000Z",
       "image": ""
-    },
-    {
-      "id": "2026-12-09-16-ciclo-de-cine-inmunda-navidad-iii-el-regreso-de-kevin",
-      "title": "- 16 Ciclo de cine: “Inmunda navidad III: el regreso de Kevin”",
-      "summary": "",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "PATRIMONIO",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-09T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "9 de diciembre",
-        "start": "2026-12-09T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-09-la-charla-esta-centrada-en-la-vision-del-pueblo-mapuche-sobre-el-universo",
-      "title": "La charla está centrada en la visión del pueblo mapuche sobre el universo,",
-      "summary": "constelaciones, estaciones, principales astros y la relación entre el ser · humano y el Universo que le rodea. La imparte el profesor Cortés con · intervenciones musicales de Máximo González. · Talca y · Curicó",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "PATRIMONIO",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-09T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "9 de diciembre (Miércoles) · 19:30",
-        "start": "2026-12-09T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-09-quinta-sesion-catedra-hispanoamericana-oreste-plath-2026-reinstalacion-de-la-com",
-      "title": "Quinta sesión Cátedra Hispanoamericana Oreste Plath 2026: “Reinstalación de la Comisión Internacional Permanente de Folclor”",
-      "summary": "Plath 2026: “Reinstalación de la Comisión · Internacional Permanente de Folclor” · Expone: Yvaín Eltit, Profesor Facultad Derecho Universidad de Chile, presidente · Sociedad de Folclor Chileno y Comisión Internacional Permanente de Folclor. · Comentan: María Inés Palleiro, Investigadora CONICET, Uni",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "MUSICA",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-09T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "9 de diciembre (Miércoles) · 12:00",
-        "start": "2026-12-09T12:00:00.000Z"
-      }
     },
     {
       "id": "2026-12-09-multitudinaria-convocatoria-durante-el-paso-de-caravana-navidena-por-la-plaza-de",
@@ -2378,7 +2386,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-10T12:00:00.000Z"
+        "start": "2026-12-17T12:00:00.000Z"
       }
     },
     {
@@ -2803,7 +2811,7 @@
       "image": "",
       "event": {
         "text": "10 de noviembre",
-        "start": "2026-11-10T12:00:00.000Z"
+        "start": "2027-11-10T12:00:00.000Z"
       }
     },
     {
@@ -3472,7 +3480,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-10T12:00:00.000Z"
+        "start": "2026-12-17T12:00:00.000Z"
       }
     },
     {
@@ -4189,7 +4197,7 @@
       "image": "",
       "event": {
         "text": "el 10 de noviembre",
-        "start": "2026-11-10T12:00:00.000Z"
+        "start": "2027-11-10T12:00:00.000Z"
       }
     },
     {
@@ -4451,7 +4459,7 @@
       "image": "",
       "event": {
         "text": "10 de noviembre",
-        "start": "2026-11-10T12:00:00.000Z"
+        "start": "2027-11-10T12:00:00.000Z"
       }
     },
     {
@@ -5811,7 +5819,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-10T12:00:00.000Z"
+        "start": "2026-12-17T12:00:00.000Z"
       }
     },
     {
@@ -7712,7 +7720,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-10T12:00:00.000Z"
+        "start": "2026-12-17T12:00:00.000Z"
       }
     },
     {
@@ -16497,11 +16505,11 @@
   "counts": {
     "POESIA": 113,
     "LITERATURA": 60,
-    "MUSICA": 240,
+    "MUSICA": 239,
     "TEATRO": 111,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 483,
+    "PATRIMONIO": 485,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 107,
     "TERRITORIO": 103
@@ -16510,10 +16518,10 @@
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "ext-utalca-programa": 9,
+      "ext-utalca-programa": 6,
+      "seremi-culturas": 257,
+      "diariotalca": 96,
       "elmauleinforma": 176,
-      "seremi-culturas": 254,
-      "diariotalca": 95,
       "diario-el-centro": 154,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
