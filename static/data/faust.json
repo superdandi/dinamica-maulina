@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:58:44.381Z",
+  "generatedAt": "2026-12-12T01:24:30.485Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -78,6 +78,47 @@
       "event": {
         "kind": "program",
         "text": "11 de diciembre (Viernes) · 19:30",
+        "start": "2026-12-11T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-11-fia-lidero-encuentro-regional-para-proyectar-la-innovacion-silvoagropecuaria-del",
+      "title": "FIA lideró encuentro regional para proyectar la innovación silvoagropecuaria del Maule al 2036",
+      "summary": "¿Qué ocurrió? En dependencias de la Universidad de Talca se desarrolló este jueves el Encuentro Regional de Innovación Silvoagropecuaria de la Región del Maule, organizado por la Fundación para la Innovación Agraria (FIA) del Ministerio de Agricultura, con la participación del seremi de Agricultura,",
+      "link": "https://diariotalca.cl/fia-lidero-encuentro-regional-para-proyectar-la-innovacion-silvoagropecuaria-del-maule-al-2036/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-11T09:05:29.000Z",
+      "image": "",
+      "event": {
+        "text": "este jueves",
+        "start": "2026-12-17T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-11-reportaje-de-competa-a-talca-recuerdos-con-aroma-a-pan-de-jose-luis-ortiz",
+      "title": "REPORTAJE De Cómpeta a Talca, recuerdos con aroma a pan de José Luis Ortiz",
+      "summary": "Pudo ser con aroma a galletas. Pero José Luis Ortiz, competeño de la provincia de Málaga, optó por unirse en Talca a la tradición pandera española de apellidos como Juanicotena, Sánchez y Fernández. Nunca volvió a España y a los 82 años la salud ya no lo deja viajar (por Rodrigo Contreras Vergara) [",
+      "link": "https://diariotalca.cl/reportaje-de-competa-a-talca-recuerdos-con-aroma-a-pan-de-jose-luis-ortiz/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-11T09:00:35.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-10-muestra-nacional-de-dramaturgia-arriba-a-antofagasta",
+      "title": "Muestra Nacional de Dramaturgia arriba a Antofagasta",
+      "summary": "El 10 y 11 de diciembre, el Teatro Pedro de la Barra presentará dos de las diez puestas en escena de esta edición, con entrada liberada y descarga previa. Durante las mañanas, Catalina Devia y Jesús Urqueta, directores artísticos de la Muestra, dictarán un taller de dirección escénica y otro de dise",
+      "link": "https://www.cultura.gob.cl/eventos-actividades/muestra-nacional-de-dramaturgia-arriba-a-antofagasta/",
+      "author": "prensa",
+      "category": "TEATRO",
+      "source": "seremi-culturas",
+      "date": "2026-12-10T20:14:18.000Z",
+      "image": "",
+      "event": {
+        "text": "11 de diciembre",
         "start": "2026-12-11T12:00:00.000Z"
       }
     },
@@ -1373,7 +1414,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -1906,7 +1947,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -2619,7 +2660,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -3210,7 +3251,7 @@
       "image": "",
       "event": {
         "text": "viernes 13",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -4715,7 +4756,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -4741,7 +4782,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -5460,7 +5501,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-11T12:00:00.000Z"
+        "start": "2026-12-18T12:00:00.000Z"
       }
     },
     {
@@ -16506,21 +16547,21 @@
     "POESIA": 113,
     "LITERATURA": 60,
     "MUSICA": 239,
-    "TEATRO": 111,
+    "TEATRO": 112,
     "ARTES_VISUALES": 104,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 485,
+    "PATRIMONIO": 487,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 107,
     "TERRITORIO": 103
   },
   "feedStats": {
     "sources": 54,
-    "alive": 48,
+    "alive": 47,
     "itemsPerSource": {
       "ext-utalca-programa": 6,
-      "seremi-culturas": 257,
-      "diariotalca": 96,
+      "diariotalca": 98,
+      "seremi-culturas": 258,
       "elmauleinforma": 176,
       "diario-el-centro": 154,
       "rincon-literario": 49,
@@ -17106,7 +17147,7 @@
       "feed": "https://mav.utalca.cl/",
       "category": "PATRIMONIO",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": false
     }
   ]
