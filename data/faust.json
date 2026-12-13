@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:50:39.958Z",
+  "generatedAt": "2026-12-13T12:25:51.849Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -64,6 +64,50 @@
         "text": "15 de diciembre (Martes) · 19:00",
         "start": "2026-12-15T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-12-avanzan-soluciones-de-agua-potable-para-familias-de-cauquenes-con-inversion-en-o",
+      "title": "Avanzan soluciones de agua potable para familias de Cauquenes con inversión en obras y nuevos proyectos de APR",
+      "summary": "CAUQUENES.- El Gobierno continúa avanzando en el mejoramiento y la ampliación de la cobertura de agua potable rural en la comuna de Cauquenes, a través de obras de conservación de infraestructura existente y nuevos proyectos destinados a entregar este servicio básico a localidades que actualmente no",
+      "link": "https://elmauleinforma.cl/avanzan-soluciones-de-agua-potable-para-familias-de-cauquenes-con-inversion-en-obras-y-nuevos-proyectos-de-apr/",
+      "author": "Redacción El Maule Informa",
+      "category": "TERRITORIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-12T19:30:45.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-12-museo-deportivo-raul-narvaez-gomez-de-curico-ya-es-una-realidad",
+      "title": "Museo Deportivo Raúl Narváez Gómez de Curicó ya es una realidad",
+      "summary": "Un importante hito para el deporte curicano se concretó con la creación del Museo Deportivo Raúl Narváez Gómez de Curicó, un espacio destinado a poner en valor la historia deportiva local. El deporte es parte fundamental de la identidad de Curicó. Detrás de cada competencia, cada triunfo y cada depo",
+      "link": "https://elmauleinforma.cl/museo-deportivo-raul-narvaez-gomez-de-curico-ya-es-una-realidad/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-12T16:00:59.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-12-servicio-de-reinsercion-social-juvenil-estrena-inedito-podcast-sobre-historias-d",
+      "title": "Servicio de Reinserción Social Juvenil estrena inédito podcast sobre historias de vida y nuevas oportunidades",
+      "summary": ". ¿Cómo se reconstruye un proyecto de vida después de haber pasado por el sistema de justicia juvenil? ¿Qué oportunidades, apoyos y desafíos forman parte de un proceso de reinserción social? Estas son algunas de las preguntas que busca abordar el nuevo proyecto audiovisual del Servicio Nacional de R",
+      "link": "https://elmauleinforma.cl/servicio-de-reinsercion-social-juvenil-estrena-inedito-podcast-sobre-historias-de-vida-y-nuevas-oportunidades/",
+      "author": "Redacción El Maule Informa",
+      "category": "CINE_MEDIOS",
+      "source": "elmauleinforma",
+      "date": "2026-12-12T14:00:41.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-12-proyecto-ensamble-2030-debuta-con-dialogo-sobre-el-futuro-de-los-territorios",
+      "title": "Proyecto Ensamble 2030 debuta con diálogo sobre el futuro de los territorios",
+      "summary": "Con el propósito de impulsar nuevas formas de colaboración entre el conocimiento académico y las necesidades de los territorios, la Universidad de Talca y la Universidad de O’Higgins realizarán el Hito anual de Ensamble 2030 Valle Central, iniciativa desarrollada en el marco del proyecto Conocimient",
+      "link": "https://elmauleinforma.cl/proyecto-ensamble-2030-debuta-con-dialogo-sobre-el-futuro-de-los-territorios/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-12T12:00:53.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-12-orquesta-juvenil-de-pelarco-se-presentara-en-el-congreso-nacional-con-concierto-",
@@ -156,22 +200,6 @@
       "source": "seremi-culturas",
       "date": "2026-12-11T18:47:45.000Z",
       "image": ""
-    },
-    {
-      "id": "2026-12-11-exhibicion-de-documental-atahualpa-yupanqui-un-trashumante-dirigido-por-federico",
-      "title": "Exhibición de documental: “Atahualpa Yupanqui, un trashumante” dirigido por Federico Randazzo Abad",
-      "summary": "trashumante” dirigido por Federico Randazzo Abad · (93 minutos, filmado en Argentina, Francia y Japón) · Guitarrista y compositor, etnógrafo, recopilador, poeta, narrador y una especie · de sabio errante que recorrió el mundo como embajador de las culturas · americanas. El documental es un recorrido",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "PATRIMONIO",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-11T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "11 de diciembre (Viernes) · 19:30",
-        "start": "2026-12-11T12:00:00.000Z"
-      }
     },
     {
       "id": "2026-12-11-fia-lidero-encuentro-regional-para-proyectar-la-innovacion-silvoagropecuaria-del",
@@ -2850,7 +2878,7 @@
       "image": "",
       "event": {
         "text": "12 de noviembre",
-        "start": "2026-11-12T12:00:00.000Z"
+        "start": "2027-11-12T12:00:00.000Z"
       }
     },
     {
@@ -3449,7 +3477,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -4754,7 +4782,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -4817,7 +4845,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -5192,7 +5220,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -5399,7 +5427,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -5455,7 +5483,7 @@
       "image": "",
       "event": {
         "text": "sábado 24",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -5699,7 +5727,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -7656,7 +7684,7 @@
       "image": "",
       "event": {
         "text": "este sábado",
-        "start": "2026-12-12T12:00:00.000Z"
+        "start": "2026-12-19T12:00:00.000Z"
       }
     },
     {
@@ -8571,11 +8599,7 @@
       "category": "ARTES_VISUALES",
       "source": "seremi-culturas",
       "date": "2026-09-14T12:25:11.000Z",
-      "image": "",
-      "event": {
-        "text": "el 20 de octubre",
-        "start": "2027-10-20T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-14-gobierno-regional-y-seremi-de-las-culturas-fortalecen-la-programacion-de-espacio",
@@ -16626,20 +16650,20 @@
     "TEATRO": 112,
     "ARTES_VISUALES": 105,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 490,
+    "PATRIMONIO": 491,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 108,
-    "TERRITORIO": 104
+    "CINE_MEDIOS": 109,
+    "TERRITORIO": 105
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "ext-utalca-programa": 5,
+      "ext-utalca-programa": 4,
+      "elmauleinforma": 180,
       "diariotalca": 104,
       "diario-el-centro": 155,
       "seremi-culturas": 259,
-      "elmauleinforma": 176,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
