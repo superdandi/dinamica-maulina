@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:12:20.716Z",
+  "generatedAt": "2026-12-15T04:42:24.174Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -63,6 +63,69 @@
         "kind": "program",
         "text": "15 de diciembre (Martes) · 19:00",
         "start": "2026-12-15T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-14-dia-mundial-del-mono-por-que-se-celebra-y-las-especies-que-estan-en-peligro-de-e",
+      "title": "Día Mundial del Mono: por qué se celebra y las especies que están en peligro de extinción",
+      "summary": "La conmemoración busca promover la protección de estos animales. Un estudio científico advierte que el 67% de los taxones de primates evaluados enfrenta riesgo de extinción. The post Día Mundial del Mono: por qué se celebra y las especies que están en peligro de extinción appeared first on Diario El",
+      "link": "https://www.diarioelcentro.cl/2026/12/14/dia-mundial-del-mono-por-que-se-celebra-y-las-especies-que-estan-en-peligro-de-extincion/",
+      "author": "Diario El Centro Prensa",
+      "category": "TERRITORIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-14T16:06:55.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-14-ministerio-de-las-culturas-da-inicio-a-la-convocatoria-para-participar-en-el-dia",
+      "title": "Ministerio de las Culturas da inicio a la convocatoria para participar en el Día del Patrimonio en verano 2027",
+      "summary": "Bajo el lema “Donde vayas, hay patrimonio”, la segunda edición de esta fiesta ciudadana se realizará el sábado 23 de enero de 2027 en todo el país. Organizaciones sociales, museos y espacios culturales ya pueden inscribir sus actividades gratuitas en www.diadelpatrimonio.cl hasta el martes 19 de ene",
+      "link": "https://www.cultura.gob.cl/agendacultural/ministerio-de-las-culturas-da-inicio-a-la-convocatoria-para-participar-en-el-dia-del-patrimonio-en-verano-2027/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-14T15:48:16.000Z",
+      "image": "",
+      "event": {
+        "text": "23 de enero",
+        "start": "2027-01-23T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-14-orquesta-clasica-del-maule-cerrara-el-ano-con-dos-conciertos-navidenos-en-talca-",
+      "title": "Orquesta Clásica del Maule cerrará el año con dos conciertos navideños en Talca: uno será gratuito",
+      "summary": "Con una presentación gratuita en la Plaza de Armas y otra en el Teatro Regional del Maule, la agrupación interpretará clásicos navideños junto a la soprano Salem Quiroz. The post Orquesta Clásica del Maule cerrará el año con dos conciertos navideños en Talca: uno será gratuito appeared first on Diar",
+      "link": "https://www.diarioelcentro.cl/2026/12/14/orquesta-clasica-del-maule-cerrara-el-ano-con-dos-conciertos-navidenos-en-talca-uno-sera-gratuito/",
+      "author": "Patricio Mora",
+      "category": "MUSICA",
+      "source": "diario-el-centro",
+      "date": "2026-12-14T15:11:12.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-14-barrio-juan-pablo-ii-inaugura-mural-colectivo-que-rescata-sus-origenes",
+      "title": "Barrio Juan Pablo II inaugura mural colectivo que rescata sus orígenes",
+      "summary": "La obra, ubicada en la esquina de Fray Camilo Henríquez con Av. Brazil, fue creada por cerca de diez vecinas y vecinos junto al artista regional Jorge Canicura (CEJEC). Fue impulsado por el programa Quiero Mi Barrio del MINVU y la Seremi de las Culturas, las Artes y el Patrimonio.",
+      "link": "https://www.cultura.gob.cl/identidad-cultural-regional/barrio-juan-pablo-ii-inaugura-mural-colectivo-que-rescata-sus-origenes/",
+      "author": "magallanes",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-14T13:43:27.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-14-balance-de-gestion-del-alcalde-de-talca-al-cumplir-la-mitad-de-su-ultimo-mandato",
+      "title": "Balance de gestión del alcalde de Talca al cumplir la mitad de su último mandato",
+      "summary": "¿Cuál es el contexto? El 27 de octubre de 2024, con el 100% de las mesas escrutadas por el Servicio Electoral, Juan Carlos Díaz Avendaño selló su segunda reelección al frente de la municipalidad de Talca con 97.876 votos, equivalentes al 66,81% de los sufragios válidos. Aquella cifra lo instaló entr",
+      "link": "https://diariotalca.cl/balance-de-gestion-del-alcalde-de-talca-al-cumplir-la-mitad-de-su-ultimo-mandato/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-14T09:05:16.000Z",
+      "image": "",
+      "event": {
+        "text": "el 27 de octubre",
+        "start": "2027-10-27T12:00:00.000Z"
       }
     },
     {
@@ -2778,7 +2841,7 @@
       "image": "",
       "event": {
         "text": "14 de noviembre",
-        "start": "2026-11-14T12:00:00.000Z"
+        "start": "2027-11-14T12:00:00.000Z"
       }
     },
     {
@@ -3898,7 +3961,7 @@
       "image": "",
       "event": {
         "text": "este lunes",
-        "start": "2026-12-14T12:00:00.000Z"
+        "start": "2026-12-21T12:00:00.000Z"
       }
     },
     {
@@ -4726,7 +4789,7 @@
       "image": "",
       "event": {
         "text": "este lunes",
-        "start": "2026-12-14T12:00:00.000Z"
+        "start": "2026-12-21T12:00:00.000Z"
       }
     },
     {
@@ -6138,7 +6201,7 @@
       "image": "",
       "event": {
         "text": "14 de noviembre",
-        "start": "2026-11-14T12:00:00.000Z"
+        "start": "2027-11-14T12:00:00.000Z"
       }
     },
     {
@@ -8472,11 +8535,7 @@
       "category": "PATRIMONIO",
       "source": "seremi-culturas",
       "date": "2026-09-15T19:07:18.000Z",
-      "image": "",
-      "event": {
-        "text": "23 de septiembre",
-        "start": "2027-09-23T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-15-muestra-nacional-de-dramaturgia-inicia-sus-ensayos-y-presenta-las-novedades-de-s",
@@ -8487,11 +8546,7 @@
       "category": "TEATRO",
       "source": "seremi-culturas",
       "date": "2026-09-15T18:50:03.000Z",
-      "image": "",
-      "event": {
-        "text": "el 21 de septiembre",
-        "start": "2027-09-21T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-15-una-espera-que-llega-a-su-fin-gobierno-del-maule-impulsa-pavimentacion-de-la-rut",
@@ -8513,11 +8568,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-15T17:02:50.000Z",
-      "image": "",
-      "event": {
-        "text": "13 de septiembre",
-        "start": "2027-09-13T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-15-a-los-85-anos-muere-el-cineasta-y-documentalista-chileno-patricio-guzman",
@@ -8583,11 +8634,7 @@
       "category": "MUSICA",
       "source": "diariotalca",
       "date": "2026-09-15T09:00:45.000Z",
-      "image": "",
-      "event": {
-        "text": "14 de septiembre",
-        "start": "2027-09-14T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-15-ministerio-de-vivienda-entrego-escrituras-y-llaves-de-nuevos-hogares-en-talca",
@@ -16689,24 +16736,24 @@
   "counts": {
     "POESIA": 115,
     "LITERATURA": 60,
-    "MUSICA": 239,
+    "MUSICA": 240,
     "TEATRO": 112,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 493,
+    "PATRIMONIO": 496,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 110,
-    "TERRITORIO": 105
+    "TERRITORIO": 106
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 4,
-      "diario-el-centro": 156,
+      "diario-el-centro": 158,
+      "seremi-culturas": 261,
+      "diariotalca": 108,
       "elmauleinforma": 181,
-      "diariotalca": 107,
-      "seremi-culturas": 259,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
