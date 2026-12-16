@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:34:14.704Z",
+  "generatedAt": "2026-12-16T18:44:25.627Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -48,6 +48,65 @@
         "text": "16 de diciembre (Miércoles) · 18:30",
         "start": "2026-12-16T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-16-municipalidad-de-talca-enciende-arbol-de-navidad-y-da-inicio-a-las-celebraciones",
+      "title": "Municipalidad de Talca enciende árbol de Navidad y da inicio a las celebraciones en la Plaza de Armas",
+      "summary": "En un ambiente de alegría y encuentro familiar, la Municipalidad de Talca realizó este martes el tradicional encendido del árbol de Navidad en la Plaza de Armas, dando inicio a las celebraciones navideñas en el corazón de la ciudad. Los protagonistas de este especial momento fueron los niños y niñas",
+      "link": "https://elmauleinforma.cl/municipalidad-de-talca-enciende-arbol-de-navidad-y-da-inicio-a-las-celebraciones-en-la-plaza-de-armas/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-16T01:55:01.000Z",
+      "image": "",
+      "event": {
+        "text": "este martes",
+        "start": "2026-12-22T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-15-talca-tendra-una-nueva-edicion-de-la-kaizen-pool-party-2027-con-anime-y-cosplay",
+      "title": "Talca tendrá una nueva edición de la Kaizen Pool Party 2027 con anime y cosplay",
+      "summary": "El encuentro reunirá a invitadas del mundo del cosplay y la música japonesa, con actividades para los fanáticos de la cultura asiática. The post Talca tendrá una nueva edición de la Kaizen Pool Party 2027 con anime y cosplay appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/15/talca-tendra-una-nueva-edicion-de-la-kaizen-pool-party-2027-con-anime-y-cosplay/",
+      "author": "Patricio Mora",
+      "category": "MUSICA",
+      "source": "diario-el-centro",
+      "date": "2026-12-15T23:51:36.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-15-escuela-sofanor-parra-de-san-carlos-es-el-primer-establecimiento-de-nuble-en-rec",
+      "title": "Escuela Sofanor Parra de San Carlos es el primer establecimiento de Ñuble en recibir el Sello de Educación Patrimonial",
+      "summary": "El reconocimiento, otorgado por los ministerios de las Culturas y de Educación, destaca el trabajo sostenido del establecimiento en la recuperación, valoración y transmisión del patrimonio cultural local.",
+      "link": "https://www.cultura.gob.cl/actualidad/escuela-sofanor-parra-de-san-carlos-es-el-primer-establecimiento-de-nuble-en-recibir-el-sello-de-educacion-patrimonial/",
+      "author": "nuble1",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-15T19:45:13.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-15-red-cultura-destino-206-millones-a-fortalecer-la-gestion-cultural-y-la-programac",
+      "title": "Red Cultura destinó $206 millones a fortalecer la gestión cultural y la programación artística en nueve comunas de Aysén durante 2026",
+      "summary": "El programa del Ministerio de las Culturas, las Artes y el Patrimonio impulsó convenios con municipios, espacios culturales y universidades, además de encuentros, intercambios territoriales y procesos de planificación para fortalecer el desarrollo cultural de la región.",
+      "link": "https://www.cultura.gob.cl/red-cultura/red-cultura-destino-206-millones-a-fortalecer-la-gestion-cultural-y-la-programacion-artistica-en-nueve-comunas-de-aysen-durante-2026/",
+      "author": "aysen",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-15T19:16:15.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-15-presidente-jose-antonio-kast-encabeza-entrega-de-los-premios-nacionales-2026-en-",
+      "title": "Presidente José Antonio Kast encabeza entrega de los Premios Nacionales 2026 en La Moneda",
+      "summary": "Junto al ministro de las Culturas, Francisco Undurraga, el mandatario hizo entrega del reconocimiento a Luis Orlandini en Artes Musicales y Cynthia Rimsky en Literatura.",
+      "link": "https://www.cultura.gob.cl/actualidad/217682/",
+      "author": "prensa3",
+      "category": "LITERATURA",
+      "source": "seremi-culturas",
+      "date": "2026-12-15T19:08:56.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-15-dia-mundial-del-otaku-el-origen-de-una-fecha-para-fanaticos-de-la-cultura-japone",
@@ -8469,11 +8528,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-17T18:00:00.000Z",
-      "image": "",
-      "event": {
-        "text": "19 de septiembre",
-        "start": "2027-09-19T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-17-ante-alza-de-combustibles-gobierno-evaluaria-que-se-venda-gasolina-mezclada-con-",
@@ -16816,12 +16871,12 @@
   ],
   "counts": {
     "POESIA": 115,
-    "LITERATURA": 60,
-    "MUSICA": 242,
+    "LITERATURA": 61,
+    "MUSICA": 243,
     "TEATRO": 112,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 501,
+    "PATRIMONIO": 504,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 110,
     "TERRITORIO": 106
@@ -16831,10 +16886,10 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 4,
-      "diario-el-centro": 159,
-      "seremi-culturas": 265,
+      "elmauleinforma": 182,
+      "diario-el-centro": 160,
+      "seremi-culturas": 268,
       "diariotalca": 110,
-      "elmauleinforma": 181,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
