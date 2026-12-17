@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:57:14.660Z",
+  "generatedAt": "2026-12-17T20:24:37.305Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16959,7 +16959,7 @@
   },
   "feedStats": {
     "sources": 54,
-    "alive": 48,
+    "alive": 46,
     "itemsPerSource": {
       "ext-utalca-programa": 3,
       "diario-el-centro": 162,
@@ -17529,7 +17529,7 @@
       "feed": "https://soymaule.cl/feed/",
       "category": "PATRIMONIO",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": true
     },
     {
@@ -17539,7 +17539,7 @@
       "feed": "https://lacandelariacultura.cl/feed/",
       "category": "PATRIMONIO",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": false
     },
     {
