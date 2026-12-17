@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:09:16.802Z",
+  "generatedAt": "2026-12-17T14:57:14.660Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,28 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-16-formalizan-a-hombre-por-provocar-incendio-de-pastizales-en-cauquenes",
+      "title": "Formalizan a hombre por provocar incendio de pastizales en Cauquenes",
+      "summary": "El fuego se originó mientras el imputado cocinaba en el exterior de su vivienda, en el sector Sauzal-Santo Toribio. El siniestro afectó 2,8 hectáreas. The post Formalizan a hombre por provocar incendio de pastizales en Cauquenes appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/16/formalizan-a-hombre-por-provocar-incendio-de-pastizales-en-cauquenes/",
+      "author": "Patricio Mora",
+      "category": "PATRIMONIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-16T22:00:24.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-16-bordadoras-de-miramar-fueron-distinguidas-por-su-trayectoria-en-cultura-tradicio",
+      "title": "Bordadoras de Miramar fueron distinguidas por su trayectoria en cultura tradicional",
+      "summary": "Agrupación social, cultural y artesanal conformada por mujeres de Niebla obtuvo una de las diez menciones honrosas en el Premio Margot Loyola Palacios 2026.",
+      "link": "https://www.cultura.gob.cl/actualidad/bordadoras-de-miramar-fueron-distinguidas-por-su-trayectoria-en-cultura-tradicional/",
+      "author": "losrios",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-16T19:05:57.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-16-acordes-y-danzas-de-chiloe-itineran-por-puerto-natales-y-porvenir",
@@ -8538,11 +8560,7 @@
       "category": "TEATRO",
       "source": "elmauleinforma",
       "date": "2026-09-18T13:00:26.000Z",
-      "image": "",
-      "event": {
-        "text": "20 de septiembre",
-        "start": "2027-09-20T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-18-combo-que-se-perdia-lo-recibia-la-historia-del-guaton-loyola-y-su-vinculo-con-la",
@@ -16934,7 +16952,7 @@
     "TEATRO": 112,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 507,
+    "PATRIMONIO": 509,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 111,
     "TERRITORIO": 106
@@ -16944,8 +16962,8 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 3,
-      "seremi-culturas": 271,
-      "diario-el-centro": 161,
+      "diario-el-centro": 162,
+      "seremi-culturas": 272,
       "diariotalca": 112,
       "elmauleinforma": 182,
       "rincon-literario": 49,
