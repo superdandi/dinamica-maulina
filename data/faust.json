@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:44:25.627Z",
+  "generatedAt": "2026-12-17T05:09:16.802Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -15,6 +15,47 @@
         "kind": "program",
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-16-acordes-y-danzas-de-chiloe-itineran-por-puerto-natales-y-porvenir",
+      "title": "Acordes y danzas de Chiloé itineran por Puerto Natales y Porvenir",
+      "summary": "Propuesta artística impulsada por la Seremi de las Culturas continúa su despliegue por la región. Este viernes 18 y sábado 19 de diciembre ofrecerá funciones gratuitas para celebrar la huella chilota en Magallanes.",
+      "link": "https://www.cultura.gob.cl/identidad-cultural-regional/acordes-y-danzas-de-chiloe-itineran-por-puerto-natales-y-porvenir/",
+      "author": "magallanes",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-16T12:45:41.000Z",
+      "image": "",
+      "event": {
+        "text": "19 de diciembre",
+        "start": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-16-porvenir-fortalece-el-acceso-a-los-libros-y-el-bienestar-educativo",
+      "title": "Porvenir fortalece el acceso a los libros y el bienestar educativo",
+      "summary": "Seremi de las Culturas habilitó nuevo Punto de Lectura en Cecrea e impulsó taller de autocuidado emocional dirigido a docentes y asistentes de la educación.",
+      "link": "https://www.cultura.gob.cl/actualidad/porvenir-fortalece-el-acceso-a-los-libros-y-el-bienestar-educativo/",
+      "author": "magallanes",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-16T12:44:51.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-16-convocatoria-para-seleccionar-consejeros-regionales-que-formaran-parte-del-conse",
+      "title": "Convocatoria para seleccionar consejeros regionales que formarán parte del Consejo del Arte y la Industria Audiovisual",
+      "summary": "El plazo para postular a este llamado es hasta el 6 de enero de 2027.",
+      "link": "https://www.cultura.gob.cl/convocatorias/convocatoria-regional-caia/",
+      "author": "alecaros",
+      "category": "CINE_MEDIOS",
+      "source": "seremi-culturas",
+      "date": "2026-12-16T12:38:07.000Z",
+      "image": "",
+      "event": {
+        "text": "el 6 de enero",
+        "start": "2027-01-06T12:00:00.000Z"
       }
     },
     {
@@ -48,6 +89,39 @@
         "text": "16 de diciembre (Miércoles) · 18:30",
         "start": "2026-12-16T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-16-en-sus-35-anos-de-historia-tren-de-navidad-llevo-amor-y-alegria-a-familias-del-u",
+      "title": "En sus 35 años de historia: Tren de Navidad llevó amor y alegría a familias del último ramal de Chile",
+      "summary": "La iniciativa de la Universidad de Talca recorrió el último ramal ferroviario de Chile con regalos, música y actividades para niños y adultos mayores, pese a la lluvia. The post En sus 35 años de historia: Tren de Navidad llevó amor y alegría a familias del último ramal de Chile appeared first on Di",
+      "link": "https://www.diarioelcentro.cl/2026/12/16/en-sus-35-anos-de-historia-tren-de-navidad-llevo-amor-y-alegria-a-familias-del-ultimo-ramal-de-chile/",
+      "author": "Patricio Mora",
+      "category": "MUSICA",
+      "source": "diario-el-centro",
+      "date": "2026-12-16T10:56:45.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-16-advierten-sobre-riesgos-de-la-arana-de-rincon-en-mascotas-y-entrega-claves-para-",
+      "title": "Advierten sobre riesgos de la araña de rincón en mascotas y entrega claves para prevenir mordeduras",
+      "summary": "¿Cuál es el contexto? Con el aumento de las temperaturas y la mayor presencia de la araña de rincón (*Loxosceles laeta*) en los hogares chilenos, la preocupación suele centrarse en las personas, dejando en segundo plano a los animales de compañía. ¿Cuál es la visión de un experto? Así lo advierte […",
+      "link": "https://diariotalca.cl/advierten-sobre-riesgos-de-la-arana-de-rincon-en-mascotas-y-entrega-claves-para-prevenir-mordeduras/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-16T09:05:55.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-16-perfil-destacado-de-construir-edificios-a-construir-guitarras",
+      "title": "PERFIL DESTACADO: De construir edificios a construir guitarras",
+      "summary": "Matías Aravena, después de compaginar durante muchos años una carrera tradicional con su afición por la luthería, decidió dedicar todo su tiempo al arte de construir y reparar instrumentos musicales (por Rodrigo Contreras Vergara) Si fuera por los electivos de la enseñanza media, eso de elegir entre",
+      "link": "https://diariotalca.cl/perfil-destacado-de-construir-edificios-a-construir-guitarras/",
+      "author": "Hernán Espinoza",
+      "category": "MUSICA",
+      "source": "diariotalca",
+      "date": "2026-12-16T09:00:32.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-16-municipalidad-de-talca-enciende-arbol-de-navidad-y-da-inicio-a-las-celebraciones",
@@ -151,22 +225,6 @@
       "source": "seremi-culturas",
       "date": "2026-12-15T12:58:15.000Z",
       "image": ""
-    },
-    {
-      "id": "2026-12-15-concierto-de-navidad-a-la-chilena",
-      "title": "Concierto de Navidad a la Chilena",
-      "summary": "Las reconocidas cantoras Mauricia Saavedra y Amalia Céspedes nos guían en · un recorrido por los villancicos y canto campesino, adelantándose a la · Navidad a través de la celebración de nuestras tradiciones y rituales. Este es · un concierto gratuito para vivirlo en familia. · Centro de · Extensión",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "MUSICA",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-15T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "15 de diciembre (Martes) · 19:00",
-        "start": "2026-12-15T12:00:00.000Z"
-      }
     },
     {
       "id": "2026-12-15-carabineros-detiene-a-banda-de-traficantes-con-20-kilos-de-droga",
@@ -2634,7 +2692,7 @@
       "image": "",
       "event": {
         "text": "16 de noviembre",
-        "start": "2026-11-16T12:00:00.000Z"
+        "start": "2027-11-16T12:00:00.000Z"
       }
     },
     {
@@ -3011,7 +3069,7 @@
       "image": "",
       "event": {
         "text": "16 de noviembre",
-        "start": "2026-11-16T12:00:00.000Z"
+        "start": "2027-11-16T12:00:00.000Z"
       }
     },
     {
@@ -5411,7 +5469,7 @@
       "image": "",
       "event": {
         "text": "este miércoles",
-        "start": "2026-12-16T12:00:00.000Z"
+        "start": "2026-12-23T12:00:00.000Z"
       }
     },
     {
@@ -5882,7 +5940,7 @@
       "image": "",
       "event": {
         "text": "miércoles 20",
-        "start": "2026-12-16T12:00:00.000Z"
+        "start": "2026-12-23T12:00:00.000Z"
       }
     },
     {
@@ -6304,7 +6362,7 @@
       "image": "",
       "event": {
         "text": "miércoles 14",
-        "start": "2026-12-16T12:00:00.000Z"
+        "start": "2026-12-23T12:00:00.000Z"
       }
     },
     {
@@ -16872,24 +16930,24 @@
   "counts": {
     "POESIA": 115,
     "LITERATURA": 61,
-    "MUSICA": 243,
+    "MUSICA": 244,
     "TEATRO": 112,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 504,
+    "PATRIMONIO": 507,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 110,
+    "CINE_MEDIOS": 111,
     "TERRITORIO": 106
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "ext-utalca-programa": 4,
+      "ext-utalca-programa": 3,
+      "seremi-culturas": 271,
+      "diario-el-centro": 161,
+      "diariotalca": 112,
       "elmauleinforma": 182,
-      "diario-el-centro": 160,
-      "seremi-culturas": 268,
-      "diariotalca": 110,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
