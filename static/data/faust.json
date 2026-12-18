@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:24:37.305Z",
+  "generatedAt": "2026-12-18T04:37:28.874Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,91 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-17-orquesta-sinfonica-esteban-candia-padilla-de-san-carlos-llevo-la-musica-navidena",
+      "title": "Orquesta Sinfónica Esteban Candia Padilla de San Carlos llevó la música navideña hasta la comuna de Quirihue",
+      "summary": "La presentación reunió a familias y público en la Plaza de Armas de la comuna, en el marco de los Conciertos de Navidad impulsados por la Seremi de las Culturas, las Artes y el Patrimonio de Ñuble.",
+      "link": "https://www.cultura.gob.cl/actualidad/orquesta-sinfonica-esteban-candia-padilla-de-san-carlos-llevo-la-musica-navidena-hasta-la-comuna-de-quirihue/",
+      "author": "nuble1",
+      "category": "MUSICA",
+      "source": "seremi-culturas",
+      "date": "2026-12-17T15:06:20.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-17-lanzan-dia-del-patrimonio-en-verano-2027-con-llamado-a-espacios-culturales-de-o-",
+      "title": "Lanzan Día del Patrimonio en verano 2027 con llamado a espacios culturales de O’Higgins",
+      "summary": "Organizaciones, instituciones públicas y privadas, y museos comunales ya pueden inscribir sus actividades en el sitio www.diadelpatrimonio.cl. La celebración se realizará el próximo 23 de enero en todo Chile.",
+      "link": "https://www.cultura.gob.cl/eventos-actividades/lanzan-dia-del-patrimonio-en-verano-2027-con-llamado-a-espacios-culturales-de-ohiggins/",
+      "author": "ohiggins",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-17T12:27:49.000Z",
+      "image": "",
+      "event": {
+        "text": "23 de enero",
+        "start": "2027-01-23T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-golden-big-band-y-emilia-dides-protagonizaran-show-navideno-gratuito-en-san-javi",
+      "title": "Golden Big Band y Emilia Dides protagonizarán show navideño gratuito en San Javier",
+      "summary": "Con melodías navideñas, grandes clásicos y actividades familiares, la presentación estará bajo la dirección musical de Ignacio Antoine y tendrá entrada liberada para el público. The post Golden Big Band y Emilia Dides protagonizarán show navideño gratuito en San Javier appeared first on Diario El Ce",
+      "link": "https://www.diarioelcentro.cl/2026/12/17/golden-big-band-y-emilia-dides-protagonizaran-show-navideno-gratuito-en-san-javier/",
+      "author": "Patricio Mora",
+      "category": "MUSICA",
+      "source": "diario-el-centro",
+      "date": "2026-12-17T10:25:36.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-17-tres-fallecidos-y-24-lesionados-dejo-colision-entre-un-bus-y-un-camion-en-la-rut",
+      "title": "Tres fallecidos y 24 lesionados dejó colisión entre un bus y un camión en la ruta 5 Sur",
+      "summary": "¿Cuándo y dónde? Los graves hechos ocurrieron en horas de la madrugada de este jueves 17 de diciembre en la ruta 5 Sur en el kilómetro 324 en las cercanías del peaje troncal en la comuna de Retiro. ¿Qué pasó? El primer comandante del Cuerpo de Bomberos de Retiro, Pablo Fuentes, […] The post Tres fal",
+      "link": "https://diariotalca.cl/tres-fallecidos-y-24-lesionados-dejo-colision-entre-y-un-bus-y-un-camion-en-la-ruta-5-sur/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-17T09:15:00.000Z",
+      "image": "",
+      "event": {
+        "text": "17 de diciembre",
+        "start": "2026-12-17T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-17-coro-ucm-celebrara-la-navidad-con-conciertos-en-espacios-patrimoniales-de-talca-",
+      "title": "Coro UCM celebrará la Navidad con conciertos en espacios patrimoniales de Talca y Curicó",
+      "summary": "¿Qué va a pasar? Con el propósito de celebrar el espíritu de la Navidad a través de la música coral, la Universidad Católica del Maule (UCM), a través de su Dirección de Extensión, Arte, Cultura y Patrimonio, presentará el concierto “Venite Adoremus”, a cargo del Coro UCM. ¿Cuándo y dónde? Las […] T",
+      "link": "https://diariotalca.cl/coro-ucm-celebrara-la-navidad-con-conciertos-en-espacios-patrimoniales-de-talca-y-curico/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-17T09:05:39.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-17-controlar-la-inflacion-sin-frenar-mas-la-economia-por-michelle-mieres",
+      "title": "CONTROLAR LA INFLACIÓN SIN FRENAR MÁS LA ECONOMÍA por Michelle Mieres",
+      "summary": "El último IPoM deja un escenario complejo para la economía chilena, marcado por tres elementos. El primero es una inflación más alta y persistente de lo previsto: se mantendría en torno al 5% en los próximos meses y recién a mediados de 2028 volvería a la meta del 3%. Es un punto delicado, […] The p",
+      "link": "https://diariotalca.cl/controlar-la-inflacion-sin-frenar-mas-la-economia-por-michelle-mieres/",
+      "author": "Hernán Espinoza",
+      "category": "TEATRO",
+      "source": "diariotalca",
+      "date": "2026-12-17T09:00:55.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-17-talquinos-disfrutaron-concierto-navideno-al-aire-libre-y-gratuito-de-la-orquesta",
+      "title": "Talquinos disfrutaron concierto navideño al aire libre y gratuito de la Orquesta Clásica del Maule",
+      "summary": "¿Qué ocurrió? Con una masiva convocatoria se realizó el concierto de Navidad gratuito y al aire libre de la Orquesta Clásica del Maule en el frontis de la Catedral en la Plaza de Armas de Talca. La actividad fue organizada por la Corporación Cultural de la municipalidad de Talca y el Teatro […] The ",
+      "link": "https://diariotalca.cl/talquinos-disfrutaron-concierto-navideno-al-aire-libre-y-gratuito-de-la-orquesta-clasica-del-maule/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-17T09:00:52.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-16-formalizan-a-hombre-por-provocar-incendio-de-pastizales-en-cauquenes",
@@ -78,38 +163,6 @@
       "event": {
         "text": "el 6 de enero",
         "start": "2027-01-06T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-16-presentacion-del-libro-mi-primer-libro-de-pintura-chilena",
-      "title": "Presentación del libro: “Mi primer libro de pintura chilena”",
-      "summary": "“Mi primer libro de pintura chilena” · Este libro, creado por Marisol Pérez Stephens, invita a descubrir el arte chileno · desde una mirada cercana, humana y llena de emoción. Junto a Tito, el buhíto · artista, el lector conocerá a 26 artistas y sus obras, explorando sus historias, · sus sentimiento",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "ARTES_VISUALES",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-16T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "16 de diciembre (Miércoles) · 12:00",
-        "start": "2026-12-16T12:00:00.000Z"
-      }
-    },
-    {
-      "id": "2026-12-16-cafe-literario-curico-con-marcela-trujillo-conduce-joaquin-rebolledo",
-      "title": "Café literario Curicó con Marcela Trujillo Conduce: Joaquín Rebolledo",
-      "summary": "Conduce: Joaquín Rebolledo · Para ﬁnalizar el año, Joaquín Rebolledo conversa con Marcela Trujillo (Maliki). · Artista visual y docente, Marcela es autora de los libros de cómics · autobiográﬁcos “Las crónicas de Maliki 4 ojos”, “Idolo”, “Quiero ser ﬂaca y · feliz”, entre otras publicaciones. Ha exp",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
-      "author": "",
-      "category": "LITERATURA",
-      "source": "ext-utalca-programa",
-      "date": "2026-12-16T12:00:00.000Z",
-      "image": "",
-      "event": {
-        "kind": "program",
-        "text": "16 de diciembre (Miércoles) · 18:30",
-        "start": "2026-12-16T12:00:00.000Z"
       }
     },
     {
@@ -555,7 +608,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-17T12:00:00.000Z"
+        "start": "2026-12-24T12:00:00.000Z"
       }
     },
     {
@@ -2873,7 +2926,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-17T12:00:00.000Z"
+        "start": "2026-12-24T12:00:00.000Z"
       }
     },
     {
@@ -3893,7 +3946,7 @@
       "image": "",
       "event": {
         "text": "del 17 de noviembre",
-        "start": "2026-11-17T12:00:00.000Z"
+        "start": "2027-11-17T12:00:00.000Z"
       }
     },
     {
@@ -3967,7 +4020,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-17T12:00:00.000Z"
+        "start": "2026-12-24T12:00:00.000Z"
       }
     },
     {
@@ -4211,7 +4264,7 @@
       "image": "",
       "event": {
         "text": "17 de noviembre",
-        "start": "2026-11-17T12:00:00.000Z"
+        "start": "2027-11-17T12:00:00.000Z"
       }
     },
     {
@@ -6306,7 +6359,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-17T12:00:00.000Z"
+        "start": "2026-12-24T12:00:00.000Z"
       }
     },
     {
@@ -8207,7 +8260,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-17T12:00:00.000Z"
+        "start": "2026-12-24T12:00:00.000Z"
       }
     },
     {
@@ -8523,11 +8576,7 @@
       "category": "TEATRO",
       "source": "diario-el-centro",
       "date": "2026-09-18T21:58:48.000Z",
-      "image": "",
-      "event": {
-        "text": "19 de septiembre",
-        "start": "2027-09-19T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-18-cardenal-chomali-llama-a-hacer-de-chile-una-casa-edificada-sobre-roca",
@@ -16947,12 +16996,12 @@
   ],
   "counts": {
     "POESIA": 115,
-    "LITERATURA": 61,
-    "MUSICA": 244,
-    "TEATRO": 112,
-    "ARTES_VISUALES": 106,
+    "LITERATURA": 60,
+    "MUSICA": 246,
+    "TEATRO": 113,
+    "ARTES_VISUALES": 105,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 509,
+    "PATRIMONIO": 513,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 111,
     "TERRITORIO": 106
@@ -16961,10 +17010,10 @@
     "sources": 54,
     "alive": 46,
     "itemsPerSource": {
-      "ext-utalca-programa": 3,
-      "diario-el-centro": 162,
-      "seremi-culturas": 272,
-      "diariotalca": 112,
+      "ext-utalca-programa": 1,
+      "seremi-culturas": 274,
+      "diario-el-centro": 163,
+      "diariotalca": 116,
       "elmauleinforma": 182,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
