@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:47:41.446Z",
+  "generatedAt": "2026-12-19T04:30:02.733Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -15,6 +15,43 @@
         "kind": "program",
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-18-conoce-el-metodo-mit-carabineros-entrega-claves-para-detectar-billetes-falsos-en",
+      "title": "¿Conoce el método MIT? Carabineros entrega claves para detectar billetes falsos en esta navidad",
+      "summary": "El aumento de las transacciones comerciales durante las semanas previas a Navidad hace especialmente relevante adoptar medidas de prevención frente a la circulación de billetes falsificados. En este contexto, Carabineros de la Sección Criminalística (LABOCAR) Talca se trasladó hasta la Feria Navideñ",
+      "link": "https://elmauleinforma.cl/conoce-el-metodo-mit-carabineros-entrega-claves-para-detectar-billetes-falsos-en-esta-navidad/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-18T16:00:26.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-18-subsecretario-del-patrimonio-cultural-constata-un-30-de-avance-en-las-obras-de-l",
+      "title": "Subsecretario del Patrimonio Cultural constata un 30% de avance en las obras de la Biblioteca Regional de La Araucanía",
+      "summary": "La autoridad recorrió la construcción de la futura Biblioteca Regional, que contempla una inversión de $22 mil millones, y desarrolló una agenda de trabajo orientada al fortalecimiento de la infraestructura cultural y la puesta en valor del patrimonio de La Araucanía.",
+      "link": "https://www.cultura.gob.cl/actualidad/subsecretario-del-patrimonio-cultural-constata-un-30-de-avance-en-las-obras-de-la-biblioteca-regional-de-la-araucania/",
+      "author": "araucania",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-18T13:03:21.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-18-lanzan-humedalia-documental-interactivo-que-invita-a-explorar-el-humedal-urbano-",
+      "title": "Lanzan Humedalia: documental interactivo que invita a explorar el humedal urbano Estero Lircay",
+      "summary": "Con un enfoque educativo abierto a todo público, el sitio web reúne piezas audiovisuales, vistas en 360°, testimonios de audio y material gráfico para incentivar la valoración y el cuidado ambiental del humedal urbano. Su estreno presencial será el lunes 21 de diciembre, a las 12:00 horas, en el Cam",
+      "link": "https://www.cultura.gob.cl/agendacultural/lanzan-humedalia-documental-interactivo-que-invita-a-explorar-el-humedal-urbano-estero-lircay/",
+      "author": "araucania",
+      "category": "CINE_MEDIOS",
+      "source": "seremi-culturas",
+      "date": "2026-12-18T13:02:38.000Z",
+      "image": "",
+      "event": {
+        "text": "21 de diciembre",
+        "start": "2026-12-21T12:00:00.000Z"
       }
     },
     {
@@ -1972,7 +2009,7 @@
       "image": "",
       "event": {
         "text": "18 de noviembre",
-        "start": "2026-11-18T12:00:00.000Z"
+        "start": "2027-11-18T12:00:00.000Z"
       }
     },
     {
@@ -2035,7 +2072,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -2568,7 +2605,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -3281,7 +3318,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -3872,7 +3909,7 @@
       "image": "",
       "event": {
         "text": "viernes 13",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -5377,7 +5414,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -5403,7 +5440,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -6122,7 +6159,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-18T12:00:00.000Z"
+        "start": "2026-12-25T12:00:00.000Z"
       }
     },
     {
@@ -8620,11 +8657,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-19T21:00:29.000Z",
-      "image": "",
-      "event": {
-        "text": "22 de septiembre",
-        "start": "2027-09-22T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-19-utalca-realiza-terapias-inteligentes-para-adultos-mayores-con-parkinson",
@@ -17115,19 +17148,19 @@
     "TEATRO": 113,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 519,
+    "PATRIMONIO": 521,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 112,
+    "CINE_MEDIOS": 113,
     "TERRITORIO": 106
   },
   "feedStats": {
     "sources": 54,
-    "alive": 48,
+    "alive": 46,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
-      "elmauleinforma": 185,
+      "elmauleinforma": 186,
+      "seremi-culturas": 281,
       "diario-el-centro": 165,
-      "seremi-culturas": 279,
       "diariotalca": 116,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
@@ -17692,7 +17725,7 @@
       "feed": "https://soymaule.cl/feed/",
       "category": "PATRIMONIO",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": true
     },
     {
@@ -17702,7 +17735,7 @@
       "feed": "https://lacandelariacultura.cl/feed/",
       "category": "PATRIMONIO",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": false
     },
     {
