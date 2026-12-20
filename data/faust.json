@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:13:12.691Z",
+  "generatedAt": "2026-12-20T14:10:38.733Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,17 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-20-derrames-en-el-mapocho-experta-advierte-que-metales-podrian-perdurar-por-decadas",
+      "title": "Derrames en el Mapocho: experta advierte que metales podrían perdurar por décadas y lavar las hortalizas no soluciona el problema",
+      "summary": "La doctora Paulina Bahamonde, directora alterna del centro IRIS y académica de la Universidad Mayor, advirtió que los metales podrían permanecer por décadas en el río y generar riesgos para la salud y el ecosistema. The post Derrames en el Mapocho: experta advierte que metales podrían perdurar por d",
+      "link": "https://www.diarioelcentro.cl/2026/12/19/derrames-en-el-mapocho-experta-advierte-que-metales-podrian-perdurar-por-decadas-y-lavar-las-hortalizas-no-soluciona-el-problema/",
+      "author": "Yasmín Gómez",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-20T01:03:53.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-19-dia-internacional-del-emo-la-tendencia-que-dejo-huella-en-los-jovenes",
@@ -17268,7 +17279,7 @@
     "ARTESANIAS": 68,
     "PATRIMONIO": 524,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 114,
+    "CINE_MEDIOS": 115,
     "TERRITORIO": 108
   },
   "feedStats": {
@@ -17276,7 +17287,7 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
-      "diario-el-centro": 167,
+      "diario-el-centro": 168,
       "diariotalca": 118,
       "elmauleinforma": 189,
       "seremi-culturas": 284,
