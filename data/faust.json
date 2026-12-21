@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:10:38.733Z",
+  "generatedAt": "2026-12-21T04:43:32.601Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,39 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-20-minagri-decreta-emergencia-agricola-en-toda-la-region-metropolitana",
+      "title": "Minagri decreta emergencia agrícola en toda la Región Metropolitana",
+      "summary": "La medida alcanza a las 52 comunas de la Región Metropolitana y busca entregar apoyo a pequeños y medianos agricultores afectados por el cierre de 19 bocatomas del río Mapocho. The post Minagri decreta emergencia agrícola en toda la Región Metropolitana appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/20/minagri-decreta-emergencia-agricola-en-toda-la-region-metropolitana/",
+      "author": "Yasmín Gómez",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-20T15:00:00.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-20-fernando-lizama-en-talca-renacio-mi-carino-por-las-letras",
+      "title": "Fernando Lizama; “En Talca renació mi cariño por las letras”",
+      "summary": "Con “Crónicas chilenas de cielo, mar y tierra”, Fernando Lizama afianza una carrera literaria que ha ido armando desde Talca. Se trata de veintitrés crónicas prácticamente desconocidas y olvidadas de nuestra historia (por Mario Rodríguez Órdenes) “No soy historiador, por lo tanto, lo que usted tiene",
+      "link": "https://diariotalca.cl/fernando-lizama-en-talca-renacio-mi-carino-por-las-letras/",
+      "author": "Hernán Espinoza",
+      "category": "LITERATURA",
+      "source": "diariotalca",
+      "date": "2026-12-20T09:00:28.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-20-lanzan-programa-que-busca-capacitar-gratuitamente-a-10-mil-mujeres-en-habilidade",
+      "title": "Lanzan programa que busca capacitar gratuitamente a 10 mil mujeres en habilidades digitales",
+      "summary": "¿Qué ocurrió? El Delegado Presidencial Regional del Maule, Juan Eduardo Prieto, encabezó el lanzamiento regional del programa Futuro Mujer, iniciativa impulsada por el Ministerio de Ciencia, Tecnología, Conocimiento e Innovación, junto a la Fundación YoQuieroEstar. ¿Cómo fue? La actividad, realizada",
+      "link": "https://diariotalca.cl/lanzan-programa-que-busca-capacitar-gratuitamente-a-10-mil-mujeres-en-habilidades-digitales/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-20T09:00:07.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-20-derrames-en-el-mapocho-experta-advierte-que-metales-podrian-perdurar-por-decadas",
@@ -1397,7 +1430,7 @@
       "image": "",
       "event": {
         "text": "este domingo",
-        "start": "2026-12-20T12:00:00.000Z"
+        "start": "2026-12-27T12:00:00.000Z"
       }
     },
     {
@@ -2790,7 +2823,7 @@
       "image": "",
       "event": {
         "text": "20 de noviembre",
-        "start": "2026-11-20T12:00:00.000Z"
+        "start": "2027-11-20T12:00:00.000Z"
       }
     },
     {
@@ -7140,7 +7173,7 @@
       "image": "",
       "event": {
         "text": "el domingo",
-        "start": "2026-12-20T12:00:00.000Z"
+        "start": "2026-12-27T12:00:00.000Z"
       }
     },
     {
@@ -7620,7 +7653,7 @@
       "image": "",
       "event": {
         "text": "este domingo",
-        "start": "2026-12-20T12:00:00.000Z"
+        "start": "2026-12-27T12:00:00.000Z"
       }
     },
     {
@@ -17264,14 +17297,14 @@
   ],
   "counts": {
     "POESIA": 115,
-    "LITERATURA": 60,
+    "LITERATURA": 61,
     "MUSICA": 250,
     "TEATRO": 115,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 524,
+    "PATRIMONIO": 525,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 115,
+    "CINE_MEDIOS": 116,
     "TERRITORIO": 108
   },
   "feedStats": {
@@ -17279,8 +17312,8 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
-      "diario-el-centro": 168,
-      "diariotalca": 118,
+      "diario-el-centro": 169,
+      "diariotalca": 120,
       "elmauleinforma": 189,
       "seremi-culturas": 284,
       "rincon-literario": 49,
