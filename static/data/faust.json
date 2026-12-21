@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:43:32.601Z",
+  "generatedAt": "2026-12-21T17:42:13.782Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,17 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-20-rutas-de-verano-para-viajar-en-un-auto-electrico-sin-depender-de-puntos-de-carga",
+      "title": "Rutas de verano para viajar en un auto eléctrico sin depender de puntos de carga",
+      "summary": "Playas, naturaleza, gastronomía y paisajes que invitan a detenerse en el camino. Con la llegada del verano, Chile ofrece múltiples alternativas para quienes prefieren recorrer el país en auto y disfrutar tanto del trayecto como del destino. Pero para quienes están pensando en dar el salto a la elect",
+      "link": "https://elmauleinforma.cl/rutas-de-verano-para-viajar-en-un-auto-electrico-sin-depender-de-puntos-de-carga/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-20T21:30:11.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-20-minagri-decreta-emergencia-agricola-en-toda-la-region-metropolitana",
@@ -17302,7 +17313,7 @@
     "TEATRO": 115,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 525,
+    "PATRIMONIO": 526,
     "FOTOGRAFIA": 28,
     "CINE_MEDIOS": 116,
     "TERRITORIO": 108
@@ -17312,9 +17323,9 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
+      "elmauleinforma": 190,
       "diario-el-centro": 169,
       "diariotalca": 120,
-      "elmauleinforma": 189,
       "seremi-culturas": 284,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
