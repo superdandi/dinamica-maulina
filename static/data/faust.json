@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:59:05.078Z",
+  "generatedAt": "2026-12-22T15:39:18.754Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,32 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-22-mega-transmitira-la-fiesta-de-la-independencia-de-talca-2027-a-todo-chile-tres-n",
+      "title": "Mega transmitirá la Fiesta de la Independencia de Talca 2027 a todo Chile: tres noches en vivo desde el Parque Río Claro",
+      "summary": "La Fiesta de la Independencia de Talca 2027 dará un salto de pantalla y se emitirá por la señal abierta de Mega, canal de televisión asociado a la productora CA-Dos, empresa que se adjudicó la licitación. Viernes 5, sábado 6 y domingo 7 de febrero, la explanada del Parque Río Claro volverá a ser […]",
+      "link": "https://elmauleinforma.cl/mega-transmitira-la-fiesta-de-la-independencia-de-talca-2027-a-todo-chile-tres-noches-en-vivo-desde-el-parque-rio-claro/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-22T02:40:22.000Z",
+      "image": "",
+      "event": {
+        "text": "7 de febrero",
+        "start": "2027-02-07T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-21-premier-league-destaco-a-dario-osorio-tras-su-espectacular-doblete-frente-al-sun",
+      "title": "Premier League destacó a Darío Osorio tras su espectacular doblete frente al Sunderland",
+      "summary": "El delantero chileno anotó por duplicado, evitó una expulsión tras la intervención del VAR y recibió un reconocimiento de la Premier League. The post Premier League destacó a Darío Osorio tras su espectacular doblete frente al Sunderland appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/21/premier-league-destaco-a-dario-osorio-tras-su-espectacular-doblete-frente-al-sunderland/",
+      "author": "Patricio Mora",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-21T20:00:00.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-21-crisis-ambiental-en-rio-mapocho-anglo-american-arriesga-multa-que-equivale-a-men",
@@ -17349,19 +17375,19 @@
     "TEATRO": 115,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 529,
+    "PATRIMONIO": 530,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 117,
+    "CINE_MEDIOS": 118,
     "TERRITORIO": 108
   },
   "feedStats": {
     "sources": 54,
-    "alive": 48,
+    "alive": 47,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
-      "diario-el-centro": 170,
+      "elmauleinforma": 191,
+      "diario-el-centro": 171,
       "diariotalca": 123,
-      "elmauleinforma": 190,
       "seremi-culturas": 284,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
@@ -17836,7 +17862,7 @@
       "feed": "https://poleronaluka.blogspot.com/feeds/posts/default",
       "category": "ARTES_VISUALES",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": false
     },
     {
