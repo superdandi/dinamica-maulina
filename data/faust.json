@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:42:13.782Z",
+  "generatedAt": "2026-12-22T05:59:05.078Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,50 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-21-crisis-ambiental-en-rio-mapocho-anglo-american-arriesga-multa-que-equivale-a-men",
+      "title": "Crisis ambiental en río Mapocho: Anglo American arriesga multa que equivale a menos de dos días de ganancias",
+      "summary": "La minera arriesga una sanción de hasta $14 mil millones por infracciones ambientales, monto que contrasta con los US$1.436 millones que generaron sus operaciones de cobre en Chile durante el primer semestre de 2026. The post Crisis ambiental en río Mapocho: Anglo American arriesga multa que equival",
+      "link": "https://www.diarioelcentro.cl/2026/12/21/crisis-ambiental-en-rio-mapocho-anglo-american-arriesga-multa-que-equivale-a-menos-de-dos-dias-de-ganancias/",
+      "author": "Patricio Mora",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-21T17:11:06.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-21-en-la-region-del-maule-la-situacion-de-los-delitos-sexuales-contra-la-ninez-es-m",
+      "title": "“En la Región del Maule la situación de los delitos sexuales contra la niñez es muy preocupante”",
+      "summary": "¿Qué labor está realizando la Fundación respecto a la temática de casos de connotación sexual que afectan a NNA? “En Fundación Amparo y Justicia trabajamos desde hace más de 28 años en todo Chile —incluida la Región del Maule— en dos grandes líneas de acción. Por un lado, entregamos apoyo psicológic",
+      "link": "https://diariotalca.cl/en-la-region-del-maule-la-situacion-de-los-delitos-sexuales-contra-la-ninea-es-muy-preocupante/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-21T09:00:52.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-21-en-su-ultima-sesion-del-2026-el-instituto-o-higginiano-de-talca-premio-a-diario-",
+      "title": "En su última sesión del 2026 el Instituto O’Higginiano de Talca premió a Diario Talca",
+      "summary": "¿Qué ocurrió? En la Biblioteca Guillermo Feliú Cruz del Museo O’Higginiano y de Bellas Artes de Talca fue el lugar elegido por el Instituto O’Higginiano de Talca para realizar su última reunión del año 2026. ¿Qué acuerdos se adoptaron? Entre otras materias, se acordó la elaboración de un libro sobre",
+      "link": "https://diariotalca.cl/en-su-ultima-sesion-del-2026-el-instituto-ohigginiano-de-talca-premio-a-diario-talca/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-21T09:00:33.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-21-infectologo-advierte-por-aumento-de-influenza-a-en-pleno-diciembre",
+      "title": "Infectólogo advierte por aumento de influenza A en pleno diciembre",
+      "summary": "¿Cuál es el contexto? A pesar del inicio del verano, la Influenza A continúa circulando con fuerza en Chile, pese a ser una enfermedad habitualmente asociada a los meses más fríos. La situación vuelve a poner atención en las medidas para prevenir contagios y en la importancia de no restarles importa",
+      "link": "https://diariotalca.cl/infectologo-advierte-por-aumento-de-influenza-a-en-pleno-diciembre/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-21T09:00:24.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-20-rutas-de-verano-para-viajar-en-un-auto-electrico-sin-depender-de-puntos-de-carga",
@@ -4574,7 +4618,7 @@
       "image": "",
       "event": {
         "text": "este lunes",
-        "start": "2026-12-21T12:00:00.000Z"
+        "start": "2026-12-28T12:00:00.000Z"
       }
     },
     {
@@ -5402,7 +5446,7 @@
       "image": "",
       "event": {
         "text": "este lunes",
-        "start": "2026-12-21T12:00:00.000Z"
+        "start": "2026-12-28T12:00:00.000Z"
       }
     },
     {
@@ -8682,11 +8726,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-22T22:00:48.000Z",
-      "image": "",
-      "event": {
-        "text": "este martes",
-        "start": "2026-12-22T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-22-masiva-jornada-cultural-gratuita-este-sabado-en-maule-con-poesia-musica-y-teatro",
@@ -8697,11 +8737,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-22T21:00:55.000Z",
-      "image": "",
-      "event": {
-        "text": "26 de septiembre",
-        "start": "2027-09-26T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-22-laboratorio-de-escritura-autobiografica-fortalece-la-memoria-y-el-legado-de-pers",
@@ -17313,9 +17349,9 @@
     "TEATRO": 115,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 526,
+    "PATRIMONIO": 529,
     "FOTOGRAFIA": 28,
-    "CINE_MEDIOS": 116,
+    "CINE_MEDIOS": 117,
     "TERRITORIO": 108
   },
   "feedStats": {
@@ -17323,9 +17359,9 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
+      "diario-el-centro": 170,
+      "diariotalca": 123,
       "elmauleinforma": 190,
-      "diario-el-centro": 169,
-      "diariotalca": 120,
       "seremi-culturas": 284,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
