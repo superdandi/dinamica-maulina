@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:39:18.754Z",
+  "generatedAt": "2026-12-22T21:17:37.176Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,28 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-22-canal-de-tv-mega-gano-licitacion-y-transmitira-los-tres-dias-de-la-fiesta-de-la-",
+      "title": "Canal de TV MEGA ganó licitación y transmitirá los tres días de la Fiesta de la Independencia de Talca",
+      "summary": "¿Cuál fue el anuncio? La Fiesta de la Independencia de Talca 2027 dará un salto de pantalla y se emitirá por la señal de TV abierta de MEGA, canal de televisión asociado a la productora CA-Dos, empresa que se adjudicó la licitación. A esta novedad se suma que el evento musical se […] The post Canal ",
+      "link": "https://diariotalca.cl/canal-de-tv-mega-gano-licitacion-y-transmitira-los-tres-dias-de-la-fiesta-de-la-independencia-de-talca/",
+      "author": "Hernán Espinoza",
+      "category": "MUSICA",
+      "source": "diariotalca",
+      "date": "2026-12-22T09:05:34.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-22-testimonial-no-son-cuchillos-sino-luces-sobre-el-escenario",
+      "title": "Testimonial: No son cuchillos, sino luces sobre el escenario",
+      "summary": "Así como el Quijote las emprendió contra molinos de viento, Herni González eligió el difícil camino de la actuación. Luchar contra gigantes empuñando cuchillos de utilería (texto y fotografías de Rodrigo Contreras) Debió ser el año 1985. Y si fue ese año, el escenario fue el cine Astor cuando todaví",
+      "link": "https://diariotalca.cl/testimonial-no-son-cuchillos-sino-luces-sobre-el-escenario/",
+      "author": "Hernán Espinoza",
+      "category": "FOTOGRAFIA",
+      "source": "diariotalca",
+      "date": "2026-12-22T09:00:40.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-22-mega-transmitira-la-fiesta-de-la-independencia-de-talca-2027-a-todo-chile-tres-n",
@@ -8663,11 +8685,7 @@
       "category": "PATRIMONIO",
       "source": "seremi-culturas",
       "date": "2026-09-23T18:15:10.000Z",
-      "image": "",
-      "event": {
-        "text": "este jueves",
-        "start": "2026-12-24T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-23-organizaciones-de-la-sociedad-civil-constituyen-primer-cosoc-del-patrimonio-en-l",
@@ -8689,11 +8707,7 @@
       "category": "ARTES_VISUALES",
       "source": "seremi-culturas",
       "date": "2026-09-23T18:04:44.000Z",
-      "image": "",
-      "event": {
-        "text": "al 26 de septiembre",
-        "start": "2027-09-26T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-23-ministro-de-las-culturas-encabeza-despedida-a-la-delegacion-chilena-que-particip",
@@ -8704,11 +8718,7 @@
       "category": "LITERATURA",
       "source": "seremi-culturas",
       "date": "2026-09-23T18:02:49.000Z",
-      "image": "",
-      "event": {
-        "text": "al 11 de octubre",
-        "start": "2027-10-11T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-23-musica-gastronomia-y-folclore-molina-reunio-a-mas-de-30-mil-personas-en-su-fiest",
@@ -17355,39 +17365,28 @@
       "source": "mitos-leyendas",
       "date": "2006-02-07T23:32:00.000Z",
       "image": "http://photos1.blogger.com/blogger/93/2135/400/Copia%20de%20Dsc01266%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-las-mujeres-embrujadas-y-encantadas-del-tunel-oscuro",
-      "title": "LAS MUJERES EMBRUJADAS Y ENCANTADAS DEL TÚNEL OSCURO.",
-      "summary": "Se cuenta de la existencia de un túnel en la localidad de Maule Sur, cerca de Colbún, se dice de la aparición de cinco muchachas adolescentes de cabellos largos y rojos, con una belleza exótica. Por el lugar, es poco probable y muy peligroso para que estén estas muchachas, es por esta razón que caus",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935509446974201",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:29:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/PINTURAS244%5B1%5D.0.jpg"
     }
   ],
   "counts": {
     "POESIA": 115,
     "LITERATURA": 61,
-    "MUSICA": 250,
+    "MUSICA": 251,
     "TEATRO": 115,
     "ARTES_VISUALES": 106,
     "ARTESANIAS": 68,
-    "PATRIMONIO": 530,
-    "FOTOGRAFIA": 28,
+    "PATRIMONIO": 529,
+    "FOTOGRAFIA": 29,
     "CINE_MEDIOS": 118,
     "TERRITORIO": 108
   },
   "feedStats": {
     "sources": 54,
-    "alive": 47,
+    "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
+      "diariotalca": 125,
       "elmauleinforma": 191,
       "diario-el-centro": 171,
-      "diariotalca": 123,
       "seremi-culturas": 284,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
@@ -17431,7 +17430,7 @@
       "si-quiero-voy": 8,
       "casa-poeta": 3,
       "parques-maule": 5,
-      "mitos-leyendas": 13
+      "mitos-leyendas": 12
     }
   },
   "sources": [
@@ -17862,7 +17861,7 @@
       "feed": "https://poleronaluka.blogspot.com/feeds/posts/default",
       "category": "ARTES_VISUALES",
       "author": "",
-      "alive": false,
+      "alive": true,
       "filter": false
     },
     {
