@@ -1,20 +1,403 @@
 {
-  "generatedAt": "2026-12-23T15:37:26.409Z",
+  "generatedAt": "2026-12-23T21:08:48.246Z",
   "items": [
     {
-      "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
-      "title": "La Navidad regresa a Cinespacio con una tercera entrega de Inmunda",
-      "summary": "Navidad. Entre celebraciones descontroladas, deseos ocultos, crisis · Miércoles personales y encuentros inesperados, este ciclo propone un recorrido por · distintas maneras de representar las ﬁestas en el cine. · Miércoles 2 / El Grinch (How the Grinch Stole Christmas, 2000) · Miércoles 09 / ¡Qué be",
-      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_diciembre_2026.pdf",
+      "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
+      "title": "Presentación libro: “Talca, imágenes que hacen ciudad y construyen historia”",
+      "summary": "ciudad y construyen historia” · En una coedición entre el Grupo Independencia y Editorial Universidad de · Talca, esta obra se adentra en la identidad y la memoria visual de la ciudad · como un testimonio fundamental de su devenir. Bajo la edición de Pedro · Emilio Zamorano y Pedro Maino, el libro t",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
       "author": "",
-      "category": "PATRIMONIO",
+      "category": "LITERATURA",
       "source": "ext-utalca-programa",
-      "date": "2026-12-23T12:00:00.000Z",
+      "date": "2027-01-28T12:00:00.000Z",
       "image": "",
       "event": {
         "kind": "program",
-        "text": "23, 30 de diciembre · 19:00",
-        "start": "2026-12-23T12:00:00.000Z"
+        "text": "28 de enero (Jueves) · 12:00",
+        "start": "2027-01-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-22-inauguracion-exposicion-tu-que-viste-pasar-a-la-multitud-acompana-a-quien-vuelve",
+      "title": "Inauguración exposición: “Tú que viste pasar a la multitud, acompaña a quien vuelve a casa con la noticia”, Colección de Textiles Shaw-Zegers",
+      "summary": "multitud, acompaña a quien vuelve a casa · con la noticia”, Colección de Textiles Shaw-Zegers · La exposición reúne textiles de América, Europa, Asia y África junto a siete · obras de la Colección de Arte de la Universidad de Talca, proponiendo un · diálogo sobre cómo lo público, como el trabajo, la",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "ARTES_VISUALES",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-22T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "22 de enero (Viernes) · 12:00",
+        "start": "2027-01-22T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-21-artistica-y-creativa-para-descubrir-la-fotografia-como-una-herramienta-de",
+      "title": "artística y creativa para descubrir la fotografía como una herramienta de",
+      "summary": "expresión y construcción de relatos visuales, utilizando el entorno natural · como principal fuente de inspiración. A través de tres sesiones de una hora y · media, se abordará la escala de planos fotográﬁcos y su signiﬁcado narrativo y · expresivo, enseñando cómo el encuadre, la observación y la co",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "FOTOGRAFIA",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-21T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "21 de enero · 11:00",
+        "start": "2027-01-21T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-21-inauguracion-exposicion-el-repliegue-del-sentir-de-cata-mena",
+      "title": "Inauguración exposición: “El repliegue del sentir” de Cata Mena",
+      "summary": "de Cata Mena · Esta exposición reúne cerámica, dibujo y grabado de la artista visual Catalina · Mena Ürményi como una pausa frente a la hiperconexión y la saturación · informativa. A partir del “repliegue del sentir” planteado por Josep María · Esquirol y de la intuición corporal que señala Nazareth",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "ARTES_VISUALES",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-21T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "21 de enero (Jueves) · 12:00",
+        "start": "2027-01-21T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-21-inauguracion-exposicion-cabezas-reveladas-explorando-el-universo-interior-de-pau",
+      "title": "Inauguración exposición: “Cabezas reveladas. Explorando el universo interior” de Paula Palacios",
+      "summary": "Explorando el universo interior” de Paula Palacios · “Ver lo invisible, oír lo inaudible” señalaba Arthur Rimbaud y agregaba: “El · verdadero viaje del descubrimiento no consiste en buscar nuevos paisajes, · sino en tener nuevos ojos”, y aquello ocurre al enfrentarse al lenguaje del color, · a las t",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "ARTES_VISUALES",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-21T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "21 de enero (Jueves) · 12:00",
+        "start": "2027-01-21T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-20-obra-de-teatro-el-nacimiento-del-payaso-escrita-y-dirigida-por-andres-del-bosque",
+      "title": "Obra de teatro: “El nacimiento del payaso” Escrita y dirigida por Andrés del Bosque.",
+      "summary": "Escrita y dirigida por Andrés del Bosque. · Unipersonal que aborda la peregrinación sacro-existencial de un joven · aprendiz de juglar que, tras ser abandonado, sale a la aventura. En su trayecto · se reencuentra con su padre y experimenta la aparición de la Virgen de · Andacollo, quien en un acto s",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "TEATRO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-20T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "20 de enero (Miércoles) · 19:30",
+        "start": "2027-01-20T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-19-inauguracion-exposicion-colectiva-atentado-celeste-dialogos-visuales-con-vicente",
+      "title": "Inauguración exposición colectiva: “Atentado celeste Diálogos visuales con Vicente Huidobro”",
+      "summary": "“Atentado celeste Diálogos visuales con · Vicente Huidobro” · El lenguaje de Vicente Huidobro se orientó a la invención de mundos nuevos, · a la manera de un pequeño Dios que hace ﬂorecer la rosa en el poema; esto · hoy es continuado por 20 artistas contemporáneos que reconocen en su · versatilidad ",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "ARTES_VISUALES",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-19T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "19 de enero (Martes) · 19:00",
+        "start": "2027-01-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-19-exhibicion-imaginario-rural-del-maule-difusion-de-mitos-y-leyendas-orales-volume",
+      "title": "Exhibición: “Imaginario rural del maule. Difusión de mitos y leyendas orales, Volumen 2”",
+      "summary": "de mitos y leyendas orales, Volumen 2” · Muestra itinerante de cortometrajes de folk horror inspirados en los mitos y · paisajes del campo maulino. Se exhibirá un programa especial de cuatro obras · -Odre y Crúor (Vol. 1) junto al estreno de Légamo y Sascan (Vol. 2)- que cruzan · el cine de género c",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-19T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "19 de enero (Martes) · 19:30",
+        "start": "2027-01-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-19-al-taller-de-fotografia-el-paisaje-que-habitamos",
+      "title": "al Taller de fotografía: “El paisaje que habitamos”",
+      "summary": "Taller de fotografía: “El paisaje que habitamos” · Imparte: Eva Castro Rojas. · Este taller de fotografía y naturaleza propone un espacio de exploración",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "FOTOGRAFIA",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-19T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "19 de enero",
+        "start": "2027-01-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-18-historias-teatro-y-risas-donde-los-participantes-podran-descubrir-el-arte-a",
+      "title": "historias, teatro y risas, donde los participantes podrán descubrir el arte a",
+      "summary": "través de un cuento mágico, jugar, explorar cada rincón y estimular su · Lunes imaginación. · La actividad requiere que asistan acompañados de un adulto (por cupos de · sala, se permite solo un acompañante por niño). · Galería · de Arte · Inscripciones: @extension_utalca. · NUGA",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "LITERATURA",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-18T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "18 de enero · 11:00",
+        "start": "2027-01-18T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-18-charla-soplos-cosmicos-explorando-los-vientos-de-las-estrellas-masivas",
+      "title": "Charla: “Soplos cósmicos. Explorando los vientos de las estrellas masivas”",
+      "summary": "vientos de las estrellas masivas” · Imparte Dr. Ignacio Araya, director del Centro Multidisciplinario de Física · (CMF), Universidad Mayor, astrónomo. · Las estrellas masivas son gigantes cósmicos que, pese a su corta vida, tienen · un impacto decisivo en la evolución del universo. A través de sus i",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-18T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "18 de enero (Lunes) · 19:00",
+        "start": "2027-01-18T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-16-sabado-10-30-h",
+      "title": "Sábado | 10:30 h",
+      "summary": "propone una exploración desde el centro de gravedad y la respiración · somática para indagar en una narrativa corporal que permita transitar la · dimensión del olvido. · Sala · Abate Molina · Inscripciones: @extension_utalca. · Talca",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "LITERATURA",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-16T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "16 de enero",
+        "start": "2027-01-16T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-15-de-la-coleccion-crearan-sus-propias-historias-combinando-dibujo-y-escritura-libr",
+      "title": "de la colección, crearán sus propias historias combinando dibujo y escritura libre.",
+      "summary": "libre. · Viernes Miércoles 13 de enero (11:00 a 13:00 horas) · \"Retrato animado\" · Taller dirigido a jóvenes de 14 a 30 años, quienes aplicarán la técnica de la · rotoscopia en retratos de la colección para transformarlos en secuencias · animadas. · Viernes 15 de enero (11:00 a 13:00 horas) · \"Másca",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-15T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "15 de enero · 11:00",
+        "start": "2027-01-15T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-14-jueves-18-30",
+      "title": "Jueves | 18:30",
+      "summary": "¿En qué parte de mí está y cómo se mueve lo que he olvidado? En la danza, el · cuerpo, el movimiento y la respiración se unen para explorar nuestras · memorias y olvidos. En su estadía en Chile, Claudio San Martín inicia una · investigación dancística basada en los procesos del olvido, tomando como ",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-14T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "14 de enero",
+        "start": "2027-01-14T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-13-el-arte-a-distintas-edades-a-traves-de-la-creacion-practica",
+      "title": "el arte a distintas edades a través de la creación práctica.",
+      "summary": "Viernes 08 de enero (11:00 a 12:30 horas) · \"Captura tu verano\" · Miércoles Taller para niños y niñas de 7 a 12 años que, a partir de paisajes y personajes",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-13T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "13 de enero",
+        "start": "2027-01-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-13-taller-de-danza-contemporanea-primer-olvido-miercoles-18-30",
+      "title": "Taller de danza contemporánea: “Primer olvido” Miércoles | 18:30",
+      "summary": "Miércoles | 18:30 · Imparte: Claudio San Martín.",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-13T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "13 de enero",
+        "start": "2027-01-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-12-lanzamiento-disco-reflejos-en-el-maule-de-felipe-gonzalez-soto",
+      "title": "Lanzamiento disco: “Reflejos en el Maule” de Felipe González Soto",
+      "summary": "de Felipe González Soto · “Reﬂejos en el Maule para marimba sola” es la última composición del músico · y académico Felipe González Soto, ﬁnanciada por la Dirección de Creación de · la Universidad de Talca. Inspirada en el recorrido del río Maule, propone una · construcción sonora, evocativa y expre",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "MUSICA",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-12T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "12 de enero (Martes) · 19:30",
+        "start": "2027-01-12T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-11-inauguracion-exposicion-distintas-miradas-al-paisaje-del-valle-central",
+      "title": "Inauguración Exposición: “Distintas miradas al paisaje del Valle Central”",
+      "summary": "al paisaje del Valle Central” · Esta muestra ofrece un fascinante recorrido visual por la belleza de la zona · central, reuniendo el trabajo de artistas de distintas épocas y estilos. El · público podrá apreciar obras de la Generación del Cuarenta, pasando por el · arte contemporáneo y el informalis",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "ARTES_VISUALES",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-11T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "11 de enero (Lunes) · 15:00",
+        "start": "2027-01-11T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-11-explorando-el-museo-actividad-teatral-para-ninos-y-ninas",
+      "title": "“Explorando el museo”: Actividad teatral para niños y niñas",
+      "summary": "para niños y niñas · \"Explorando el museo\" es una invitación a la creatividad y la diversión",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "TEATRO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-11T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "11 de enero (Lunes) · 11:00",
+        "start": "2027-01-11T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-07-inauguracion-exposicion-tierra-vid-y-pincel-coleccion-universidad-de-talca",
+      "title": "Inauguración Exposición “Tierra, vid y pincel” Colección Universidad de Talca",
+      "summary": "Colección Universidad de Talca · Esta exposición reúne una selección de obras que rinden homenaje a la · cultura del vino, la parra y el paisaje agrícola, elementos fundamentales de la · identidad y la memoria de nuestro territorio. A través de miradas diversas, la · muestra explora la relación entr",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-07T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "7 de enero (Jueves) · 15:00",
+        "start": "2027-01-07T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-07-curso-de-ceremonial-y-protocolo-herramientas-para-la-gestion-institucional",
+      "title": "Curso de Ceremonial y Protocolo: Herramientas para la gestión institucional",
+      "summary": "para la gestión institucional · La capacitación sobre ceremonial y protocolo estará a cargo de Patricio · Olivares Herrera, periodista (U. ARCIS), diplomado en Dirección Pública · (PUCV) y jefe de Ceremonial y Protocolo de la Cámara de Diputadas y · Diputados. Mediante una metodología teórico-prácti",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-07T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "7, 8 de enero · 09:00",
+        "start": "2027-01-07T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-06-protagonista-de-su-propia-obra-de-arte-el-taller-consiste-en-la-creacion-de-un",
+      "title": "protagonista de su propia obra de arte. El taller consiste en la creación de un",
+      "summary": "autorretrato a tamaño natural sobre papel, con técnica mixta con dibujo y · collage. Un taller creativo, divertido y lleno de color en el que los pequeños · Miércoles podrán experimentar con diferentes materiales, desarrollar su imaginación y · creatividad, y descubrirse a sí mismos a través del art",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-06T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "6 de enero · 11:00",
+        "start": "2027-01-06T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-05-exposicion-colectiva-ludico",
+      "title": "Exposición colectiva: LÚDICO",
+      "summary": "Frente a un mundo dominado por la productividad y la prisa, LÚDICO invita a · recuperar el juego, la imaginación y la experimentación como motores · creativos. · La muestra reúne a 33 artistas del vidrio con obras en pequeño formato que · exploran lo alegre, lo simbólico y lo sorprendente. En cada p",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "ARTES_VISUALES",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-05T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "5 de enero (Martes) · 12:00",
+        "start": "2027-01-05T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2027-01-05-asi-soy-yo-taller-de-autorretrato-a-tamano-natural",
+      "title": "“Así soy yo” Taller de autorretrato a tamaño natural",
+      "summary": "Taller de autorretrato a tamaño natural · Imparte: Margarita Rodríguez Brahm. · En este taller de manualidades cada niño y niña se convertirá en el",
+      "link": "https://mav.utalca.cl/archivos_publicos/documentos/programa_enero_2027.pdf",
+      "author": "",
+      "category": "PATRIMONIO",
+      "source": "ext-utalca-programa",
+      "date": "2027-01-05T12:00:00.000Z",
+      "image": "",
+      "event": {
+        "kind": "program",
+        "text": "5 de enero (Martes) · 11:00",
+        "start": "2027-01-05T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-23-navidad-2026-municipalidad-de-talca-entrega-17-mil-regalos-a-ninos-y-ninas-de-la",
+      "title": "Navidad 2026: Municipalidad de Talca entrega 17 mil regalos a niños y niñas de la comuna",
+      "summary": "¿Qué ocurrió? Con la presencia del Viejo Pascuero, música y actividades recreativas, el alcalde de Talca, Juan Carlos Díaz, encabezó este lunes 21 de diciembre una jornada de entrega de regalos de Navidad en la Piscina Municipal de Las Américas, donde los niños y niñas del sector también pudieron di",
+      "link": "https://diariotalca.cl/navidad-2026-municipalidad-de-talca-entrega-17-mil-regalos-a-ninos-y-ninas-de-la-comuna/",
+      "author": "Hernán Espinoza",
+      "category": "MUSICA",
+      "source": "diariotalca",
+      "date": "2026-12-23T09:05:48.000Z",
+      "image": "",
+      "event": {
+        "text": "21 de diciembre",
+        "start": "2026-12-21T12:00:00.000Z"
       }
     },
     {
@@ -17113,293 +17496,29 @@
       "source": "villalegre-grafico",
       "date": "2007-08-30T17:21:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizqfzk41c0DvYYzCqGd8jltDjlswJu2Gd3CYAo80khyphenhyphen_jCpxsnJNEvuozgGeVgG9YvQFXHt8ZIralbjex0PXniFR3d9vbcmsIXVUkTaqYHnQFMQh-STVE2ZI0CKA4TyaHrihGm-R8NVpXI/s320/mas_158.jpg"
-    },
-    {
-      "id": "2007-08-04-grande-jaime-andres",
-      "title": "Grande Jaime Andres",
-      "summary": "\"Hazte Famoso\" :Vocalista de Lado B, seleccionado para hacer un especial en R&P.Una afición que hoy le permite ir a Santiago a grabar un especial sobre Gustavo Cerati, eso es lo que hoy está viviendo el músico y estudiante de periodismo, Jaime González, quien la próxima semana viaja a la capital par",
-      "link": "https://villalegregrafico.blogspot.com/feeds/3973494940461526924/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "MUSICA",
-      "source": "villalegre-grafico",
-      "date": "2007-08-04T18:03:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLuoOJVRLUzXFK9w_gm2ZGWMcS7AM5DPVN-NX-gk1Kydsf-g8uB4PquRw4LAomNA25WjtViugYqbnUabsnxK0QB4bireDE4j_Ewu6Z3u2JOwDnYho4LjTXpEm2ejC4dvuLwz-mmIEDxNoT/s320/sp7.fotologs%5B1%5D.jpg"
-    },
-    {
-      "id": "2007-06-27-inauguracion-fotografias-mauricio-torres-vienne-circuito-maule",
-      "title": "Inauguración Fotografías Mauricio Torres Vienne, \"Circuito Maule\"",
-      "summary": "El próximo jueves 5 de Julio, se presentará en nuestra galería una muestra fotográfica llamada \"Circuito Maule\", del prestigioso artista Mauricio Torres Vienne.",
-      "link": "https://galeriagabrielpando.blogspot.com/feeds/2438669278185077771/comments/default",
-      "author": "<name>Galería Gabriel Pando</name><uri>http://www.blogger.com/profile/00160830235344551484</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://2.bp.blogspot.com/_hxl8x32SNyY/Swrg-LxFVzI/AAAAAAAAAB8/_uy9kr7XMfs/S220/logo+casa1.jpg'/>",
-      "category": "FOTOGRAFIA",
-      "source": "galeria-gabriel-pando",
-      "date": "2007-06-27T22:47:00.002Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicPJi2oIuYejDDNVXQTR7orKCZE3hG3vWtUOwBangF6VALLE95qve3TuEPBJohFesg2e8j5QYE53hMvTG3qUTZwKnhOloLmtEFW9RbV2Xqt3W3zOl3tpSeffkdI0Ewm1rol8FWV8Y0YwyA/s320/Flyer+net%5B1%5D.jpg"
-    },
-    {
-      "id": "2007-06-18-cardenal-raul-silva-henriquez-27-septiembre-1907-2007",
-      "title": "Cardenal Raul Silva Henriquez - 27 Septiembre 1907 - 2007",
-      "summary": "Como les va mis queridos lectores.... han pasado unos días de que no publicaba una nota de interés para ustedes sera acaso que nuestro querido pueblo esta invernando y no hay mucho que contar , ó sera que soy yo el que esta invernando , bueno como sea acá les dejo una nota llena de historia de lo qu",
-      "link": "https://villalegregrafico.blogspot.com/feeds/878624663300153538/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "PATRIMONIO",
-      "source": "villalegre-grafico",
-      "date": "2007-06-18T03:18:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxFgrthsvTTT7tYOVFIkVZjQoDaOD7JvPd2Ou8pVuMuNDsFxnKJLviVFrmptIt7ERH-YXlhWyjib9MJCWFRecLWFOoXKcxrWmGQnK_0ssAPr0KAsdzoUonoqq1I6yrka5i0HOkZwZuYn8X/s320/Celebracion_Misa_Centenario_Villa_Alegre_1991.jpg"
-    },
-    {
-      "id": "2007-05-30-me-estoy-parando",
-      "title": "Me estoy Parando",
-      "summary": "Con éxito continúa proyecto que permite resolver artrosis de cadera a pacientes menores de 65 años Un positivo balance realizó esta mañana el traumatólogo y jefe del servicio de Traumatología del Hospital regional de Talca, Dr. Alfredo Donoso, respecto a la ejecución del proyecto financiado por FONA",
-      "link": "https://villalegregrafico.blogspot.com/feeds/8962672335649206868/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-30T21:02:00.001Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibyVZea6BOjkp1J8tavIK8XrKSMMX5FQKsTBOOp85wVfrNTSzL99IrTxaQRXvM2zNRyldyQH4UqJJQaZNcU1tQFsWStfSQimGiaSlf9li3WiAjKODd7oVvzdNSfPetWXar2cHcpJ0sPVDk/s400/20070302173700cont%2520proy%2520caderas.jpg"
-    },
-    {
-      "id": "2007-05-28-imagenes-dia-del-patrimonio-en-villa-feliz",
-      "title": "Imagenes dia del patrimonio en Villa Feliz",
-      "summary": "Seria bueno programar mas actividades culturales ,para este día del patrimonio para años posteriores. Theo .",
-      "link": "https://villalegregrafico.blogspot.com/feeds/9181255106698952929/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "PATRIMONIO",
-      "source": "villalegre-grafico",
-      "date": "2007-05-28T00:49:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgv6zE_Fh5QI0FUBIaQQnfl8lpK_TRBrVpWDkWmnw9wrW0AnLTu5xFtNcB4OoKn_YsI81dx_k67A8uZhldwr5XxUXBAPM9QeER0jSIjN55qsqMSqRhTv0k4Sc8pLrKcKP_9RqL8uZL8804_/s400/6.JPG"
-    },
-    {
-      "id": "2007-05-26-el-ramal-monumento-historico",
-      "title": "El Ramal Monumento Historico",
-      "summary": "TALCA- Con la firma del decreto por parte de la Ministra de Educación, Yasna Provoste, pasado el mediodía de ayer en la celebración oficial del Día del Patrimonio de Chile desarrollado en el Teatro Regional del Maule -TRM- el Ramal Talca-Constitución fue nombrado como Monumento Nacional en la catego",
-      "link": "https://villalegregrafico.blogspot.com/feeds/3191987244851516234/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "TEATRO",
-      "source": "villalegre-grafico",
-      "date": "2007-05-26T22:17:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkHVABDsWTd0HI1DTK5gWZJLmjXH-eWC2-zKvrPufBig2jujkp2N7oIrY0xbQuU-QQjKI8DTZxh_mEaLJC_VjSaO0pxlxY4G13ktXVBcybuR3_9uU6m_mi3ufB66MNJh-cKOSfQwRGocmj/s400/galeria1.jpg"
-    },
-    {
-      "id": "2007-05-26-historia-del-ramal-del-maule",
-      "title": "Historia Del Ramal Del Maule",
-      "summary": "LOS RAMALES FERROVIARIOS DEL MAULE. Por: Jaime González Colville . Publicado en el Volumen 114 del Boletín de la Academia Chilena de la Historia. El Ramal de Talca a ConstituciónDurante su campaña presidencial, don José Manuel Balmaceda, prometió a los maulinos que, uno de los puntos esenciales de s",
-      "link": "https://villalegregrafico.blogspot.com/feeds/5621832000625384597/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-26T03:13:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlkHDeb_dwBK-JybHNB54l70zXUDDh9wLhiyxBqWFI02QW4odceUtlbqtYTAeWpfQdzBm9FUJy3xAOGd2CLcVBd__-uxSd0rbJ3FwpsQADnN2q7Xdtkc5xDe_ETXL0f0fH2pSXcsWWBhaE/s200/galeria5.jpg"
-    },
-    {
-      "id": "2007-05-24-los-bomberos-y-el-sobre",
-      "title": "Los Bomberos y el Sobre",
-      "summary": "Este domingo ,queridos contertulios es el retiro del sobre que gentilmente los señores del fuego dejaron en casa el domingo recién pasado. Ahora bien la idea es que le pongan monedas al sobre .según un estudio en cargado a la universidad de no se donde , poner monedas el sobre es dañino para la salu",
-      "link": "https://villalegregrafico.blogspot.com/feeds/7353269124836849528/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-24T22:42:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUjGG_DWk7OFP9FoIVy4AKG4iN129a57lPeP0LFgDNs239ct53VxkM5Z-YMwmFHZl_5eL6u3UZ4wajzsGp_agHHzZxh8u8oSW3AauPd_Eq09hnCUDbLtrHnWY8CS5cdGKx5IUeeEsYjNwI/s320/img118.jpg"
-    },
-    {
-      "id": "2007-05-21-rock-en-villa-feliz",
-      "title": "Rock en Villa Feliz",
-      "summary": "Saben amiguillos , este fin de semana fue re especial como nunca escuche música en vivo el viernes fue vasconcellos y el sábado fue el turno de la banda local Lado B. Los había visto en varias ocasiones dejándome gratamente sorprendido, pero lo del sábado fue extraordinario , un sonido con sello pro",
-      "link": "https://villalegregrafico.blogspot.com/feeds/8177921949394065118/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "MUSICA",
-      "source": "villalegre-grafico",
-      "date": "2007-05-21T20:46:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHwnenYHYNZxx-G51uCxTNmCnzJlE0A5SqyawpOdK_e_OBCOQ3dvDk-qIC-fZCqkciMSO7B4bNDZoywFeb60-VZW0_ieTc55uG8HbM36-WW0zOUc68adDHJ5LI-mg-J963wMntoxdd9WmP/s320/NDVD_007.BMP"
-    },
-    {
-      "id": "2007-05-21-inpecable-presentacion-de-joe-vasconcellos",
-      "title": "Inpecable Presentación De Joe Vasconcellos",
-      "summary": "Cuando a mediados de semana pensaba en la presentación de joe vasconcellos en la comuna , me imagine un lleno histórico del gimnasio municipal,la razón de este pensar es la calidad del artista en cuestión . Pues no ocurrió así si no todo lo contrario , al recinto no llego mas 300 almas a presenciar ",
-      "link": "https://villalegregrafico.blogspot.com/feeds/5799285844950676323/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-21T20:04:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4UWpfD2dEOGHelkn1RwhI2gSANPTH5Jb0jjnRibBAYkhoOb-lLOYS943OZ6sKRnQQztFBon6FiWeMSHQFLZSQJcEyxNYarjYtKkpZkYBxNGKkN3ryZNz28gjdKK5XOQe1ka-RscqNDCVP/s320/mayo+123.jpg"
-    },
-    {
-      "id": "2007-05-10-la-escuela-hernan-lobos-arias-lo-mejor-de-todo",
-      "title": "La Escuela Hernan Lobos Arias-Lo Mejor De Todo",
-      "summary": "El numero artístico que presento la escuela de certenejas , fue lo mejor de la jornada queridos lectores,y no por casualidad , sino por que estos niños ya los tienen acostumbrados a este tipo de presentaciones del tipo folclórica ,se pasaron felicitaciones a los niños y sus profesores. Nota-estas fo",
-      "link": "https://villalegregrafico.blogspot.com/feeds/3161221497644613203/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-10T04:11:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZKpvJqs8hZ7peCw04WhOE6JXRdvkRgRBLtbIi1ZHhYskZSDNju4s9vMftD5hm310SkBjtsHdhdT08KQ79T_5_2tPQnV_VrpCnXMd8fKWfnxSUZIqLRaYKs_mXnuhNOfW3_-ifAXVNsWaI/s320/num4.JPG"
-    },
-    {
-      "id": "2007-05-10-desfile-aniversario",
-      "title": "Desfile Aniversario",
-      "summary": "Día Lunes 7 mayo Desfile aniversario , hacia frió pero todos dispuestos para saludar a la comuna que los vio nacer sino estuviste ,estas imagenes son para ti. Theo",
-      "link": "https://villalegregrafico.blogspot.com/feeds/8511864083086031050/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-10T04:02:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSlsSlIyMoGEFotZZy6Mwk-YVgaY3qbTJZSc1Z0vuEIG5B1mVCMw07O2PKbntLri0VAOidyLXMiPSKpZaXvidEaJxAu82YaRhgW0RZEsACCJUQ_in6p4RZzpsdQPQnhEM_adrCxAOxu-RK/s320/des5.JPG"
-    },
-    {
-      "id": "2007-05-10-misa-de-accion-de-gracia",
-      "title": "Misa De Acción De Gracia",
-      "summary": "El Domingo 6 de mayo , la comuna de los naranjos cumplió 116 años de vida,se realizo la misa de acción de gracia,estuvimos ahí y estas imágenes capturamos para uds. Theo",
-      "link": "https://villalegregrafico.blogspot.com/feeds/6400338669645035950/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-05-10T03:50:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiCzYzDDmFTv6wFgYKNeW_chLUGScGnaunKQmDIVV0EVl-LE2l-NsSi_O_PMErM34ZKOrnt5m7JZabNKvoSU6sNbQVOSy3LATdfuGWFEiZMzLge5_Ak6M9_wXM1QlrM2c6bGNYggiB_r1_/s320/ACION.JPG"
-    },
-    {
-      "id": "2007-03-24-del-libro-inedito-piedra-erotica-2004",
-      "title": "DEL LIBRO INÉDITO “PIEDRA ERÓTICA” (2004)",
-      "summary": "TU CUERPO Y MI LOCURA Qué puedo hacer con tu calva, con tu pecho con esas formas que llenan de vacío las sábanas estampadas con tu nombre. Qué puedo hacer si no logro tragar tu presencia mitológica si me empeño en desmantelar los monumentos de ti como si no supiese que hasta el aire está salpicado d",
-      "link": "https://thanatoschile.blogspot.com/feeds/2620692897964151391/comments/default",
-      "author": "<name>samael vasquez</name><uri>http://www.blogger.com/profile/17267737679142812276</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "POESIA",
-      "source": "casa-poeta",
-      "date": "2007-03-24T22:17:00.000Z",
-      "image": ""
-    },
-    {
-      "id": "2007-03-24-del-libro-de-la-memoria-al-fenix-2000",
-      "title": "DEL LIBRO “DE LA MEMORIA AL FÉNIX” (2000)",
-      "summary": "DESCUBRIMIENTO Qué tempestad es ésta, me pregunto. Qué zumbido de rebaños remotos nos reclama. Ese sonido seco de los cerros, mi sonido. Esa resistencia de plantas desérticas, la mía. Soy piedra que apretadamente aparece Sólo para tus ojos que son ojos entrañables Sólo para tu beso silencioso y carg",
-      "link": "https://thanatoschile.blogspot.com/feeds/1934743133379187295/comments/default",
-      "author": "<name>samael vasquez</name><uri>http://www.blogger.com/profile/17267737679142812276</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "PATRIMONIO",
-      "source": "casa-poeta",
-      "date": "2007-03-24T22:15:00.000Z",
-      "image": ""
-    },
-    {
-      "id": "2007-03-24-textos-del-libro-en-los-caudales-de-la-memoria-1997",
-      "title": "TEXTOS DEL LIBRO “EN LOS CAUDALES DE LA MEMORIA” (1997)",
-      "summary": "DOS SUR Pudiste haber sido lecho de río sureño aeropuerto de pájaros prehistóricos o camino de gigantes guerreros pero fuiste desfile de parroquias lúgubres estatuas domeñando plazoletas conquistando la ciudad entumecida Fuiste puente burlón montando al Piduco cabalgando caserones y palmas gigantes ",
-      "link": "https://thanatoschile.blogspot.com/feeds/7754911601273475404/comments/default",
-      "author": "<name>samael vasquez</name><uri>http://www.blogger.com/profile/17267737679142812276</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "PATRIMONIO",
-      "source": "casa-poeta",
-      "date": "2007-03-24T22:03:00.000Z",
-      "image": ""
-    },
-    {
-      "id": "2006-10-16-reserva-nacional-altos-de-lircay",
-      "title": "Reserva Nacional Altos de Lircay",
-      "summary": "La Reserva Nacional Altos de Lircay fue creada el 11 de junio de 1996, con el fin de mejorar la cobertura ecológica de la misma, al proteger muestras representativas de las formaciones vegetales Estepa Altoandina de los Andes Maulinos y Bosque Caducifolio de la Montaña. Se trata de una área cataloga",
-      "link": "https://parquesmaule.blogspot.com/2006/10/reserva-nacional-altos-de-lircay.html",
-      "author": "noreply@blogger.com (Alejandro Vega Santander)",
-      "category": "TERRITORIO",
-      "source": "parques-maule",
-      "date": "2006-10-16T14:03:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/3710/3793/320/Vilches.0.jpg"
-    },
-    {
-      "id": "2006-09-16-flores2",
-      "title": "Flores2",
-      "summary": "Nombre científico : Lapageria rosea Ruiz et Pavon Nombre común : Copihue, Voqui copihue. Familia : Philesiaceae Etimología: Lapageria= en honor de Josefina de Beauharnais de La Pagerie, primera esposa de Napoleón Bonaparte, mecenas de expediciones botánicas; rosea= rojo, por el color de las flores. ",
-      "link": "https://parquesmaule.blogspot.com/2006/09/flores2.html",
-      "author": "noreply@blogger.com (Alejandro Vega Santander)",
-      "category": "TERRITORIO",
-      "source": "parques-maule",
-      "date": "2006-09-16T23:38:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEik0cEzW8mKwmsp4kF1Q9AaPT1bc0Ft8ad1WIOp2idCHXuMZD-PD_PWjCHvRCsYE_0G9h-XkdNjvJpd6Bk8HFr4bifuyeDbJrAHm7uO7Z7O6VzMu86mwA47_8rKv5E9V9FpECRWmw/s320/DSC00746.JPG"
-    },
-    {
-      "id": "2006-09-16-artropodos",
-      "title": "Artropodos",
-      "summary": "Nombre común: Mulita de agua, zapateros. Nombre Científico: Gerris chilensis Orden: Familia: Gerris chilensis (Berg) es un insecto hemimetabolo conocido como zapatero o mulita de agua. Se encuentra abundantemente en pozas de ríos y cursos de agua tranquilos, El nombre de \"mulita\" se refiere mejor a ",
-      "link": "https://parquesmaule.blogspot.com/2006/09/artropodos.html",
-      "author": "noreply@blogger.com (Alejandro Vega Santander)",
-      "category": "TERRITORIO",
-      "source": "parques-maule",
-      "date": "2006-09-16T23:04:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglOEteDUKs86RELltpNqz_j_gc7pK35nmeYIFOIeWhh9vnnQBKzxpL5ZRChvFcsQgripzcoiJj5o7UDIB5-3PzvactxMZhcPhyphenhyphen372lEn5O6uqyJkNLEFQrDdOSLmslYxsNkmwqBw/s320/Gerris+chilensis1.JPG"
-    },
-    {
-      "id": "2006-09-16-flores",
-      "title": "Flores",
-      "summary": "Nombre común: Clavel del campo Nombre científico: Mutisia decurrens Cav. (DC.) Burret Familia: Asteraceae Nombre común: Clavel del campo, flor de la granada. Nombre científico: Mutisia sub ulata R. et P. Familia: Asteraceae Nombre común: Clavel del campo Nombre científico: Mutisia linearifolia Cav. ",
-      "link": "https://parquesmaule.blogspot.com/2006/09/flores.html",
-      "author": "noreply@blogger.com (Alejandro Vega Santander)",
-      "category": "TERRITORIO",
-      "source": "parques-maule",
-      "date": "2006-09-16T22:14:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/3710/3793/320/Clavel%20del%20campoMD3.jpg"
-    },
-    {
-      "id": "2006-09-15-vegetacion-2",
-      "title": "Vegetacion 2",
-      "summary": "Nombre común : Nombre científico : Solanum etuberosum Lindl. Familia : Planta perenne, probablemente de rizoma desprovisto de tubérculos. Tallo con la base mas o menos leñosa, a veces verrugosa, pubérulo principalmente hacia el extremo. Hojas interrupte-pinnadas con 3-6 pares aproximados de pinulas ",
-      "link": "https://parquesmaule.blogspot.com/2006/09/vegetacion-2.html",
-      "author": "noreply@blogger.com (Alejandro Vega Santander)",
-      "category": "TERRITORIO",
-      "source": "parques-maule",
-      "date": "2006-09-15T21:24:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWY-9KvDXnm6XajvzVY1DEghoYb5DSgzGArKfrAhucJU3IJL-khcdZQLEzZcABxf4SDwrwSKzkJHJyFP9GRAqk2vV1yHC1xhX-kpTAqBgKOcjjbo7F3d-_TCUW_EwRG3pWs2PiGA/s320/S.etoberosumCompleta.jpg"
-    },
-    {
-      "id": "2006-02-07-auspicia-este-proyecto",
-      "title": "AUSPICIA ESTE PROYECTO:",
-      "summary": "FONDART 2001.",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935643174873291",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:51:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Z%20002.2.jpg"
-    },
-    {
-      "id": "2006-02-07-proyecto-mitos-y-leyendas-del-maule-misterios-fabulosos",
-      "title": "PROYECTO MITOS Y LEYENDAS DEL MAULE; MISTERIOS FABULOSOS.",
-      "summary": "Los Mitos y Leyendas rescatan esas historias simples de los Pueblos, unas más ricas, otras más sencillas, pero siempre relacionadas con los temores y miedos a lo extraño y desconocido. A veces, éstas provienen de hechos reales, sucedidos en una época remota, que, con el correr del tiempo, al contars",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935619528640355",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:49:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/XXX%20024%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-el-vuelo-del-ser-mitico-mapuche-llamado-tue-tue",
-      "title": "EL VUELO DEL SER MÍTICO MAPUCHE LLAMADO TUÉ - TUÉ.",
-      "summary": "Ser Mítico Mapuche producto de la metamorfosis de un hombre en una ave invisible, metamorfosis por medio de la cual su cabeza, desprendida de su cuerpo, pasa a ser el cuerpo del ave, así como sus orejas, las alas de ella. El Tué tué es el nombre Onomatopéyico del Chonchón. Indica su presencia por me",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935612785562886",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:48:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc00327%5B1%5D.jpg"
     }
   ],
   "counts": {
-    "POESIA": 115,
-    "LITERATURA": 61,
+    "POESIA": 114,
+    "LITERATURA": 64,
     "MUSICA": 251,
-    "TEATRO": 115,
-    "ARTES_VISUALES": 106,
+    "TEATRO": 116,
+    "ARTES_VISUALES": 112,
     "ARTESANIAS": 69,
-    "PATRIMONIO": 527,
-    "FOTOGRAFIA": 29,
-    "CINE_MEDIOS": 118,
-    "TERRITORIO": 109
+    "PATRIMONIO": 529,
+    "FOTOGRAFIA": 30,
+    "CINE_MEDIOS": 111,
+    "TERRITORIO": 104
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
-      "ext-utalca-programa": 1,
+      "ext-utalca-programa": 24,
+      "diariotalca": 126,
       "elmauleinforma": 193,
       "seremi-culturas": 290,
       "diario-el-centro": 172,
-      "diariotalca": 125,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
@@ -17424,7 +17543,7 @@
       "romigrafa": 13,
       "con-esto-la-mato": 2,
       "poleron-a-luka": 22,
-      "villalegre-grafico": 41,
+      "villalegre-grafico": 29,
       "mundo-volador": 48,
       "foto-callejera": 18,
       "anarcopoiesis": 6,
@@ -17435,14 +17554,11 @@
       "sastreria-gonzalez": 3,
       "desblokeo-creativo": 3,
       "decoupage-tejas": 5,
-      "galeria-gabriel-pando": 4,
+      "galeria-gabriel-pando": 3,
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
       "cuadernos-maule": 10,
-      "si-quiero-voy": 8,
-      "casa-poeta": 3,
-      "parques-maule": 5,
-      "mitos-leyendas": 3
+      "si-quiero-voy": 8
     }
   },
   "sources": [
