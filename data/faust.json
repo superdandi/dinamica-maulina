@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:17:37.176Z",
+  "generatedAt": "2026-12-23T05:21:17.165Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -16,6 +16,95 @@
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-22-seremi-de-culturas-y-municipalidad-de-puerto-montt-impulsan-feria-survenir-con-a",
+      "title": "Seremi de Culturas y Municipalidad de Puerto Montt impulsan Feria SURVENIR con artistas ganadores de Fondart Regional Los Lagos",
+      "summary": "La segunda edición de la feria de arte, artesanía y diseño SURVENIR «El arte de habitar» iniciará su programación este martes 29 de diciembre a las 18:00 horas en el Centro de Interpretación Casa Pauly Oelckers. Paralelamente, se mantiene abierto el llamado para artistas, fotógrafos, artesanos y dis",
+      "link": "https://www.cultura.gob.cl/actualidad/seremi-de-culturas-y-municipalidad-de-puerto-montt-impulsan-feria-survenir-con-artistas-ganadores-de-fondart-regional-los-lagos/",
+      "author": "loslagos",
+      "category": "ARTESANIAS",
+      "source": "seremi-culturas",
+      "date": "2026-12-22T17:03:07.000Z",
+      "image": "",
+      "event": {
+        "text": "29 de diciembre",
+        "start": "2026-12-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-22-alerta-preventiva-por-marejadas-anormales-y-posibles-trombas-marinas",
+      "title": "Alerta preventiva por marejadas anormales y posibles trombas marinas",
+      "summary": "SENAPRED declaró Alerta Temprana Preventiva por marejadas anormales que afectarán el borde costero entre Arica y el Biobío, desde este miércoles 23 hasta el domingo 27 de diciembre. Además, se advierte la probabilidad de formación de trombas marinas desde la Región del Maule hasta Los Ríos, especial",
+      "link": "https://elmauleinforma.cl/alerta-preventiva-por-marejadas-anormales-y-posibles-trombas-marinas/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-22T17:00:12.000Z",
+      "image": "",
+      "event": {
+        "text": "27 de diciembre",
+        "start": "2026-12-27T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-22-ministerio-de-las-culturas-entrega-orden-al-merito-artistico-y-cultural-pablo-ne",
+      "title": "Ministerio de las Culturas entrega Orden al Mérito Artístico y Cultural Pablo Neruda a Mario Toral",
+      "summary": "El anuncio fue realizado esta mañana por el ministro de las Culturas, las Artes y el Patrimonio, Francisco Undurraga, en una ceremonia celebrada en el Palacio Pereira.",
+      "link": "https://www.cultura.gob.cl/institucional/ministerio-de-las-culturas-entrega-orden-al-merito-artistico-y-cultural-pablo-neruda-a-mario-toral/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-22T16:00:28.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-22-el-grinch-en-version-teatral-visito-jardines-infantiles-y-escuela-de-la-region",
+      "title": "“El Grinch” en versión teatral visitó jardines infantiles y escuela de la región",
+      "summary": "La adaptación de la compañía Casa Nómada, culminó este lunes en el Jardín Infantil Villa Austral tras presentarse en Puerto Natales y Porvenir. La iniciativa fue impulsada por la Seremi de las Culturas, las Artes y el Patrimonio.",
+      "link": "https://www.cultura.gob.cl/identidad-cultural-regional/el-grinch-en-version-teatral-visito-jardines-infantiles-y-escuela-de-la-region/",
+      "author": "magallanes",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-22T15:22:32.000Z",
+      "image": "",
+      "event": {
+        "text": "este lunes",
+        "start": "2026-12-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-22-mas-de-3-700-personas-participaron-en-los-festivales-de-una-tarde-2026-de-cultur",
+      "title": "Más de 3.700 personas participaron en los Festivales de una Tarde 2026 de Culturas Aysén",
+      "summary": "La iniciativa recorrió nueve comunas de la región, promoviendo el encuentro entre artistas, artesanos, cultores y comunidades, junto con el reconocimiento y la circulación de las expresiones culturales de los territorios.",
+      "link": "https://www.cultura.gob.cl/programas/mas-de-3-700-personas-participaron-en-los-festivales-de-una-tarde-2026-de-culturas-aysen/",
+      "author": "aysen",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-22T15:22:08.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-22-la-memoria-chilota-cerro-su-viaje-artistico-en-porvenir",
+      "title": "La memoria chilota cerró su viaje artístico en Porvenir",
+      "summary": "Cerca de 150 personas disfrutaron el evento que incluyó a los elencos folclóricos Kütralihue y Chalihue, junto al humorista y cantautor Rolo Contreras.",
+      "link": "https://www.cultura.gob.cl/identidad-cultural-regional/la-memoria-chilota-cerro-su-viaje-artistico-en-porvenir/",
+      "author": "magallanes",
+      "category": "MUSICA",
+      "source": "seremi-culturas",
+      "date": "2026-12-22T15:21:35.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-22-de-la-contaminacion-del-rio-mapocho-por-el-tranque-de-relaves-perez-caldera-de-a",
+      "title": "De la contaminación del Río Mapocho por el tranque de relaves Pérez Caldera de Anglo América",
+      "summary": "Celinda Lilian Letelier. Dra. en Sociologia-Profesora de Filosofía. The post De la contaminación del Río Mapocho por el tranque de relaves Pérez Caldera de Anglo América appeared first on Diario El Centro .",
+      "link": "https://www.diarioelcentro.cl/2026/12/22/de-la-contaminacion-del-rio-mapocho-por-el-tranque-de-relaves-perez-caldera-de-anglo-america/",
+      "author": "Diario El Centro Prensa",
+      "category": "TERRITORIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-22T14:14:42.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-22-canal-de-tv-mega-gano-licitacion-y-transmitira-los-tres-dias-de-la-fiesta-de-la-",
@@ -638,7 +727,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-22T12:00:00.000Z"
+        "start": "2026-12-29T12:00:00.000Z"
       }
     },
     {
@@ -2900,7 +2989,7 @@
       "image": "",
       "event": {
         "text": "22 de noviembre",
-        "start": "2026-11-22T12:00:00.000Z"
+        "start": "2027-11-22T12:00:00.000Z"
       }
     },
     {
@@ -3018,7 +3107,7 @@
       "image": "",
       "event": {
         "text": "22 de noviembre",
-        "start": "2026-11-22T12:00:00.000Z"
+        "start": "2027-11-22T12:00:00.000Z"
       }
     },
     {
@@ -3232,7 +3321,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-22T12:00:00.000Z"
+        "start": "2026-12-29T12:00:00.000Z"
       }
     },
     {
@@ -3380,7 +3469,7 @@
       "image": "",
       "event": {
         "text": "el 22 de noviembre",
-        "start": "2026-11-22T12:00:00.000Z"
+        "start": "2027-11-22T12:00:00.000Z"
       }
     },
     {
@@ -5509,7 +5598,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-22T12:00:00.000Z"
+        "start": "2026-12-29T12:00:00.000Z"
       }
     },
     {
@@ -17288,83 +17377,6 @@
       "source": "mitos-leyendas",
       "date": "2006-02-07T23:45:00.000Z",
       "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01348%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-los-embrujos-brebajes-y-acciones-malignas-de-las-brujas-negras",
-      "title": "LOS EMBRUJOS, BREBAJES Y ACCIONES MALIGNAS DE LAS BRUJAS NEGRAS.",
-      "summary": "Cuyas características Hispanas y Mapuches, concluyen en un peculiar resultado mestizo de inconfundible sello Chileno y de marcada presencia en zonas geográficas de la Región del Maule, donde destaca nítidamente las zonas de Vichuquén y Rari. Las Brujas es el Mito Chileno Antropomórfico-Polimórfico m",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935588419794478",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:43:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01283%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-la-mujer-larga-del-cementerio",
-      "title": "LA MUJER LARGA DEL CEMENTERIO.",
-      "summary": "En el Cementerio de Paredones, cerca de Curicó, sale a las 12 de la noche una mujer muy larga, con sus cabellos extensos, desordenados y rubios. Cuando alguien se acerca a ella se achica y le crujen las enaguas. Su fin es asustar y aterrar la zona. Se dice que cuida algo, que puede ser un Tesoro ent",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935580565038638",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:42:00.001Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01258%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-la-virgen-protectora-de-los-milagritos-imposibles-del-cerro-chiburgo",
-      "title": "LA VIRGEN PROTECTORA DE LOS MILAGRITOS IMPOSIBLES DEL CERRO CHIBURGO.",
-      "summary": "Se cuenta que en Colbún frente al Cerro Chiburgo aparecía el Diablo, vestidos de muchas maneras, dejando sus huellas marcadas, de las cuales se podría distinguir con claridad la herradura de su caballo, que la hacía diferente de otras herraduras. Como nadie se atrevía a pasar por allí, la comunidad ",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935558448964268",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:37:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01312%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-el-pacto-satanico-con-el-diabolico-senor-don-diablo",
-      "title": "EL PACTO SATÁNICO CON EL DIABÓLICO SEÑOR DON DIABLO.",
-      "summary": "El Diablo, en nuestro folclore vive en multiples formas, desde la de un niño de escasos meses que atemoriza a quienes acuden a sus llantos debido al exagerado largo de sus uñas y al desarrollado de su dentadura; hasta la de un caballero maduro, apuesto y elegante, vestido severamente de luto, cuyo m",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935543560527628",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "MUSICA",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:35:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/PINTURAS236.0%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-la-maldita-mala-maldicion-del-cura-somoza",
-      "title": "LA MALDITA MALA MALDICIÓN DEL CURA SOMOZA.",
-      "summary": "El Sacerdote José Antonio Somoza Ponte, llegó a Linares en Noviembre del año 1804 enviado por el Obispo de Concepción a aconquistar nuevas almas para el cielo. Así paso el tiempo hasta 1810 donde se instauraba la Primera Junta Nacional de Gobierno. Sin embargo el Cura Somoza como buen Español era me",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935534434979089",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:34:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01456%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-la-piedra-casamentera-de-los-enamorados",
-      "title": "LA PIEDRA CASAMENTERA DE LOS ENAMORADOS.",
-      "summary": "La Leyenda nos dice que en Constitución una pareja de jóvenes amantes no podían estar juntos por problemas entre sus familias, como Romeo y Julieta, al apunto de no soportar más esta incomoda situación, deciden estar juntos, pero más allá. Si no pueden amarse en vida lo harán en la muerte. Se dirige",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935526288397336",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:33:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/PINTURAS278%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-el-torito-de-los-cachos-de-oro",
-      "title": "EL TORITO DE LOS CACHOS DE ORO.",
-      "summary": "En los cerros de la Cordillera de la costa maulina (Sauzal - Cienaga del Name), hace muchos años divisaban un precioso Torito con sus Cachos de Oro que daba fertilidad a las tierras y hacía más fecundo a los animales. Aparecía en las noches de luna llena y tenía el don de dar vida y riqueza al lugar",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935516882252605",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:32:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Copia%20de%20Dsc01266%5B1%5D.jpg"
     }
   ],
   "counts": {
@@ -17373,21 +17385,21 @@
     "MUSICA": 251,
     "TEATRO": 115,
     "ARTES_VISUALES": 106,
-    "ARTESANIAS": 68,
-    "PATRIMONIO": 529,
+    "ARTESANIAS": 69,
+    "PATRIMONIO": 527,
     "FOTOGRAFIA": 29,
     "CINE_MEDIOS": 118,
-    "TERRITORIO": 108
+    "TERRITORIO": 109
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
+      "seremi-culturas": 289,
+      "elmauleinforma": 192,
+      "diario-el-centro": 172,
       "diariotalca": 125,
-      "elmauleinforma": 191,
-      "diario-el-centro": 171,
-      "seremi-culturas": 284,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
@@ -17430,7 +17442,7 @@
       "si-quiero-voy": 8,
       "casa-poeta": 3,
       "parques-maule": 5,
-      "mitos-leyendas": 12
+      "mitos-leyendas": 5
     }
   },
   "sources": [
