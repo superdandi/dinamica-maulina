@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:21:17.165Z",
+  "generatedAt": "2026-12-23T15:37:26.409Z",
   "items": [
     {
       "id": "2026-12-23-la-navidad-regresa-a-cinespacio-con-una-tercera-entrega-de-inmunda",
@@ -15,6 +15,32 @@
         "kind": "program",
         "text": "23, 30 de diciembre · 19:00",
         "start": "2026-12-23T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-22-desempleo-leo-rey-y-records-de-estres-los-hitos-que-marcaron-el-2026-segun-la-ul",
+      "title": "Desempleo, Leo Rey y récords de estrés: los hitos que marcaron el 2026 según la última encuesta 5C",
+      "summary": "A pocos días del cierre de 2026, la más reciente edición de la encuesta semanal 5C trazó un balance de los principales hitos sociales, culturales y de consumo que marcaron a los chilenos durante el año. En el apartado de conceptos clave, “Desempleo” lideró como la palabra del año con un 28% de las [",
+      "link": "https://elmauleinforma.cl/desempleo-leo-rey-y-records-de-estres-los-hitos-que-marcaron-el-2026-segun-la-ultima-encuesta-5c/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-22T22:02:16.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-22-ministerio-de-las-culturas-anuncia-resultados-de-primeras-lineas-de-fondos-cultu",
+      "title": "Ministerio de las Culturas anuncia resultados de primeras líneas de Fondos Cultura 2027",
+      "summary": "Este martes 22 de diciembre se entregaron los resultados de las primeras 11 líneas de la convocatoria regular 2027, las que en conjunto financiarán a 429 proyectos de todas las regiones de Chile con más de $7.740 millones. Las 36 líneas restantes serán anunciadas la segunda quincena del mes de enero",
+      "link": "https://www.cultura.gob.cl/actualidad/ministerio-de-las-culturas-anuncia-resultados-de-primeras-lineas-de-fondos-cultura-2027/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-22T19:04:24.000Z",
+      "image": "",
+      "event": {
+        "text": "22 de diciembre",
+        "start": "2026-12-22T12:00:00.000Z"
       }
     },
     {
@@ -8726,11 +8752,7 @@
       "category": "MUSICA",
       "source": "seremi-culturas",
       "date": "2026-09-24T14:04:41.000Z",
-      "image": "",
-      "event": {
-        "text": "4 de octubre",
-        "start": "2027-10-04T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-24-seminario-internacional-abordo-tecnologias-para-impulsar-suelos-vivos-y-agricult",
@@ -17355,28 +17377,6 @@
       "source": "mitos-leyendas",
       "date": "2006-02-07T23:48:00.000Z",
       "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc00327%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-el-cochero-sin-cabeza-de-huilquilemu",
-      "title": "EL COCHERO SIN CABEZA DE HUILQUILEMU.",
-      "summary": "De Huilquilemu era trasladado continuamente un Señor a un fundo por su Cochero, en una ocación de luna llena donde se escuchaban a los perros ladrar, fue asaltado por unos bandidos que le cortaron la cabeza, pero siguió conduciendo sin ella para buscar a su patrón. Al llegar el Cochero para cumplir ",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935606485421066",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:46:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01310%5B1%5D.jpg"
-    },
-    {
-      "id": "2006-02-07-el-ataque-silencioso-del-cuero-asesino",
-      "title": "EL ATAQUE SILENCIOSO DEL CUERO ASESINO.",
-      "summary": "Un connotado ejemplo de acciones malignas es el Cuero, que habita desde la Región III hasta la X, o sea por toda nuestra Región del Maule, cambiándose preferentemente su nombre por la denominación de Manta en la zona de Chiloé. El primer nombre se debe a su semejanza con un cuero de vacuno de gran t",
-      "link": "https://www.blogger.com/feeds/21129190/posts/default/113935598584526923",
-      "author": "<name>LEONARDO SEPÚLVEDA FAÚNDEZ</name><uri>http://www.blogger.com/profile/11936075365464578505</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='32' height='30' src='http://photos1.blogger.com/blogger/1637/1349/1600/17.2.jpg'/>",
-      "category": "PATRIMONIO",
-      "source": "mitos-leyendas",
-      "date": "2006-02-07T23:45:00.000Z",
-      "image": "http://photos1.blogger.com/blogger/93/2135/400/Dsc01348%5B1%5D.jpg"
     }
   ],
   "counts": {
@@ -17396,8 +17396,8 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 1,
-      "seremi-culturas": 289,
-      "elmauleinforma": 192,
+      "elmauleinforma": 193,
+      "seremi-culturas": 290,
       "diario-el-centro": 172,
       "diariotalca": 125,
       "rincon-literario": 49,
@@ -17442,7 +17442,7 @@
       "si-quiero-voy": 8,
       "casa-poeta": 3,
       "parques-maule": 5,
-      "mitos-leyendas": 5
+      "mitos-leyendas": 3
     }
   },
   "sources": [
