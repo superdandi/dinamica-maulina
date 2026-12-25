@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:31:25.328Z",
+  "generatedAt": "2026-12-25T05:10:16.457Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,17 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-24-siete-proyectos-de-aysen-se-adjudican-mas-de-229-millones-en-la-primera-entrega-",
+      "title": "Siete proyectos de Aysén se adjudican más de $229 millones en la primera entrega de Fondos Cultura 2027",
+      "summary": "Iniciativas regionales fueron seleccionadas en áreas como fotografía, artes textiles, audiovisual, música, artes escénicas y libro y lectura. Los recursos permitirán desarrollar encuentros culturales, muestras, formación artística y producción audiovisual durante 2027.",
+      "link": "https://www.cultura.gob.cl/actualidad/siete-proyectos-de-aysen-se-adjudican-mas-de-229-millones-en-la-primera-entrega-de-fondos-cultura-2027/",
+      "author": "aysen",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-24T16:58:57.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-24-navidad-con-un-toque-dulce-y-saludable-recetas-para-compartir-en-familia",
@@ -1600,7 +1611,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-24T12:00:00.000Z"
+        "start": "2026-12-31T12:00:00.000Z"
       }
     },
     {
@@ -3918,7 +3929,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-24T12:00:00.000Z"
+        "start": "2026-12-31T12:00:00.000Z"
       }
     },
     {
@@ -5012,7 +5023,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-24T12:00:00.000Z"
+        "start": "2026-12-31T12:00:00.000Z"
       }
     },
     {
@@ -7351,7 +7362,7 @@
       "image": "",
       "event": {
         "text": "este jueves",
-        "start": "2026-12-24T12:00:00.000Z"
+        "start": "2026-12-31T12:00:00.000Z"
       }
     },
     {
@@ -9031,11 +9042,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-25T23:00:37.000Z",
-      "image": "",
-      "event": {
-        "text": "al 11 de octubre",
-        "start": "2027-10-11T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-25-el-88-de-las-ventas-minoristas-ocurre-fuera-del-canal-online-el-retail-2-0-busca",
@@ -17473,38 +17480,27 @@
       "source": "cuadernos-maule",
       "date": "2007-10-06T20:47:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW9WuhjCkczDMjIMRG2VifgUK89tcTWUQ3Oftd0zusT-T1W61aorkugGPstD8wEfhk0Xk0uZFq2bgqfnkaIk4ZcAzwkHMvOdJFfPFdGAXFzCg01V9s7w_BaPVhd-gjEQ5IAqoMlNdzxws/s320/leonardo+villarroel+1.JPG"
-    },
-    {
-      "id": "2007-10-06-cuando-una-obra-es-expuesta-pierde-su-punto-fuerte",
-      "title": "Cuando una obra es expuesta, pierde su punto fuerte",
-      "summary": "El arte contemporáneo desde la mitad del siglo XX en adelante se vuelca sin rendición al ser humano, en todos sus actos...es decir, el ser humano se ha vuelto obra nuevamente... Digo nuevamente pues si se observa al buen Vincent van Gogh ( 30 de marzo de 1853 - 29 de julio de 1890 ), no solo es la t",
-      "link": "https://cuadernosdelmaule.blogspot.com/feeds/1909260878574155536/comments/default",
-      "author": "<name>Unknown</name><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "LITERATURA",
-      "source": "cuadernos-maule",
-      "date": "2007-10-06T20:39:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTzvpNA5Vp5DKIlRW1ANr0xNbvIF3zy0B9JelWbQam_dOzq5daqITHXZfVm9EIlPAN8FLFDdMWfYFAUqPGGcQ4fXJoTNHr4tI6jyu2jvP3mQxs85R4rGyOwvXsNE3Y3BEoEEku_kFwFrk/s320/grabado+-+fulvio.JPG"
     }
   ],
   "counts": {
     "POESIA": 113,
-    "LITERATURA": 63,
+    "LITERATURA": 62,
     "MUSICA": 251,
     "TEATRO": 117,
     "ARTES_VISUALES": 112,
     "ARTESANIAS": 69,
-    "PATRIMONIO": 533,
+    "PATRIMONIO": 534,
     "FOTOGRAFIA": 30,
     "CINE_MEDIOS": 108,
     "TERRITORIO": 104
   },
   "feedStats": {
     "sources": 54,
-    "alive": 48,
+    "alive": 46,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
+      "seremi-culturas": 293,
       "elmauleinforma": 195,
-      "seremi-culturas": 292,
       "diario-el-centro": 174,
       "diariotalca": 126,
       "rincon-literario": 49,
@@ -17545,7 +17541,7 @@
       "galeria-gabriel-pando": 3,
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
-      "cuadernos-maule": 9,
+      "cuadernos-maule": 8,
       "si-quiero-voy": 8
     }
   },
@@ -17797,7 +17793,7 @@
       "feed": "https://telaresparachile.blogspot.com/feeds/posts/default",
       "category": "ARTESANIAS",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": false
     },
     {
@@ -17877,7 +17873,7 @@
       "feed": "https://mitosyleyendasdelmaule.blogspot.com/feeds/posts/default",
       "category": "PATRIMONIO",
       "author": "",
-      "alive": true,
+      "alive": false,
       "filter": false
     },
     {
