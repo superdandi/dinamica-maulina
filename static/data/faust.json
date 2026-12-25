@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:33:15.296Z",
+  "generatedAt": "2026-12-25T21:11:08.621Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,17 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-25-video-mensaje-de-navidad-del-obispo-de-talca-no-hay-nada-mas-valioso-que-aquello",
+      "title": "VIDEO Mensaje de Navidad del obispo de Talca: “No hay nada más valioso que aquello que no tiene precio”",
+      "summary": "¿Qué ocurrió? El Obispo de Talca, Monseñor Galo Fernández, entrego su tradicional mensaje de Navidad, cuyo contenido es el siguiente: “Un niño nos ha nacido. ¡Qué hermosa noche! La fiesta preciosa en donde la luz penetra nuestro mundo porque Dios quiere habitar en medio nuestro. En un mundo herido p",
+      "link": "https://diariotalca.cl/video-obispo-galo-fernandez-no-hay-nada-mas-valioso-que-aquello-que-no-tiene-precio/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-25T09:00:34.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-24-llamal-misleh-lanzo-tercer-libro-que-rescata-la-memoria-de-la-colectividad-arabe",
@@ -9049,11 +9060,7 @@
       "category": "PATRIMONIO",
       "source": "diario-el-centro",
       "date": "2026-09-26T15:56:53.000Z",
-      "image": "",
-      "event": {
-        "text": "4 de octubre",
-        "start": "2027-10-04T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-26-fundacion-maule-y-mivision-impulsan-operativo-para-reducir-la-lista-de-espera-of",
@@ -17469,27 +17476,16 @@
       "source": "cuadernos-maule",
       "date": "2007-10-27T16:39:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhetAhPd27gDrLwzkJhuLOeW1md0kKbCbG3Mp2KdxmzquPxtb0uq0I0uzumdfWuU_gTV0zXq2rRE-KPinBZr5PsOrnVJS_j8uS-rsMyxX_0THhV2gFp37NQarNTnTi_BG120wMpjyMLdo8/s320/Yanette+Sep%C3%BAlveda+-+portada+libro.jpg"
-    },
-    {
-      "id": "2007-10-26-primer-encuentro-regional-de-bandas",
-      "title": "Primer Encuentro Regional de Bandas",
-      "summary": "El Rock Se Toma Villa Alegre. · La iniciativa pretende dar a conocer el trabajo de estos jóvenes músicos a la comunidad. E l rock es actitud. Por ello, con el objetivo de dar a conocer su música a la comunidad, se llevará a cabo el primer Encuentro Regional de Bandas en la Comuna de Villa Alegre, or",
-      "link": "https://villalegregrafico.blogspot.com/feeds/6925351615042711821/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "MUSICA",
-      "source": "villalegre-grafico",
-      "date": "2007-10-26T19:28:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYy0jRhR-DGuyoEXoHgyPrbe_DaqRhCR_wUU-ghXl9cQ23_3d7V5902tKGXWdj5E3b1OYVwh2Y_N8IoR-eSdH6LAo1SBYuhuzgmbsRLSPXjVpO9Pxl0x_1VS-0kcaXtztbmJnQzshu71fV/s400/NDVD_007.BMP"
     }
   ],
   "counts": {
     "POESIA": 113,
     "LITERATURA": 60,
-    "MUSICA": 250,
+    "MUSICA": 249,
     "TEATRO": 116,
     "ARTES_VISUALES": 112,
     "ARTESANIAS": 69,
-    "PATRIMONIO": 537,
+    "PATRIMONIO": 538,
     "FOTOGRAFIA": 30,
     "CINE_MEDIOS": 108,
     "TERRITORIO": 105
@@ -17499,9 +17495,9 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
+      "diariotalca": 129,
       "elmauleinforma": 196,
       "diario-el-centro": 175,
-      "diariotalca": 128,
       "seremi-culturas": 293,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
@@ -17527,7 +17523,7 @@
       "romigrafa": 13,
       "con-esto-la-mato": 2,
       "poleron-a-luka": 22,
-      "villalegre-grafico": 22,
+      "villalegre-grafico": 21,
       "mundo-volador": 48,
       "foto-callejera": 18,
       "anarcopoiesis": 6,
