@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:11:08.621Z",
+  "generatedAt": "2026-12-26T05:08:20.576Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,39 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-25-gobierno-de-kast-recurre-a-la-onu-para-enfrentar-contaminacion-del-rio-mapocho",
+      "title": "Gobierno de Kast recurre a la ONU para enfrentar contaminación del río Mapocho",
+      "summary": "El Ministerio del Medio Ambiente inició gestiones con Naciones Unidas para obtener apoyo técnico, monitorear contaminantes y evaluar la recuperación de los ecosistemas afectados. The post Gobierno de Kast recurre a la ONU para enfrentar contaminación del río Mapocho appeared first on Diario El Centr",
+      "link": "https://www.diarioelcentro.cl/2026/12/25/gobierno-de-kast-recurre-a-la-onu-para-enfrentar-contaminacion-del-rio-mapocho/",
+      "author": "Yasmín Gómez",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-25T15:15:07.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-25-las-13-lunas-llenas-de-2026-el-registro-fotografico-anual-del-profesor-patricio-",
+      "title": "Las 13 lunas llenas de 2026: el registro fotográfico anual del profesor Patricio Bustamante Soto",
+      "summary": "Completar un álbum astronómico de un año entero exige paciencia, método y un poco de fortuna. Eso fue justamente lo que consiguió el profesor Patricio Bustamante Soto, quien reunió en una composición fotográfica las trece lunas llenas registradas durante 2026. La presencia de trece plenilunios en un",
+      "link": "https://elmauleinforma.cl/las-13-lunas-llenas-de-2026-el-registro-fotografico-anual-del-profesor-patricio-bustamante-soto/",
+      "author": "Redacción El Maule Informa",
+      "category": "PATRIMONIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-25T14:19:47.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-25-gera-parot-el-talquino-que-fotografia-el-mar-caribe",
+      "title": "Gera Parot el talquino que fotografía el mar Caribe",
+      "summary": "The post Gera Parot el talquino que fotografía el mar Caribe appeared first on Diario Talca .",
+      "link": "https://diariotalca.cl/gera-parot-el-talquino-que-fotografia-el-mar-caribe/",
+      "author": "Luis Casanova",
+      "category": "FOTOGRAFIA",
+      "source": "diariotalca",
+      "date": "2026-12-25T13:43:40.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-25-video-mensaje-de-navidad-del-obispo-de-talca-no-hay-nada-mas-valioso-que-aquello",
@@ -2971,7 +3004,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -3504,7 +3537,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -4217,7 +4250,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -4575,7 +4608,7 @@
       "image": "",
       "event": {
         "text": "el 25 de noviembre",
-        "start": "2026-11-25T12:00:00.000Z"
+        "start": "2027-11-25T12:00:00.000Z"
       }
     },
     {
@@ -4808,7 +4841,7 @@
       "image": "",
       "event": {
         "text": "viernes 13",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -6313,7 +6346,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -6339,7 +6372,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -7058,7 +7091,7 @@
       "image": "",
       "event": {
         "text": "este viernes",
-        "start": "2026-12-25T12:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z"
       }
     },
     {
@@ -9008,11 +9041,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-27T00:00:15.000Z",
-      "image": "",
-      "event": {
-        "text": "25 de septiembre",
-        "start": "2027-09-25T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-26-jovenes-de-intercambio-de-rotary-celebraron-las-fiestas-patrias-en-vilches-alto",
@@ -9023,11 +9052,7 @@
       "category": "PATRIMONIO",
       "source": "elmauleinforma",
       "date": "2026-09-26T21:53:46.000Z",
-      "image": "",
-      "event": {
-        "text": "13 de septiembre",
-        "start": "2027-09-13T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-26-orquesta-juvenil-de-cuerdas-del-teatro-municipal-de-san-javier-logra-tercer-luga",
@@ -17443,50 +17468,17 @@
       "source": "villalegre-grafico",
       "date": "2007-11-11T02:30:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjysHKpV0uCWg6zLsnnto0h9tm-nzIsrrm5_a4GvEjocfNYQ3SABl8-U2Xao3lyR6ae-hJoXlBuQRjDN0WO9CwQWe9sfT_xJiLKchdTirot_lnf_JXIw3NYnuYtd_x08hrWp68OMOainsWJ/s400/noticia_12696_normal.jpg"
-    },
-    {
-      "id": "2007-11-09-dia-mundial-de-la-diabetes-en-la-comuna",
-      "title": "Día Mundial De La Diabetes En La Comuna",
-      "summary": "Centro de Salud organiza actividad informativa, con degustación especial para diabéticos El día mundial de la diabetes está próximo a celebrarse, para ello, el Centro de Salud de Villa Alegre prepara una actividad destinada a informar sobre los hábitos alimenticios en personas que padecen ésta enfer",
-      "link": "https://villalegregrafico.blogspot.com/feeds/2879193153488105682/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-11-09T14:20:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_BXUulwK890UAs_9BtnIcoHicW-DOKYCGPezf8QUsU6QZyY1dB0N-Lu8a8Z8Yz9SQUmetm84gvoCXRfYlA0cRE1wd3VIV887U47bc7NZ4gr6hMu31JGgLL0IcbO3qF9P6bxA1J5JqtQop/s400/diabe.jpg"
-    },
-    {
-      "id": "2007-10-27-liquidar-a-su-personaje-un-derecho-de-autor",
-      "title": "Liquidar a su personaje, un derecho de autor",
-      "summary": "R ecordarán el intento de Sir Arthur Conan Doyle de asesinar impunemente a Sherlock Holmes, más encima tirándolo de un barril por el Niágara, si mal no recuerdo. Un bochornoso episodio, ergo, tuvo que resucitarlo ante el clamor de sus lectores. Ese y otros casos similares, me lleva a pensar que crea",
-      "link": "https://cuadernosdelmaule.blogspot.com/feeds/5073812101049344577/comments/default",
-      "author": "<name>Unknown</name><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "LITERATURA",
-      "source": "cuadernos-maule",
-      "date": "2007-10-27T17:58:00.001Z",
-      "image": ""
-    },
-    {
-      "id": "2007-10-27-yanette-sepulveda-y-su-antologia-postuma",
-      "title": "YANETTE SEPÚLVEDA Y SU ANTOLOGÍA POSTUMA",
-      "summary": "Yannete Sepúlveda era profesora y al momento de fallecer ejercía la docencia en la comuna de Empedrado. Su muerte a los 29 años provocó un impacto regional y resultó especialmente dolorosa para su familia y amigos de la Sociedad de Escritores, en la cual participaba activamente. Sus textos inéditos ",
-      "link": "https://cuadernosdelmaule.blogspot.com/feeds/8396801009780018520/comments/default",
-      "author": "<name>Unknown</name><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "LITERATURA",
-      "source": "cuadernos-maule",
-      "date": "2007-10-27T16:39:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhetAhPd27gDrLwzkJhuLOeW1md0kKbCbG3Mp2KdxmzquPxtb0uq0I0uzumdfWuU_gTV0zXq2rRE-KPinBZr5PsOrnVJS_j8uS-rsMyxX_0THhV2gFp37NQarNTnTi_BG120wMpjyMLdo8/s320/Yanette+Sep%C3%BAlveda+-+portada+libro.jpg"
     }
   ],
   "counts": {
     "POESIA": 113,
-    "LITERATURA": 60,
+    "LITERATURA": 58,
     "MUSICA": 249,
     "TEATRO": 116,
     "ARTES_VISUALES": 112,
     "ARTESANIAS": 69,
-    "PATRIMONIO": 538,
-    "FOTOGRAFIA": 30,
+    "PATRIMONIO": 539,
+    "FOTOGRAFIA": 31,
     "CINE_MEDIOS": 108,
     "TERRITORIO": 105
   },
@@ -17495,9 +17487,9 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
-      "diariotalca": 129,
-      "elmauleinforma": 196,
-      "diario-el-centro": 175,
+      "diario-el-centro": 176,
+      "elmauleinforma": 197,
+      "diariotalca": 130,
       "seremi-culturas": 293,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
@@ -17523,7 +17515,7 @@
       "romigrafa": 13,
       "con-esto-la-mato": 2,
       "poleron-a-luka": 22,
-      "villalegre-grafico": 21,
+      "villalegre-grafico": 20,
       "mundo-volador": 48,
       "foto-callejera": 18,
       "anarcopoiesis": 6,
@@ -17537,7 +17529,7 @@
       "galeria-gabriel-pando": 3,
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
-      "cuadernos-maule": 6,
+      "cuadernos-maule": 4,
       "si-quiero-voy": 8
     }
   },
