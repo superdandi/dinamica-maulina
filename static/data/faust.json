@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:08:20.576Z",
+  "generatedAt": "2026-12-26T14:46:22.601Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,17 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-25-detectan-manganeso-hasta-5-4-veces-sobre-la-norma-en-rio-maipo-mundaca-pide-aler",
+      "title": "Detectan manganeso hasta 5,4 veces sobre la norma en Río Maipo: Mundaca pide alerta y Gobierno defiende sus mediciones",
+      "summary": "Mientras un informe preliminar de la PUCV detectó manganeso sobre la norma de riego, el Ejecutivo aseguró que sus monitoreos muestran concentraciones dentro de rangos históricos. The post Detectan manganeso hasta 5,4 veces sobre la norma en Río Maipo: Mundaca pide alerta y Gobierno defiende sus medi",
+      "link": "https://www.diarioelcentro.cl/2026/12/25/detectan-manganeso-hasta-54-veces-sobre-la-norma-en-rio-maipo-mundaca-pide-alerta-y-gobierno-defiende-sus-mediciones/",
+      "author": "Yasmín Gómez",
+      "category": "CINE_MEDIOS",
+      "source": "diario-el-centro",
+      "date": "2026-12-25T19:29:45.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-25-gobierno-de-kast-recurre-a-la-onu-para-enfrentar-contaminacion-del-rio-mapocho",
@@ -17457,17 +17468,6 @@
       "source": "villalegre-grafico",
       "date": "2007-11-14T13:36:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNa6QaCsaWXhNKKSB7MbW98IOOWi5vVRc5FMqvKf146kNYP_a3NYPdE-0rjSXfhskU06ZONxd1cXjrQUEgiQvtFJfFE81JLWbIsh0dFZj4cnLELPWQhz2fsh5IfY1DwaHfjH9TRnzEyYHc/s400/noticia_12562_normal.jpg"
-    },
-    {
-      "id": "2007-11-11-villa-alegre-destaca-historico-monumento-a-la-guerra-del-pacifico",
-      "title": "Villa Alegre destaca histórico Monumento a la Guerra del Pacifico",
-      "summary": "En una ceremonia a efectuarse el martes 13 de noviembre, a las 11 horas, la comuna de Villa Alegre, destacará como Monumento Nacional a la Plaza Los Héroes de Coibungo , ubicada en la localidad de este nombre, unos ocho kilómetros al oriente de Villa Alegre. Dicha plaza – que tiene una piedra con lo",
-      "link": "https://villalegregrafico.blogspot.com/feeds/770548821780900678/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2007-11-11T02:30:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjysHKpV0uCWg6zLsnnto0h9tm-nzIsrrm5_a4GvEjocfNYQ3SABl8-U2Xao3lyR6ae-hJoXlBuQRjDN0WO9CwQWe9sfT_xJiLKchdTirot_lnf_JXIw3NYnuYtd_x08hrWp68OMOainsWJ/s400/noticia_12696_normal.jpg"
     }
   ],
   "counts": {
@@ -17487,7 +17487,7 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
-      "diario-el-centro": 176,
+      "diario-el-centro": 177,
       "elmauleinforma": 197,
       "diariotalca": 130,
       "seremi-culturas": 293,
@@ -17515,7 +17515,7 @@
       "romigrafa": 13,
       "con-esto-la-mato": 2,
       "poleron-a-luka": 22,
-      "villalegre-grafico": 20,
+      "villalegre-grafico": 19,
       "mundo-volador": 48,
       "foto-callejera": 18,
       "anarcopoiesis": 6,
