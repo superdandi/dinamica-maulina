@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:24:43.398Z",
+  "generatedAt": "2026-12-28T18:45:33.064Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,17 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-28-de-shakespeare-a-mon-laferte-seis-encuentros-escenicos-entre-chile-y-el-mundo-en",
+      "title": "De Shakespeare a Mon Laferte: seis encuentros escénicos entre Chile y el mundo en Teatro a Mil 2027",
+      "summary": "Qué historias está contando hoy la escena chilena? ¿Cómo dialogan sus creadores con los conflictos del presente y la dramaturgia de otros países? Entre las propuestas de la 34ª edición del Festival Internacional Teatro a Mil destacan seis vinculadas a artistas y compañías nacionales que, desde el te",
+      "link": "https://elmauleinforma.cl/de-shakespeare-a-mon-laferte-seis-encuentros-escenicos-entre-chile-y-el-mundo-en-teatro-a-mil-2027/",
+      "author": "Redacción El Maule Informa",
+      "category": "TEATRO",
+      "source": "elmauleinforma",
+      "date": "2026-12-28T01:09:02.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-27-estudiantes-ucm-fortalecen-el-monitoreo-ambiental-y-la-conservacion-de-la-biodiv",
@@ -8967,11 +8978,7 @@
       "category": "ARTES_VISUALES",
       "source": "seremi-culturas",
       "date": "2026-09-29T18:13:00.000Z",
-      "image": "",
-      "event": {
-        "text": "el 25 de agosto",
-        "start": "2027-08-25T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-29-tome-y-el-biobio-se-ponen-al-centro-de-la-musica-chilena-con-homenaje-a-cecilia-",
@@ -8982,11 +8989,7 @@
       "category": "MUSICA",
       "source": "seremi-culturas",
       "date": "2026-09-29T18:12:17.000Z",
-      "image": "",
-      "event": {
-        "text": "4 de octubre",
-        "start": "2027-10-04T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-29-del-aula-al-muro-estudiantes-de-atacama-transformaron-sus-escuelas-a-traves-del-",
@@ -9019,11 +9022,7 @@
       "category": "MUSICA",
       "source": "seremi-culturas",
       "date": "2026-09-29T12:52:16.000Z",
-      "image": "",
-      "event": {
-        "text": "el 30 de septiembre",
-        "start": "2027-09-28T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-29-estudio-revela-que-pinos-fuera-de-su-habitat-natural-crecen-mas-y-toleran-mejor-",
@@ -17461,24 +17460,13 @@
       "source": "si-quiero-voy",
       "date": "2008-01-29T19:40:18.000Z",
       "image": ""
-    },
-    {
-      "id": "2008-01-28-la-armonia-de-la-musica-y-la-naturaleza-alimentos-del-espiritu-juntas-en-vilches",
-      "title": "LA ARMONIA DE LA MUSICA Y LA NATURALEZA, ALIMENTOS DEL ESPIRITU, JUNTAS EN VILCHES ALTO",
-      "summary": "",
-      "link": "https://biotamaule.blogspot.com/2008/01/la-armonia-de-la-musica-y-la-naturaleza_4715.html",
-      "author": "noreply@blogger.com (BIOTA MAULE)",
-      "category": "MUSICA",
-      "source": "biota-maule",
-      "date": "2008-01-28T18:13:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N0c7-q2DFbacM4T172z_zK67pQlpV37479wgzPtNvk5KobUEqLJg1GSbeMEUdDHGy6G-4d_623TP-hLFzmFGpimV8A_2ng1nsOe49PRGN1sIzmASlQJ8w2xWk57x7In1KqzdnmJRe1rl/s400/Presentaci%C3%B3n3.jpg"
     }
   ],
   "counts": {
     "POESIA": 113,
     "LITERATURA": 58,
-    "MUSICA": 248,
-    "TEATRO": 116,
+    "MUSICA": 247,
+    "TEATRO": 117,
     "ARTES_VISUALES": 112,
     "ARTESANIAS": 69,
     "PATRIMONIO": 540,
@@ -17491,7 +17479,7 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
-      "elmauleinforma": 200,
+      "elmauleinforma": 201,
       "diariotalca": 134,
       "diario-el-centro": 177,
       "seremi-culturas": 293,
@@ -17506,7 +17494,7 @@
       "joyeria-avg": 23,
       "mono-gonzalez": 20,
       "sinfonica-caotica": 42,
-      "biota-maule": 12,
+      "biota-maule": 11,
       "club-maule-vertical": 13,
       "evelyn-cornejo": 47,
       "picadas-talca": 29,
