@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:11:01.577Z",
+  "generatedAt": "2026-12-28T05:24:43.398Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -383,6 +383,54 @@
         "kind": "program",
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-27-estudiantes-ucm-fortalecen-el-monitoreo-ambiental-y-la-conservacion-de-la-biodiv",
+      "title": "Estudiantes UCM fortalecen el monitoreo ambiental y la conservación de la biodiversidad en la desembocadura del río Mataquito",
+      "summary": "Estudiantes de las actividades curriculares de Muestreo en Recursos Naturales, de Ingeniería en Recursos Naturales, y Ornitología, de Medicina Veterinaria, de la Universidad Católica del Maule (UCM), sede Curicó, participaron en una salida de terreno en el sector El Médano, ubicado en la desembocadu",
+      "link": "https://elmauleinforma.cl/estudiantes-ucm-fortalecen-el-monitoreo-ambiental-y-la-conservacion-de-la-biodiversidad-en-la-desembocadura-del-rio-mataquito/",
+      "author": "Redacción El Maule Informa",
+      "category": "TERRITORIO",
+      "source": "elmauleinforma",
+      "date": "2026-12-27T12:00:45.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-27-claudio-suarez-estoy-encantado-escribiendo-novela-negra",
+      "title": "Claudio Suarez: “Estoy encantado escribiendo novela negra”",
+      "summary": "“Marcada”, de Claudio Suarez, es una radiografía inquietante del Chile actual. “Desde mi punto de vista lo es, a pesar de que la mayoría de la gente pensará que es exageración”, precisa el autor (por Mario Rodríguez Órdenes) Marcada (Simplemente Editores, 2026) es una novela negra que nos enfrenta, ",
+      "link": "https://diariotalca.cl/claudio-suarez-estoy-encantado-escribiendo-novela-negra/",
+      "author": "Hernán Espinoza",
+      "category": "LITERATURA",
+      "source": "diariotalca",
+      "date": "2026-12-27T09:00:50.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-27-declaracion-publica-cieam-docse-de-la-ucm-ante-la-crisis-ambiental-de-la-cuenca-",
+      "title": "Declaración pública CIEAM–DOCSE de la UCM ante la crisis ambiental de la cuenca del río Mapocho",
+      "summary": "“Como comunidad científica del Centro de Investigación y de Estudios Avanzados del Maule (CIEAM) y del Doctorado en Salud Ecosistémica (DOCSE) de la Universidad Católica del Maule, manifestamos nuestra profunda preocupación ante las reiteradas descargas de residuos mineros provenientes de la operaci",
+      "link": "https://diariotalca.cl/declaracion-publica-cieam-docse-de-la-ucm-ante-la-crisis-ambiental-de-la-cuenca-del-rio-mapocho/",
+      "author": "Hernán Espinoza",
+      "category": "TERRITORIO",
+      "source": "diariotalca",
+      "date": "2026-12-27T09:00:25.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-27-senderista-fallecio-en-bullileo-mientras-rescatan-a-jovenes-en-un-islote-en-el-r",
+      "title": "Senderista falleció en Bullileo mientras rescatan a jóvenes en un islote en el río Maule",
+      "summary": "¿Qué ocurrió? Dos emergencias de connotación social se registraron en horas de la tarde de este sábado 26 de diciembre asociadas a actividades de turismo en las comunas de Parral y Maule ¿Qué ocurrió en Parral? La Prefectura de Carabineros de Linares informó que un grupo de senderistas alertó por un",
+      "link": "https://diariotalca.cl/senderista-fallecio-en-bullileo-mientras-rescatan-a-jovenes-en-un-islote-en-el-rio-maule/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-27T09:00:10.000Z",
+      "image": "",
+      "event": {
+        "text": "26 de diciembre",
+        "start": "2026-12-26T12:00:00.000Z"
       }
     },
     {
@@ -2240,7 +2288,7 @@
       "image": "",
       "event": {
         "text": "este domingo",
-        "start": "2026-12-27T12:00:00.000Z"
+        "start": "2027-01-03T12:00:00.000Z"
       }
     },
     {
@@ -3107,7 +3155,7 @@
       "image": "",
       "event": {
         "text": "27 de noviembre",
-        "start": "2026-11-27T12:00:00.000Z"
+        "start": "2027-11-27T12:00:00.000Z"
       }
     },
     {
@@ -3344,7 +3392,7 @@
       "image": "",
       "event": {
         "text": "27 de noviembre",
-        "start": "2026-11-27T12:00:00.000Z"
+        "start": "2027-11-27T12:00:00.000Z"
       }
     },
     {
@@ -3385,7 +3433,7 @@
       "image": "",
       "event": {
         "text": "27 de noviembre",
-        "start": "2026-11-27T12:00:00.000Z"
+        "start": "2027-11-27T12:00:00.000Z"
       }
     },
     {
@@ -5458,7 +5506,7 @@
       "image": "",
       "event": {
         "text": "el 27 de noviembre",
-        "start": "2026-11-27T12:00:00.000Z"
+        "start": "2027-11-27T12:00:00.000Z"
       }
     },
     {
@@ -7983,7 +8031,7 @@
       "image": "",
       "event": {
         "text": "el domingo",
-        "start": "2026-12-27T12:00:00.000Z"
+        "start": "2027-01-03T12:00:00.000Z"
       }
     },
     {
@@ -8463,7 +8511,7 @@
       "image": "",
       "event": {
         "text": "este domingo",
-        "start": "2026-12-27T12:00:00.000Z"
+        "start": "2027-01-03T12:00:00.000Z"
       }
     },
     {
@@ -17424,71 +17472,27 @@
       "source": "biota-maule",
       "date": "2008-01-28T18:13:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N0c7-q2DFbacM4T172z_zK67pQlpV37479wgzPtNvk5KobUEqLJg1GSbeMEUdDHGy6G-4d_623TP-hLFzmFGpimV8A_2ng1nsOe49PRGN1sIzmASlQJ8w2xWk57x7In1KqzdnmJRe1rl/s400/Presentaci%C3%B3n3.jpg"
-    },
-    {
-      "id": "2008-01-28-concierto-orquesta-filarmonica-de-curacavi-en-biota-maule",
-      "title": "Concierto Orquesta Filarmónica de Curacaví en Biota Maule",
-      "summary": "",
-      "link": "https://biotamaule.blogspot.com/2008/01/concierto-en-biota-maule.html",
-      "author": "noreply@blogger.com (BIOTA MAULE)",
-      "category": "MUSICA",
-      "source": "biota-maule",
-      "date": "2008-01-28T17:48:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYY_meBMq44ucfEuv_QZr-KypLG2unpADwKnF14guN8BU_7ZwASdafg6h-0ATb1y94lFea4L3164QRrY9zlxjbk8AtYD9RojPKKOnjL8a0DK9HBYvZ8j-rFfJT2udUrO4OEg4JH-ada8Uc/s400/S5006742.JPG"
-    },
-    {
-      "id": "2008-01-19-fotos-del-ensayo-4",
-      "title": "Fotos del Ensayo 4",
-      "summary": "Ensayo 05-01-200 Aqui hay unas fotos del Ensayo 4",
-      "link": "https://siquierovoy.wordpress.com/2008/01/19/fotos-del-ensayo-4/",
-      "author": "Adrian Vasquez",
-      "category": "TEATRO",
-      "source": "si-quiero-voy",
-      "date": "2008-01-19T16:59:17.000Z",
-      "image": ""
-    },
-    {
-      "id": "2008-01-16-la-balsa-maulina-que-llego-a-la-polinesia",
-      "title": "La Balsa Maulina que llegó a la Polinesia",
-      "summary": "En memoria de amigo Álvaro Barrios Molina, con quien conversamos esta historia en un otoño de Constitución. Hace medio siglo, un francés de legendarias aventuras – Eric de Bisshop - logró construir una balsa en los astilleros de Constitución para intentar llegar a la Polinesia siguiendo las corrient",
-      "link": "https://villalegregrafico.blogspot.com/feeds/7919872909372948891/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "PATRIMONIO",
-      "source": "villalegre-grafico",
-      "date": "2008-01-16T03:26:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtJ1d8Xn4oih4DZfd14mFELhkZqiJFeiluX6Hf8KMigSwrhyphenhyphenLw50atHujtcZnTPzqAdghjIcwWaNVA5tbc7nimvDR85cS_ZHWVeNtZKNi_s_IzeI5nUAL6vs-iunrR3tmthEzjzJGOkaBR/s400/noticia_13405_normal.jpg"
-    },
-    {
-      "id": "2008-01-02-muere-el-destacado-periodista-deportivo-chileno-julio-martinez-pradanos",
-      "title": "Muere el destacado periodista deportivo chileno Julio Martínez Pradanos",
-      "summary": "El periodista deportivo chileno Julio Martínez Pradanos , Premio Nacional de Periodismo 1995 y ganador de numerosos otros galardones, murió hoy, miércoles, después de 62 años de ejercer en periódicos, la radio y televisión, informó su familia . De 84 años, Martínez padecía un cáncer a la próstata de",
-      "link": "https://villalegregrafico.blogspot.com/feeds/1009726764137136866/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2008-01-02T15:34:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTNKkJ6cISHmIVjFT12Uw_z2kbsbqAiQbRkjOG6CNYi9OXJIfPb0wDP8KpuzcxrPbBi4CLPB3MoxXr_Y5M8fNEK23gR9OnNg8zJvqsuc72BBBiHeOZk7vR0ebBnBXhErFpqpTA61ysM9s8/s400/julito++1.jpg"
     }
   ],
   "counts": {
     "POESIA": 113,
-    "LITERATURA": 57,
-    "MUSICA": 249,
-    "TEATRO": 117,
+    "LITERATURA": 58,
+    "MUSICA": 248,
+    "TEATRO": 116,
     "ARTES_VISUALES": 112,
     "ARTESANIAS": 69,
     "PATRIMONIO": 540,
     "FOTOGRAFIA": 31,
-    "CINE_MEDIOS": 106,
-    "TERRITORIO": 106
+    "CINE_MEDIOS": 105,
+    "TERRITORIO": 108
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
-      "elmauleinforma": 199,
-      "diariotalca": 131,
+      "elmauleinforma": 200,
+      "diariotalca": 134,
       "diario-el-centro": 177,
       "seremi-culturas": 293,
       "rincon-literario": 49,
@@ -17502,7 +17506,7 @@
       "joyeria-avg": 23,
       "mono-gonzalez": 20,
       "sinfonica-caotica": 42,
-      "biota-maule": 13,
+      "biota-maule": 12,
       "club-maule-vertical": 13,
       "evelyn-cornejo": 47,
       "picadas-talca": 29,
@@ -17515,7 +17519,7 @@
       "romigrafa": 13,
       "con-esto-la-mato": 2,
       "poleron-a-luka": 22,
-      "villalegre-grafico": 17,
+      "villalegre-grafico": 15,
       "mundo-volador": 48,
       "foto-callejera": 18,
       "anarcopoiesis": 6,
@@ -17530,7 +17534,7 @@
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
       "cuadernos-maule": 3,
-      "si-quiero-voy": 8
+      "si-quiero-voy": 7
     }
   },
   "sources": [
