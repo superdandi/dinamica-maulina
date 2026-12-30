@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:53:25.553Z",
+  "generatedAt": "2026-12-30T21:54:42.770Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,17 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-30-la-emergencia-no-admite-silencios-ni-pautas-por-pilar-valdebenito",
+      "title": "LA EMERGENCIA NO ADMITE SILENCIOS NI PAUTAS por Pilar Valdebenito",
+      "summary": "Los episodios comunicacionales registrados en los últimos días en torno a la crisis ambiental que afecta al río Mapocho y a la faena Los Bronces dejan una lección que conviene examinar con seriedad desde el ámbito académico y profesional de las comunicaciones. Primero fue el incómodo silencio de var",
+      "link": "https://diariotalca.cl/la-emergencia-no-admite-silencios-ni-pautas-por-pilar-valdebenito/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-30T09:00:13.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-29-el-mundial-y-el-festival-de-vina-encabezan-lo-mas-visto-de-la-tv-abierta-en-2026",
@@ -9032,11 +9043,7 @@
       "category": "PATRIMONIO",
       "source": "seremi-culturas",
       "date": "2026-10-01T19:57:45.000Z",
-      "image": "",
-      "event": {
-        "text": "el 11 de octubre",
-        "start": "2027-10-11T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-10-01-subsecretaria-del-patrimonio-cultural-realizo-conversatorio-patrimonio-territori",
@@ -17441,27 +17448,16 @@
       "source": "biota-maule",
       "date": "2008-08-02T19:46:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF1kuy6UvlznJ-Rw6hmx9UDeSsbtV5kTYRdnkh51XiYlJHOyVmx1e4_ak7vlFWbct3DG6UI63wrcx7Tvb_tn3RT98dY2SJUv9z7rqSWn1nOfDY02y7niRqyb-HG1_pXp8YzM5zh_cmZtKA/s400/mirador+del+indio+2.JPG"
-    },
-    {
-      "id": "2008-08-02-cdmaule-pagina-1",
-      "title": "CDMaule página 1",
-      "summary": "",
-      "link": "https://cuadernosdelmaule.blogspot.com/feeds/5178968272748653414/comments/default",
-      "author": "<name>Unknown</name><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "LITERATURA",
-      "source": "cuadernos-maule",
-      "date": "2008-08-02T19:32:00.002Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1_rLBBHI6EWCEjpTtNldZMEwI1ymrCMTlQxGBZqn-b-1LR7G7AOUjZAEfaQXnOf56ijGJCgUP1meQgzvidUwQJpW1Yh4Ww7lA9zP9l-KMP00bjuTK0Ne8KLOOeE5inffGhDYllTAwb0Q/s400/cdmaule+p%C3%A1g+1.jpg"
     }
   ],
   "counts": {
     "POESIA": 113,
-    "LITERATURA": 57,
+    "LITERATURA": 56,
     "MUSICA": 247,
     "TEATRO": 113,
     "ARTES_VISUALES": 114,
     "ARTESANIAS": 70,
-    "PATRIMONIO": 549,
+    "PATRIMONIO": 550,
     "FOTOGRAFIA": 31,
     "CINE_MEDIOS": 96,
     "TERRITORIO": 110
@@ -17471,10 +17467,10 @@
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
+      "diariotalca": 139,
       "elmauleinforma": 206,
       "seremi-culturas": 298,
       "diario-el-centro": 182,
-      "diariotalca": 138,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
@@ -17513,7 +17509,7 @@
       "galeria-gabriel-pando": 3,
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
-      "cuadernos-maule": 2,
+      "cuadernos-maule": 1,
       "si-quiero-voy": 1
     }
   },
