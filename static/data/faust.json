@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:18:53.641Z",
+  "generatedAt": "2026-12-30T05:34:27.532Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,76 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-29-impulsan-la-apicultura-regenerativa-en-el-maule-una-apuesta-por-la-resiliencia-c",
+      "title": "Impulsan la apicultura regenerativa en el Maule: una apuesta por la resiliencia climática",
+      "summary": "La región concentra cerca del 21% de las colmenas del país. El programa contempla capacitación en manejo sanitario, innovación tecnológica y prácticas regenerativas. The post Impulsan la apicultura regenerativa en el Maule: una apuesta por la resiliencia climática appeared first on Diario El Centro ",
+      "link": "https://www.diarioelcentro.cl/2026/12/29/impulsan-la-apicultura-regenerativa-en-el-maule-una-apuesta-por-la-resiliencia-climatica/",
+      "author": "Patricio Mora",
+      "category": "PATRIMONIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-29T16:27:45.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-29-empresas-maulinas-lideran-valoracion-positiva-en-medio-de-critica-percepcion-hac",
+      "title": "Empresas maulinas lideran valoración positiva en medio de crítica percepción hacia los buses interurbanos",
+      "summary": "Con el término del año escolar y el inicio de los desplazamientos por las fiestas de fin de año y vacaciones de verano, el transporte terrestre interregional vuelve a estar en el centro de la atención de las familias chilenas. Sin embargo, el escenario reputacional para las principales líneas del pa",
+      "link": "https://elmauleinforma.cl/empresas-maulinas-lideran-valoracion-positiva-en-medio-de-critica-percepcion-hacia-los-buses-interurbanos/",
+      "author": "Redacción El Maule Informa",
+      "category": "TEATRO",
+      "source": "elmauleinforma",
+      "date": "2026-12-29T16:00:24.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-29-subsecretario-del-patrimonio-cultural-visita-el-cncr-y-aborda-desafios-de-conser",
+      "title": "Subsecretario del Patrimonio Cultural visita el CNCR y aborda desafíos de conservación y restauración para 2027",
+      "summary": "La autoridad recorrió las distintas unidades técnicas del Centro Nacional de Conservación y Restauración y sostuvo una reunión de trabajo para fortalecer la colaboración institucional y proyectar nuevas iniciativas de protección y puesta en valor del patrimonio cultural.",
+      "link": "https://www.cultura.gob.cl/actualidad/subsecretario-del-patrimonio-cultural-visita-el-cncr-y-aborda-desafios-de-conservacion-y-restauracion-para-2027/",
+      "author": "alecaros",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-29T13:54:50.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-29-alertan-por-calor-extremo-en-el-maule-y-otras-cinco-regiones-temperaturas-alcanz",
+      "title": "Alertan por calor extremo en el Maule y otras cinco regiones: temperaturas alcanzarán los 37 °C",
+      "summary": "El fenómeno comenzará el miércoles 30 de diciembre y se extenderá hasta el jueves 31, con especial atención en sectores de valles, precordillera y cordillera de la Costa. The post Alertan por calor extremo en el Maule y otras cinco regiones: temperaturas alcanzarán los 37 °C appeared first on Diario",
+      "link": "https://www.diarioelcentro.cl/2026/12/29/alertan-por-calor-extremo-en-el-maule-y-otras-cinco-regiones-temperaturas-alcanzaran-los-37-c/",
+      "author": "Patricio Mora",
+      "category": "TERRITORIO",
+      "source": "diario-el-centro",
+      "date": "2026-12-29T12:24:33.000Z",
+      "image": "",
+      "event": {
+        "text": "30 de diciembre",
+        "start": "2026-12-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-29-aburrirse-en-vacaciones-la-oportunidad-para-potenciar-la-creatividad-y-autonomia",
+      "title": "Aburrirse en vacaciones: la oportunidad para potenciar la creatividad y autonomía infantil",
+      "summary": "¿Cuál es el contexto? Con la llegada de las vacaciones y el término de la rutina escolar, es habitual que en muchos hogares surja la frase “estoy aburrido”. Lejos de ser un problema que las familias deban resolver de inmediato con panoramas o pantallas, la directora de la Escuela de Pedagogía en […]",
+      "link": "https://diariotalca.cl/aburrirse-en-vacaciones-la-oportunidad-para-potenciar-la-creatividad-y-autonomia-infantil/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-29T09:05:59.000Z",
+      "image": ""
+    },
+    {
+      "id": "2026-12-29-clinica-dental-movil-de-la-cchc-maule-beneficio-a-mas-de-60-trabajadores-durante",
+      "title": "Clínica Dental Móvil de la CChC Maule benefició a más de 60 trabajadores durante diciembre",
+      "summary": "¿Cuál es el balance? Más de 60 trabajadores y trabajadoras de la construcción accedieron durante diciembre a atención odontológica gracias a la Clínica Dental Móvil, iniciativa impulsada por la Cámara Chilena de la Construcción (CChC) Maule, a través de su Fundación CChC, que busca mejorar el bienes",
+      "link": "https://diariotalca.cl/clinica-dental-movil-de-la-cchc-maule-beneficio-a-mas-de-60-trabajadores-durante-diciembre/",
+      "author": "Hernán Espinoza",
+      "category": "PATRIMONIO",
+      "source": "diariotalca",
+      "date": "2026-12-29T09:00:48.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-29-fiesta-de-ano-nuevo-en-torre-entel-conozca-la-programacion-desvios-y-medidas-de-",
@@ -1533,7 +1603,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-29T12:00:00.000Z"
+        "start": "2027-01-05T12:00:00.000Z"
       }
     },
     {
@@ -4127,7 +4197,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-29T12:00:00.000Z"
+        "start": "2027-01-05T12:00:00.000Z"
       }
     },
     {
@@ -6404,7 +6474,7 @@
       "image": "",
       "event": {
         "text": "este martes",
-        "start": "2026-12-29T12:00:00.000Z"
+        "start": "2027-01-05T12:00:00.000Z"
       }
     },
     {
@@ -8999,11 +9069,7 @@
       "category": "PATRIMONIO",
       "source": "seremi-culturas",
       "date": "2026-09-30T20:55:13.000Z",
-      "image": "",
-      "event": {
-        "text": "el 7 de octubre",
-        "start": "2027-10-07T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-30-mas-de-2-500-escolares-disfrutaron-de-los-conciertos-educativos-de-la-orquesta-d",
@@ -9014,11 +9080,7 @@
       "category": "MUSICA",
       "source": "seremi-culturas",
       "date": "2026-09-30T18:58:58.000Z",
-      "image": "",
-      "event": {
-        "text": "el 25 de septiembre",
-        "start": "2027-09-25T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-30-orquesta-sinfonica-juvenil-regional-del-biobio-celebra-25-anos-de-foji-con-conci",
@@ -9029,11 +9091,7 @@
       "category": "MUSICA",
       "source": "seremi-culturas",
       "date": "2026-09-30T18:29:22.000Z",
-      "image": "",
-      "event": {
-        "text": "2 de octubre",
-        "start": "2027-10-02T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-09-30-talca-sera-el-epicentro-del-debate-museologico-latinoamericano-en-octubre-de-202",
@@ -17394,95 +17452,29 @@
       "source": "villalegre-grafico",
       "date": "2008-07-15T20:04:00.001Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZV-BbGQaahK4GIoyg_tsrMWM1hlgznf6NCUlOMSKQR5T6dCeN7UJbTTtsUVFlMe7tAuomfeTwFPEFyMeh8uOJFeViahI18IYtO8Bxzdc-ph7P8MrEKh_xypC293tnVEKUutRE5de0eIFw/s400/as.JPG"
-    },
-    {
-      "id": "2008-07-15-fotos-tuareg-y-despedida",
-      "title": "Fotos Tuareg y despedida",
-      "summary": "Hola a todos.. Aca les dejo una mala noticia.. nuestro baterista ha renunciado a la banda, por lo tanto dudo mucho que encontremos un baterista de ese nivel, bueno no es imposible… pero es poco probable… Como ultimo recuerdo aqui va el set de fotografias de la ultima presentacion. 2008-07-05 SQV – T",
-      "link": "https://siquierovoy.wordpress.com/2008/07/15/fotos-tuareg-y-despedida/",
-      "author": "Adrian Vasquez",
-      "category": "FOTOGRAFIA",
-      "source": "si-quiero-voy",
-      "date": "2008-07-15T19:42:52.000Z",
-      "image": ""
-    },
-    {
-      "id": "2008-06-23-proxima-tocata",
-      "title": "Proxima Tocata",
-      "summary": "",
-      "link": "https://siquierovoy.wordpress.com/2008/06/23/proxima-tocata/",
-      "author": "Adrian Vasquez",
-      "category": "MUSICA",
-      "source": "si-quiero-voy",
-      "date": "2008-06-23T05:50:12.000Z",
-      "image": "https://siquierovoy.wordpress.com/wp-content/uploads/2008/06/afiche.jpg?w=640"
-    },
-    {
-      "id": "2008-06-12-es-el-reconocimiento-que-no-tuvieron-en-vida-violeta-parra-y-victor-jara",
-      "title": "“Es el reconocimiento que no tuvieron en vida Violeta Parra y Víctor Jara”",
-      "summary": "Emiliano Aguayo, autor de “Maldito Sudaca” alaba la iniciativa de declarar \"Huésped Ilustre\" al compositor Jorge González y asegura que San Miguel ya debería haber premiado al ex Prisionero. Emiliano Aguayo es periodista y escritor de la entrevista más larga hecha en la historia del rock chileno a u",
-      "link": "https://villalegregrafico.blogspot.com/feeds/8829006539889531756/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2008-06-12T14:10:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKV2ZabI0PtZioJR03lmMPq0PKBF3w5UPRB7qSTSrGUI3n8xPOQ5hTRR8PBELgJ2KZ-5bdu6bsCoKEmkDjW0N5qOt1hgDflYCgNpD1OJMq7jbw9FmZNhfmHvU4A3E05GLCJ_2Tit5RMR9T/s400/noticia_16059_normal.jpg"
-    },
-    {
-      "id": "2008-05-24-se-suspende-charla",
-      "title": "se suspende charla‏",
-      "summary": "Por motivos climáticos, las actividades programadas para el día martes 27 de mayo, en que asistiría Don Miguel, fueron suspendidas hasta nuevo aviso.",
-      "link": "https://villalegregrafico.blogspot.com/feeds/2340085734274676486/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2008-05-24T04:08:00.000Z",
-      "image": ""
-    },
-    {
-      "id": "2008-05-22-mayo-mes-contra-el-tabaco",
-      "title": "Mayo mes contra el tabaco",
-      "summary": "“DON MIGUEL” VISITA VILLA ALEGRE Agenda está preparada para el martes 27 de mayo en distintos puntos de la comuna de Villa Alegre “Establecimiento libre del humo del cigarro” es el lema del Centro de Salud de Villa Alegre, frase que pretende ser extendida para toda la comuna, puesto que el mes de ma",
-      "link": "https://villalegregrafico.blogspot.com/feeds/7242126306690704512/comments/default",
-      "author": "<name>Villalegre-Grafico</name><uri>http://www.blogger.com/profile/10724675040199489034</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "CINE_MEDIOS",
-      "source": "villalegre-grafico",
-      "date": "2008-05-22T16:23:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPPXjygVM0jTJhDjgmWHdMLFYtL8PhdQH78X0q4VfAcvnZaC-NaoPUj76Vgr2egWkDpXMDehJi1Xgf3MBNTmPbRwhECd8C5fwkfk-AzEiR1syXuR69yXIfM7lYXHJFk01EnVJMwon9s-lE/s400/Imagen_promocional_senor_anillos.jpg"
-    },
-    {
-      "id": "2008-05-16-fotos-oveja-negra",
-      "title": "Fotos Oveja Negra",
-      "summary": "Para acortar la espera del siguiente video van las fotos de las 2 tocatas en oveja negra. Fotos – Si Quiero Voy",
-      "link": "https://siquierovoy.wordpress.com/2008/05/16/fotos-oveja-negra/",
-      "author": "Adrian Vasquez",
-      "category": "MUSICA",
-      "source": "si-quiero-voy",
-      "date": "2008-05-16T05:10:29.000Z",
-      "image": ""
     }
   ],
   "counts": {
     "POESIA": 113,
     "LITERATURA": 58,
-    "MUSICA": 248,
-    "TEATRO": 113,
+    "MUSICA": 246,
+    "TEATRO": 114,
     "ARTES_VISUALES": 114,
     "ARTESANIAS": 70,
-    "PATRIMONIO": 544,
-    "FOTOGRAFIA": 32,
-    "CINE_MEDIOS": 99,
-    "TERRITORIO": 109
+    "PATRIMONIO": 548,
+    "FOTOGRAFIA": 31,
+    "CINE_MEDIOS": 96,
+    "TERRITORIO": 110
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
-      "elmauleinforma": 204,
-      "seremi-culturas": 296,
-      "diario-el-centro": 180,
-      "diariotalca": 136,
+      "diario-el-centro": 182,
+      "elmauleinforma": 205,
+      "seremi-culturas": 297,
+      "diariotalca": 138,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
       "poesia-maulina": 19,
@@ -17507,7 +17499,7 @@
       "romigrafa": 13,
       "con-esto-la-mato": 2,
       "poleron-a-luka": 22,
-      "villalegre-grafico": 8,
+      "villalegre-grafico": 5,
       "mundo-volador": 48,
       "foto-callejera": 18,
       "anarcopoiesis": 6,
@@ -17522,7 +17514,7 @@
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
       "cuadernos-maule": 3,
-      "si-quiero-voy": 4
+      "si-quiero-voy": 1
     }
   },
   "sources": [
