@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:54:42.770Z",
+  "generatedAt": "2026-12-31T05:36:43.098Z",
   "items": [
     {
       "id": "2027-01-28-presentacion-libro-talca-imagenes-que-hacen-ciudad-y-construyen-historia",
@@ -384,6 +384,47 @@
         "text": "5 de enero (Martes) · 11:00",
         "start": "2027-01-05T12:00:00.000Z"
       }
+    },
+    {
+      "id": "2026-12-30-musico-felipe-gonzalez-lanza-album-inedito-marimba-sola-en-enero-en-talca",
+      "title": "Músico Felipe González lanza álbum inédito marimba sola en enero en Talca",
+      "summary": "“Reflejos en el Maule para marimba sola” es el título de la más reciente obra inédita del músico y académico maulino Felipe González Soto. El lanzamiento de esta producción se realizará el próximo 12 de enero, a las 19:30 horas, en el Centro de Extensión de la Universidad de Talca (2 Norte 685). Fun",
+      "link": "https://elmauleinforma.cl/musico-felipe-gonzalez-lanza-album-inedito-marimba-sola-en-enero-en-talca/",
+      "author": "Redacción El Maule Informa",
+      "category": "MUSICA",
+      "source": "elmauleinforma",
+      "date": "2026-12-30T16:00:19.000Z",
+      "image": "",
+      "event": {
+        "text": "12 de enero",
+        "start": "2027-01-12T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-30-desempleo-en-el-maule-llega-al-10-2-y-sigue-golpeando-con-mayor-fuerza-que-el-pr",
+      "title": "Desempleo en el Maule llega al 10,2% y sigue golpeando con mayor fuerza que el promedio nacional",
+      "summary": "El mercado laboral en la Región del Maule continúa mostrando un escenario más complejo que el resto del país. Según los datos de la Encuesta Nacional de Empleo (ENE) difundidos este 30 de diciembre por el Instituto Nacional de Estadísticas (INE), la tasa de desocupación regional alcanzó un 10,2% en ",
+      "link": "https://elmauleinforma.cl/desempleo-en-el-maule-llega-al-102-y-sigue-golpeando-con-mayor-fuerza-que-el-promedio-nacional/",
+      "author": "Redacción El Maule Informa",
+      "category": "TEATRO",
+      "source": "elmauleinforma",
+      "date": "2026-12-30T15:00:32.000Z",
+      "image": "",
+      "event": {
+        "text": "30 de diciembre",
+        "start": "2026-12-28T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-12-30-chile-culmina-su-periodo-en-la-presidencia-del-programa-iberescena-con-important",
+      "title": "Chile culmina su periodo en la presidencia del Programa Iberescena con importantes avances para la cooperación cultural",
+      "summary": "El Ministerio de las Culturas, las Artes y el Patrimonio completó su gestión encabezando el Consejo Intergubernamental de Iberescena, cargo que fue ejercido durante 2025 y 2026 por Javier Valenzuela, Secretario Ejecutivo de Artes Escénicas.",
+      "link": "https://www.cultura.gob.cl/actualidad/chile-culmina-su-periodo-en-la-presidencia-del-programa-iberescena-con-importantes-avances-para-la-cooperacion-cultural/",
+      "author": "prensa3",
+      "category": "PATRIMONIO",
+      "source": "seremi-culturas",
+      "date": "2026-12-30T13:26:37.000Z",
+      "image": ""
     },
     {
       "id": "2026-12-30-la-emergencia-no-admite-silencios-ni-pautas-por-pilar-valdebenito",
@@ -6974,7 +7015,7 @@
       "image": "",
       "event": {
         "text": "este miércoles",
-        "start": "2026-12-30T12:00:00.000Z"
+        "start": "2027-01-06T12:00:00.000Z"
       }
     },
     {
@@ -7445,7 +7486,7 @@
       "image": "",
       "event": {
         "text": "miércoles 20",
-        "start": "2026-12-30T12:00:00.000Z"
+        "start": "2027-01-06T12:00:00.000Z"
       }
     },
     {
@@ -7867,7 +7908,7 @@
       "image": "",
       "event": {
         "text": "miércoles 14",
-        "start": "2026-12-30T12:00:00.000Z"
+        "start": "2027-01-06T12:00:00.000Z"
       }
     },
     {
@@ -9006,11 +9047,7 @@
       "category": "PATRIMONIO",
       "source": "diario-el-centro",
       "date": "2026-10-01T23:32:11.000Z",
-      "image": "",
-      "event": {
-        "text": "4 de octubre",
-        "start": "2027-10-04T12:00:00.000Z"
-      }
+      "image": ""
     },
     {
       "id": "2026-10-01-hospital-regional-de-talca-y-mujeres-sobrevivientes-de-cancer-de-mama-impulsan-c",
@@ -17415,61 +17452,28 @@
       "source": "teatro-altoque",
       "date": "2009-01-04T20:16:00.000Z",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKAi3Eq2j9Rb_iJiyLfEFrofo_bEeQzTts0xSpVkXjP0RkgSZfHmFkwDzaVX0d0uj_Y1Cl4spXvYsztl4vqLv8iu-BUhjxukc_jkXj0CLwLOLfmZaHVHw1nN0E2SJjnelV3PN0Rqn06qiA/s320/Toquetivo.jpg"
-    },
-    {
-      "id": "2008-12-24-saludo-de-fin-de-ano-altoque",
-      "title": "Saludo de Fin de Año Altoque",
-      "summary": "",
-      "link": "https://teatroaltoque.blogspot.com/feeds/7414914241547514985/comments/default",
-      "author": "<name>Harún Oda G.</name><uri>http://www.blogger.com/profile/04286235541216351333</uri><email>noreply@blogger.com</email><gd:image rel='http://schemas.google.com/g/2005#thumbnail' width='16' height='16' src='https://img1.blogblog.com/img/b16-rounded.gif'/>",
-      "category": "TEATRO",
-      "source": "teatro-altoque",
-      "date": "2008-12-24T03:49:00.000Z",
-      "image": ""
-    },
-    {
-      "id": "2008-11-14-si-quiero-voy-en-talcajam",
-      "title": "Si Quiero Voy en TalcaJAM",
-      "summary": "",
-      "link": "https://siquierovoy.wordpress.com/2008/11/14/si-quiero-voy-en-talcajam/",
-      "author": "Adrian Vasquez",
-      "category": "TEATRO",
-      "source": "si-quiero-voy",
-      "date": "2008-11-14T23:08:50.000Z",
-      "image": ""
-    },
-    {
-      "id": "2008-08-02-ya-es-invierno-en-vilches",
-      "title": "YA ES INVIERNO EN VILCHES",
-      "summary": "Te invitamos a disfrutar de la tranquilidad del bosque maulino con sus colores invernales grises y blancos. Desde nuestro refugio podrás internarte a pie o a caballo, en el Parque Privado El Morrillo. Para los más grandes contamos también con raquetas de nieve que se ofrecen en arriendo. Más cerca a",
-      "link": "https://biotamaule.blogspot.com/2008/08/ya-es-invierno-en-vilches_02.html",
-      "author": "noreply@blogger.com (BIOTA MAULE)",
-      "category": "TERRITORIO",
-      "source": "biota-maule",
-      "date": "2008-08-02T19:46:00.000Z",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF1kuy6UvlznJ-Rw6hmx9UDeSsbtV5kTYRdnkh51XiYlJHOyVmx1e4_ak7vlFWbct3DG6UI63wrcx7Tvb_tn3RT98dY2SJUv9z7rqSWn1nOfDY02y7niRqyb-HG1_pXp8YzM5zh_cmZtKA/s400/mirador+del+indio+2.JPG"
     }
   ],
   "counts": {
     "POESIA": 113,
     "LITERATURA": 56,
-    "MUSICA": 247,
-    "TEATRO": 113,
+    "MUSICA": 248,
+    "TEATRO": 112,
     "ARTES_VISUALES": 114,
     "ARTESANIAS": 70,
-    "PATRIMONIO": 550,
+    "PATRIMONIO": 551,
     "FOTOGRAFIA": 31,
     "CINE_MEDIOS": 96,
-    "TERRITORIO": 110
+    "TERRITORIO": 109
   },
   "feedStats": {
     "sources": 54,
     "alive": 48,
     "itemsPerSource": {
       "ext-utalca-programa": 24,
+      "elmauleinforma": 208,
+      "seremi-culturas": 299,
       "diariotalca": 139,
-      "elmauleinforma": 206,
-      "seremi-culturas": 298,
       "diario-el-centro": 182,
       "rincon-literario": 49,
       "soymaule-agenda": 8,
@@ -17482,7 +17486,7 @@
       "joyeria-avg": 23,
       "mono-gonzalez": 20,
       "sinfonica-caotica": 42,
-      "biota-maule": 10,
+      "biota-maule": 9,
       "club-maule-vertical": 13,
       "evelyn-cornejo": 47,
       "picadas-talca": 29,
@@ -17501,7 +17505,7 @@
       "anarcopoiesis": 6,
       "navero-maulino": 20,
       "telares-chile": 2,
-      "teatro-altoque": 21,
+      "teatro-altoque": 20,
       "todotalca": 38,
       "sastreria-gonzalez": 3,
       "desblokeo-creativo": 3,
@@ -17509,8 +17513,7 @@
       "galeria-gabriel-pando": 3,
       "extension-ucm": 16,
       "descentralizacion-poetica": 2,
-      "cuadernos-maule": 1,
-      "si-quiero-voy": 1
+      "cuadernos-maule": 1
     }
   },
   "sources": [
